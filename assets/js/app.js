@@ -249,8 +249,9 @@
 
   function devText(val, goal) {
     var d = (val / goal - 1) * 100;
+    var r = Math.round(d);
     return {
-      text: (d >= 0 ? '+' : '−') + Math.abs(Math.round(d)) + '%',
+      text: (r === 0 ? '0' : (r > 0 ? '+' : '−') + Math.abs(r)) + '%',
       cls: devClass(Math.abs(d) / 100)
     };
   }
