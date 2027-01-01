@@ -86,7 +86,7 @@
 
   function buildPlan(r) {
     var used = {};
-    return SLOTS.map(function (slot) {
+    var entries = SLOTS.map(function (slot) {
       var items = MEALS.filter(function (m) { return m.slots.indexOf(slot.key) > -1; })
         .map(function (m) { return scoreMeal(m, slot, r); })
         .sort(function (a, b) { return b.match - a.match; });
