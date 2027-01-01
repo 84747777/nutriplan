@@ -141,6 +141,31 @@
     });
   }
 
+  function ensureDayHead() {
+    var head = document.querySelector('.plan-head');
+    if (!head) return null;
+    var box = document.getElementById('daySummary');
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'day-summary';
+      box.id = 'daySummary';
+      box.setAttribute('aria-live', 'polite');
+      head.appendChild(box);
+    }
+    var first = head.firstElementChild || head;
+    if (!head.querySelector('.day-badge') && first) {
+      var badge = document.createElement('span');
+      badge.className = 'day-badge';
+      badge.textContent = 'اليوم 1';
+      first.insertBefore(badge, first.firstChild);
+    }
+    var h3 = head.querySelector('h3');
+    if (h3) h3.textContent = 'خطة اليوم: أربع وجبات';
+    var p = head.querySelector('p');
+    if (p) p.textContent = 'فطور · غداء · عشاء · حلى/سناك. الحصص معدّلة باش مجموع الوجبات الأربع يوصل لهدفك اليومي.';
+    return box;
+  }
+
   /* ---------- render: results ---------- */
   function animateNumber(el, to) {
     var from = 0, start = null, dur = 700;
@@ -230,7 +255,8 @@
       return '<div class="dm-row"><span>' + label + '</span><i class="' + cls + '" style="--w:' + w + '%"></i><b>' +
         fmt(val) + ' / ' + fmt(goal) + ' غ</b></div>';
     };
-    $('#daySummary').innerHTML =
+    var dayBox = ensureDayHead();
+    if (dayBox) dayBox.innerHTML =
       '<div class="day-total"><b>' + fmt(total) + '</b><span>من ' + fmt(result.target) + ' سعرة</span>' +
       '<em style="--p:' + pct + '%">' + pct + '% من هدف اليوم</em></div>' +
       '<div class="day-macros">' +
