@@ -11,7 +11,7 @@
     { key: 'breakfast', label: 'الفطور', share: 0.25 },
     { key: 'lunch', label: 'الغداء', share: 0.35 },
     { key: 'dinner', label: 'العشاء', share: 0.30 },
-    { key: 'snack', label: 'سناك', share: 0.10 }
+    { key: 'snack', label: 'حلى / سناك', share: 0.10 }
   ];
 
   var state = {
@@ -98,6 +98,47 @@
       if (pick > 0) items.unshift(items.splice(pick, 1)[0]);
       return { slot: slot, items: items, index: 0 };
     });
+    fitPlan(entries, r);
+    return entries;
+  }
+
+  function rescale(entry, portion) {
+    var it = entry.items[entry.index];
+    var m = it.meal;
+    it.portion = portion;
+    it.kcal = m.kcal * portion;
+    it.protein = m.protein * portion;
+    it.carbs = m.carbs * portion;
+    it.fat = m.fat * portion;
+    it.fiber = m.fiber * portion;
+    return it;
+  }
+
+  function rematch(entry, r) {
+    var it = entry.items[entry.index];
+    var slotKcal = r.target * entry.slot.share;
+    var kcalFit = 1 - Math.min(1, Math.abs(it.kcal - slotKcal) / slotKcal);
+    var slotProt = r.protein * entry.slot.share;
+    var protFit = Math.min(1, it.protein / Math.max(1, slotProt));
+    it.match = Math.max(40, Math.min(99, Math.round((0.7 * kcalFit + 0.3 * protFit) * 100)));
+  }
+
+  /* عدّل الحصص باش مجموع اليوم يوصل لهدف السعرات */
+  function fitPlan(entries, r) {
+    var sum = function () {
+      return entries.reduce(function (a, e) { return a + e.items[e.index].kcal; }, 0);
+    };
+    var total = sum();
+    if (!total) return;
+    var gap = (r.target - total) / r.target;
+    if (Math.abs(gap) < 0.015) { entries.forEach(function (e) { rematch(e, r); }); return; }
+    var factor = Math.min(1.35, Math.max(0.75, r.target / total));
+    entries.forEach(function (e) {
+      var p = Math.round(e.items[e.index].portion * factor * 20) / 20;
+      p = Math.min(2.2, Math.max(0.5, p));
+      rescale(e, p);
+      rematch(e, r);
+    });
   }
 
   /* ---------- render: results ---------- */
@@ -181,6 +222,23 @@
         '</div>';
       host.appendChild(el);
     });
+    var pTot = 0, cTot = 0, fTot = 0;
+    plan.forEach(function (e) { var it = e.items[e.index]; pTot += it.protein; cTot += it.carbs; fTot += it.fat; });
+    var pct = Math.min(100, Math.round((total / result.target) * 100));
+    var macroBar = function (label, val, goal, cls) {
+      var w = Math.min(100, Math.round((val / Math.max(1, goal)) * 100));
+      return '<div class="dm-row"><span>' + label + '</span><i class="' + cls + '" style="--w:' + w + '%"></i><b>' +
+        fmt(val) + ' / ' + fmt(goal) + ' غ</b></div>';
+    };
+    $('#daySummary').innerHTML =
+      '<div class="day-total"><b>' + fmt(total) + '</b><span>من ' + fmt(result.target) + ' سعرة</span>' +
+      '<em style="--p:' + pct + '%">' + pct + '% من هدف اليوم</em></div>' +
+      '<div class="day-macros">' +
+        macroBar('بروتين', pTot, result.protein, 'p') +
+        macroBar('كارب', cTot, result.carbs, 'c') +
+        macroBar('دهون', fTot, result.fat, 'f') +
+      '</div>';
+
     var diff = Math.round(total - result.target);
     var sign = diff > 0 ? '+' : '−';
     var advice = Math.abs(diff) <= 120
@@ -339,6 +397,7 @@
       plan.forEach(function (entry) {
         if (entry.slot.key === key) entry.index = (entry.index + 1) % entry.items.length;
       });
+      fitPlan(plan, result);
       renderPlan();
     });
 
