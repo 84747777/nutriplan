@@ -289,7 +289,7 @@ select:focus, .seg:focus-within, .btn:focus-visible, .chip:focus-visible, .card-
   background: linear-gradient(to right, var(--olive) 0%, var(--olive) var(--p, 90%), rgba(255, 255, 255, 0.1) var(--p, 90%));
 }
 .day-macros { display: grid; gap: 8px; margin-top: 14px; }
-.dm-row { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 10px; font-size: 11.5px; color: var(--muted); }
+.dm-row { display: grid; grid-template-columns: 46px 1fr auto auto; align-items: center; gap: 8px; font-size: 11.5px; color: var(--muted); }
 .dm-row i { display: block; height: 5px; border-radius: 99px; background: rgba(255, 255, 255, 0.09); overflow: hidden; }
 .dm-row i::after { content: ''; display: block; height: 100%; width: var(--w, 80%); border-radius: 99px; }
 .dm-row i.p::after { background: var(--gold); }
@@ -483,3 +483,8 @@ select:focus, .seg:focus-within, .btn:focus-visible, .chip:focus-visible, .card-
   font-size: 10px; line-height: 14px; text-align: center; font-style: normal;
 }
 .foot-note { color: var(--muted); opacity: 0.85; font-size: 12px; }
+
+.dm-row em { font-style: normal; font-size: 10.5px; font-weight: 700; min-width: 34px; text-align: end; }
+.day-total em.ok, .dm-row em.ok { color: var(--olive); }
+.day-total em.warn, .dm-row em.warn { color: var(--gold); }
+.day-total em.bad, .dm-row em.bad { color: var(--danger); }
