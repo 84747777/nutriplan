@@ -476,3 +476,6 @@ input[aria-invalid="true"] {
 
 /* أسماء لاتينية تبقى على سطر واحد */
 .ltr { unicode-bidi: isolate; white-space: nowrap; }
+
+/* حلقة التركيز على خانة خاطئة تبقى حمراء */
+input[aria-invalid="true"]:focus { outline-color: #e88f88; }
