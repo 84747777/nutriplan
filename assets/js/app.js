@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var MEALS = window.MEALS || [];
+  var MEALS = [];
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var fmt = function (n) { return new Intl.NumberFormat('en-US').format(Math.round(n)); };
@@ -550,9 +550,21 @@
     }
   }
 
+  function boot() {
+    if (window.fetch) {
+      fetch('data/meals.json', { cache: 'no-cache' })
+        .then(function (r) { return r.json(); })
+        .then(function (data) { MEALS = data; init(); })
+        .catch(function () { MEALS = window.MEALS || []; init(); });
+    } else {
+      MEALS = window.MEALS || [];
+      init();
+    }
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', boot);
   } else {
-    init();
+    boot();
   }
 })();
