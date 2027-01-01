@@ -1258,5 +1258,113 @@
    "fat": 8.6,
    "fiber": 3.3
   }
+ },
+ "greek_yogurt_lowfat": {
+  "ar": "زبادي يوناني قليل الدسم",
+  "fdc_id": 171312,
+  "usda": "Yogurt, Greek, nonfat, plain, CHOBANI",
+  "per100": {
+   "kcal": 54.0,
+   "protein": 9.53,
+   "carbs": 3.43,
+   "fat": 0.24,
+   "fiber": 0.2
+  }
+ },
+ "baking_powder": {
+  "ar": "بيكنغ باودر",
+  "fdc_id": 172804,
+  "usda": "Leavening agents, baking powder, double-acting, straight phosphate",
+  "per100": {
+   "kcal": 51.0,
+   "protein": 0.1,
+   "carbs": 24.1,
+   "fat": 0.0,
+   "fiber": 0.2
+  }
+ },
+ "baking_soda": {
+  "ar": "بيكربونات الصودا",
+  "fdc_id": 175040,
+  "usda": "Leavening agents, baking soda",
+  "per100": {
+   "kcal": 0.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 0.0,
+   "fiber": 0.0
+  }
+ },
+ "vanilla": {
+  "ar": "فانيلا (خلاصة)",
+  "fdc_id": 173471,
+  "usda": "Vanilla extract",
+  "per100": {
+   "kcal": 288.0,
+   "protein": 0.06,
+   "carbs": 12.6,
+   "fat": 0.06,
+   "fiber": 0.0
+  }
+ },
+ "salmon": {
+  "ar": "سلمون",
+  "fdc_id": 175167,
+  "usda": "Fish, salmon, Atlantic, farmed, raw",
+  "per100": {
+   "kcal": 208.0,
+   "protein": 20.4,
+   "carbs": 0.0,
+   "fat": 13.4,
+   "fiber": 0.0
+  }
+ },
+ "cornmeal": {
+  "ar": "دقيق الذرة (بولنتا)",
+  "fdc_id": 168867,
+  "usda": "Cornmeal, degermed, enriched, yellow",
+  "per100": {
+   "kcal": 370.0,
+   "protein": 7.11,
+   "carbs": 79.4,
+   "fat": 1.75,
+   "fiber": 3.9
+  }
+ },
+ "radish": {
+  "ar": "فجل",
+  "fdc_id": 169276,
+  "usda": "Radishes, raw",
+  "per100": {
+   "kcal": 16.0,
+   "protein": 0.68,
+   "carbs": 3.4,
+   "fat": 0.1,
+   "fiber": 1.6
+  }
+ },
+ "chicken_drumstick": {
+  "ar": "أفخاذ دجاج بالجلد",
+  "fdc_id": 172373,
+  "usda": "Chicken, broilers or fryers, drumstick, meat and skin, raw",
+  "per100": {
+   "kcal": 161.0,
+   "protein": 18.1,
+   "carbs": 0.11,
+   "fat": 9.2,
+   "fiber": 0.0
+  }
+ },
+ "red_pepper": {
+  "ar": "فلفل أحمر",
+  "fdc_id": 170108,
+  "usda": "Peppers, sweet, red, raw",
+  "per100": {
+   "kcal": 26.0,
+   "protein": 0.99,
+   "carbs": 6.03,
+   "fat": 0.3,
+   "fiber": 2.1
+  }
  }
 }
