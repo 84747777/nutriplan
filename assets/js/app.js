@@ -351,7 +351,9 @@
           '</div>' +
           '<div class="card-body">' +
             '<h3>' + m.name + '</h3>' +
+            (m.name_en ? '<p class="card-en" dir="ltr">' + m.name_en + '</p>' : '') +
             '<p>' + m.blurb + '</p>' +
+            '<p class="card-serv">الوصفة لـ ' + m.servings + ' · ' + m.time + ' دقيقة</p>' +
             '<div class="pills">' + macroPill(m) + '</div>' +
             '<div class="card-tags">' + m.tags.map(function (t) { return '<span class="tag">' + t + '</span>'; }).join('') + '</div>' +
           '</div>' +
@@ -381,9 +383,12 @@
       '<div class="modal-content">' +
         '<div class="modal-tags">' + m.tags.map(function (t) { return '<span class="tag">' + t + '</span>'; }).join('') + '</div>' +
         '<h3>' + m.name + '</h3>' +
+        (m.name_en ? '<p class="modal-name" dir="ltr">' + m.name_en + '</p>' : '') +
+        (m.name_tr ? '<p class="modal-name tr" dir="ltr">TR: ' + m.name_tr + '</p>' : '') +
+        (m.estimate ? '<p class="modal-estimate">الحصص والغرامات تقديرية من عندنا: المصدر الأصلي كيعطي غير المكوّنات بلا كميات.</p>' : '') +
         '<p class="modal-blurb">' + m.blurb + '</p>' +
         suggestion +
-        '<table class="nutri"><caption>القيم الغذائية لكل حصة</caption>' +
+        '<table class="nutri"><caption>القيم الغذائية لكل حصة' + (m.servings ? ' (الوصفة لـ ' + m.servings + ' حصص)' : '') + '</caption>' +
           '<tr><th>سعرات</th><td>' + m.kcal + ' سعرة</td></tr>' +
           '<tr><th>بروتين</th><td>' + m.protein + ' غ</td></tr>' +
           '<tr><th>كارب</th><td>' + m.carbs + ' غ</td></tr>' +
@@ -391,9 +396,10 @@
           '<tr><th>ألياف</th><td>' + m.fiber + ' غ</td></tr>' +
           '<tr><th>وقت التحضير</th><td>' + m.time + ' دقيقة</td></tr>' +
         '</table>' +
-        '<h4>المكوّنات</h4>' +
-        '<ul class="ingredients">' + m.ingredients.map(function (i) { return '<li>' + i + '</li>'; }).join('') + '</ul>' +
-        '<p class="modal-note">القيم تقديرية لحصة واحدة كما في الصورة، وتتغير حسب العلامة التجارية وطريقة الطهي.</p>' +
+        '<h4>المكوّنات (لكل الوصفة)</h4>' +
+        '<ul class="ingredients">' + m.ingredients.map(function (i) { return '<li>' + i.ar + ' <b>' + i.g + ' غ</b></li>'; }).join('') + '</ul>' +
+        (m.method ? '<h4>طريقة التحضير</h4><p class="modal-method">' + m.method + '</p>' : '') +
+        '<p class="modal-note">كل القيم محسوبة من المكوّنات: غرامات × قيم USDA FoodData Central لكل 100 غ، مقسومة على عدد الحصص. تقديرية، ماشي تحليل مخبري.</p>' +
       '</div>';
     lastFocus = document.activeElement;
     $('#modal').classList.add('open');
