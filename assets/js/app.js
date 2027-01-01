@@ -241,6 +241,13 @@
     if (hero) hero.textContent = fmt(r.target);
   }
 
+  function servingsLabel(n) {
+    if (!n || n === 1) return 'حصة واحدة';
+    if (n === 2) return 'حصتان';
+    if (n <= 10) return n + ' حصص';
+    return n + ' حصة';
+  }
+
   function portionLabel(p) {
     return p === 1 ? 'حصة واحدة' : '× ' + (Math.round(p * 100) / 100) + ' حصة';
   }
@@ -353,7 +360,7 @@
             '<h3>' + m.name + '</h3>' +
             (m.name_en ? '<p class="card-en" dir="ltr">' + m.name_en + '</p>' : '') +
             '<p>' + m.blurb + '</p>' +
-            '<p class="card-serv">الوصفة لـ ' + m.servings + ' · ' + m.time + ' دقيقة</p>' +
+            '<p class="card-serv">الوصفة لـ ' + servingsLabel(m.servings) + ' · ' + m.time + ' دقيقة</p>' +
             '<div class="pills">' + macroPill(m) + '</div>' +
             '<div class="card-tags">' + m.tags.map(function (t) { return '<span class="tag">' + t + '</span>'; }).join('') + '</div>' +
           '</div>' +
