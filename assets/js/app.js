@@ -69,7 +69,7 @@
 
   function scoreMeal(meal, slot, r) {
     var slotKcal = r.target * slot.share;
-    var portion = Math.min(1.8, Math.max(0.55, slotKcal / meal.kcal));
+    var portion = Math.min(1.5, Math.max(0.6, slotKcal / meal.kcal));
     portion = Math.round(portion * 20) / 20;
     var kcal = meal.kcal * portion;
     var prot = meal.protein * portion;
@@ -85,10 +85,17 @@
   }
 
   function buildPlan(r) {
+    var used = {};
     return SLOTS.map(function (slot) {
       var items = MEALS.filter(function (m) { return m.slots.indexOf(slot.key) > -1; })
         .map(function (m) { return scoreMeal(m, slot, r); })
         .sort(function (a, b) { return b.match - a.match; });
+      var pick = 0;
+      for (var i = 0; i < items.length; i++) {
+        if (!used[items[i].meal.id]) { pick = i; break; }
+      }
+      if (items[pick]) used[items[pick].meal.id] = true;
+      if (pick > 0) items.unshift(items.splice(pick, 1)[0]);
       return { slot: slot, items: items, index: 0 };
     });
   }
@@ -175,9 +182,14 @@
       host.appendChild(el);
     });
     var diff = Math.round(total - result.target);
-    var sign = diff > 0 ? '+' : '';
+    var sign = diff > 0 ? '+' : '−';
+    var advice = Math.abs(diff) <= 120
+      ? 'الفرق طبيعي، الحصص مقرّبة.'
+      : (diff < 0
+        ? 'الخطة أقل من هدفك، زيد سناك خفيف أو حصة إضافية من أي وجبة.'
+        : 'الخطة أعلى من هدفك، نقّص حصة السناك أو جزء من الغداء.');
     $('#planTotal').innerHTML = 'مجموع الخطة <b>' + fmt(total) + '</b> سعرة، وهدفك <b>' + fmt(result.target) +
-      '</b> سعرة (الفرق ' + sign + fmt(diff) + '). الفرق طبيعي، الحصص مقرّبة.';
+      '</b> سعرة (الفرق ' + sign + fmt(Math.abs(diff)) + '). ' + advice;
   }
 
   /* ---------- render: library ---------- */
