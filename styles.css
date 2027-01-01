@@ -473,3 +473,6 @@ input[aria-invalid="true"] {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* أسماء لاتينية تبقى على سطر واحد */
+.ltr { unicode-bidi: isolate; white-space: nowrap; }
