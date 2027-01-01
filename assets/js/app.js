@@ -557,16 +557,22 @@
     }
   }
 
-  function boot() {
-    if (window.fetch) {
-      fetch('data/meals.json', { cache: 'no-cache' })
-        .then(function (r) { return r.json(); })
-        .then(function (data) { MEALS = data; init(); })
-        .catch(function () { MEALS = window.MEALS || []; init(); });
-    } else {
-      MEALS = window.MEALS || [];
-      init();
+  function bootError() {
+    var host = document.getElementById('mealsGrid');
+    if (host) {
+      host.innerHTML = '<p class="photo-note">ما قدرناش نحمّلو قاعدة الوجبات (data/meals.json). عاود حمّل الصفحة، وإلا حلّها من سيرفر محلي ماشي من الملف مباشرة.</p>';
     }
+  }
+
+  function boot() {
+    if (!window.fetch) { bootError(); return; }
+    fetch('data/meals.json', { cache: 'no-cache' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(function (data) { MEALS = data; init(); })
+      .catch(function () { bootError(); });
   }
 
   if (document.readyState === 'loading') {
