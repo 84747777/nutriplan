@@ -2257,5 +2257,514 @@
   ],
   "img": "assets/img/meal-2.jpg",
   "estimate": true
+ },
+ {
+  "id": "protein-pancakes",
+  "name": "بان كيك عالي البروتين بالزبادي اليوناني",
+  "name_en": "High-protein pancakes with Greek yogurt & ground oats",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "عالي البروتين",
+   "سريع",
+   "حلو",
+   "مقارنة مع المصدر"
+  ],
+  "servings": 1,
+  "time": 15,
+  "blurb": "بان كيك سميك بالزبادي اليوناني والشوفان المطحون. المقادير من صاحب الوصفة. حسابنا: 559 سعرة، 36 غ بروتين، 75 غ كارب، 13 غ دهون — والمصدر كيقول 564 سعرة، 30 غ بروتين، 81 غ كارب، 12 غ دهون. الفرق فالبروتين (+19%) حيت المصدر ما ذكرش حجم علبة الزبادي (حسبناها 170 غ).",
+  "method": "اخلط الزبادي والبيض والفانيلا، زيد الشوفان المطحون وبيكنغ باودر وصودا. خلّط بشوية برك. إذا الخليط ثقيل بزاف زيد شوية ما. سخّن المقلاة بزيت خفيف وطيّب البان كيك على نار متوسطة حتى ينتفخ ويولي ذهبي. المصدر كيعطي هاد المقدار كامل كحصة واحدة.",
+  "ing": [
+   [
+    "greek_yogurt_lowfat",
+    170
+   ],
+   [
+    "egg",
+    50
+   ],
+   [
+    "olive_oil",
+    1
+   ],
+   [
+    "baking_powder",
+    4
+   ],
+   [
+    "baking_soda",
+    0.5
+   ],
+   [
+    "vanilla",
+    2
+   ],
+   [
+    "oats",
+    100
+   ]
+  ],
+  "img": "assets/img/plate-protein-pancakes.jpg"
+ },
+ {
+  "id": "chicken-drumstick-spaghetti-salad",
+  "name": "أفخاذ دجاج مع سباغيتي وسلطة خضر",
+  "name_en": "Chicken drumsticks with spaghetti and cucumber, tomato, onion & radish salad",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 35,
+  "blurb": "طبق عادي: أفخاذ دجاج مشوية، سباغيتي، وسلطة خيار وطماطم وبصل وفجل.",
+  "method": "شوي الأفخاذ بالزيت والملح والفلفل حتى تطيب. طيّب السباغيتي. قطّع الخضر وخلّطهم بالليمون والزيت. قدّم كلشي فطبق واحد.",
+  "ing": [
+   [
+    "chicken_drumstick",
+    200
+   ],
+   [
+    "pasta_dry",
+    80
+   ],
+   [
+    "cucumber",
+    60
+   ],
+   [
+    "tomato",
+    80
+   ],
+   [
+    "onion",
+    20
+   ],
+   [
+    "radish",
+    30
+   ],
+   [
+    "olive_oil",
+    5
+   ],
+   [
+    "lemon_juice",
+    10
+   ]
+  ],
+  "img": "assets/img/plate-chicken-drumstick-spaghetti.jpg",
+  "estimate": true
+ },
+ {
+  "id": "chicken-spaghetti-corn",
+  "name": "قطع دجاج مع سباغيتي وخيار وذرة",
+  "name_en": "Chicken pieces with spaghetti, cucumber and sweetcorn",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "blurb": "قطع دجاج مشوية مع سباغيتي وخيار مقطع وذرة حلوة.",
+  "method": "شوي الدجاج المقطع. طيّب السباغيتي. قطّع الخيار وزيد الذرة. جمع كلشي بزيت الزيتون والليمون.",
+  "ing": [
+   [
+    "chicken_thigh",
+    180
+   ],
+   [
+    "pasta_dry",
+    80
+   ],
+   [
+    "cucumber",
+    80
+   ],
+   [
+    "corn",
+    80
+   ],
+   [
+    "olive_oil",
+    5
+   ]
+  ],
+  "img": "assets/img/plate-chicken-spaghetti-corn.jpg",
+  "estimate": true
+ },
+ {
+  "id": "chicken-breast-spaghetti-tomato",
+  "name": "صدر دجاج مشوي مع سباغيتي وطماطم وخيار",
+  "name_en": "Grilled chicken breast with spaghetti, tomato wedges and cucumber",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "blurb": "صدر دجاج مشوي، سباغيتي، وقطع طماطم وخيار.",
+  "method": "شوي صدر الدجاج المتبّل. طيّب السباغيتي. قطّع الطماطم والخيار وقدّمهم حدا بعضهم.",
+  "ing": [
+   [
+    "chicken_breast",
+    180
+   ],
+   [
+    "pasta_dry",
+    80
+   ],
+   [
+    "tomato",
+    100
+   ],
+   [
+    "cucumber",
+    100
+   ],
+   [
+    "olive_oil",
+    5
+   ]
+  ],
+  "img": "assets/img/plate-chicken-breast-spaghetti.jpg",
+  "estimate": true
+ },
+ {
+  "id": "white-fish-couscous-salad",
+  "name": "سمك أبيض مع كسكس وسلطة خضر مقطعة",
+  "name_en": "White fish with couscous and chopped cucumber, tomato & green salad",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "بحري",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "blurb": "فيليه سمك أبيض مشوي مع كسكس وسلطة خضر مقطعة.",
+  "method": "شوي السمك بالزيت والليمون. حضّر الكسكس بالماء السخون. قطّع الخيار والطماطم والخس وخلّطهم.",
+  "ing": [
+   [
+    "white_fish",
+    180
+   ],
+   [
+    "couscous",
+    70
+   ],
+   [
+    "cucumber",
+    60
+   ],
+   [
+    "tomato",
+    60
+   ],
+   [
+    "lettuce",
+    40
+   ],
+   [
+    "olive_oil",
+    5
+   ],
+   [
+    "lemon_juice",
+    10
+   ]
+  ],
+  "img": "assets/img/plate-white-fish-couscous.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tuna-salad-toast",
+  "name": "تونة فوق سلطة مقطعة مع مثلثات خبز محمّص",
+  "name_en": "Tuna over chopped salad with toasted bread triangles",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "بحري",
+   "سريع",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 15,
+  "blurb": "تونة فوق سلطة خضر مقطعة، مع مثلثات خبز محمّص.",
+  "method": "قطّع الخضر وخلّطهم. حط التونة فوقهم. حمّص الخبز وقطّعه مثلثات وقدّمه حدا السلطة.",
+  "ing": [
+   [
+    "tuna_water",
+    120
+   ],
+   [
+    "lettuce",
+    80
+   ],
+   [
+    "tomato",
+    80
+   ],
+   [
+    "cucumber",
+    80
+   ],
+   [
+    "bread_whole",
+    60
+   ],
+   [
+    "olive_oil",
+    5
+   ],
+   [
+    "lemon_juice",
+    10
+   ]
+  ],
+  "img": "assets/img/plate-tuna-salad-toast.jpg",
+  "estimate": true
+ },
+ {
+  "id": "roast-chicken-potato-pepper",
+  "name": "دجاج مشوي مع بطاطا وفلفل أحمر وطماطم كرزية",
+  "name_en": "Roast chicken with potato chunks, red pepper strips, cherry tomatoes and cucumber",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 45,
+  "blurb": "دجاج مشوي فالفرن مع مكعبات بطاطا، شرائح فلفل أحمر، وطماطم كرزية وخيار.",
+  "method": "قطّع البطاطا والفلفل، خلّطهم بالزيت والملح، وشويهم مع الدجاج فالفرن على 200 درجة. زيد الطماطم والخيار آخر شي.",
+  "ing": [
+   [
+    "chicken_thigh",
+    180
+   ],
+   [
+    "potato",
+    200
+   ],
+   [
+    "red_pepper",
+    80
+   ],
+   [
+    "tomato",
+    80
+   ],
+   [
+    "cucumber",
+    60
+   ],
+   [
+    "olive_oil",
+    8
+   ]
+  ],
+  "img": "assets/img/plate-roast-chicken-potato.jpg",
+  "estimate": true
+ },
+ {
+  "id": "chicken-polenta-cucumber",
+  "name": "دجاج مشوي مع بولنتا وخيار وطماطم كرزية",
+  "name_en": "Grilled chicken with polenta, cucumber and cherry tomatoes",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "blurb": "دجاج مشوي مع بولنتا (دقيق الذرة) وخيار وطماطم كرزية.",
+  "method": "طيّب البولنتا فالماء ولا الحليب مع شوية ملح حتى تعقّد. شوي الدجاج. قطّع الخيار والطماطم وقدّم.",
+  "ing": [
+   [
+    "chicken_breast",
+    180
+   ],
+   [
+    "cornmeal",
+    70
+   ],
+   [
+    "cucumber",
+    100
+   ],
+   [
+    "tomato",
+    100
+   ],
+   [
+    "olive_oil",
+    5
+   ]
+  ],
+  "img": "assets/img/plate-chicken-polenta.jpg",
+  "estimate": true
+ },
+ {
+  "id": "salmon-rice-broccoli",
+  "name": "سلمون مع أرز أبيض وبروكلي",
+  "name_en": "Salmon with white rice and broccoli",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "بحري",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "blurb": "فيليه سلمون مشوي مع أرز أبيض وبروكلي مطيّب بالبخار.",
+  "method": "طيّب الأرز. بخّر البروكلي 5 دقائق. شوي السلمون بالزيت والليمون وقدّم كلشي.",
+  "ing": [
+   [
+    "salmon",
+    160
+   ],
+   [
+    "rice_white",
+    70
+   ],
+   [
+    "broccoli",
+    150
+   ],
+   [
+    "olive_oil",
+    5
+   ],
+   [
+    "lemon_juice",
+    10
+   ]
+  ],
+  "img": "assets/img/plate-salmon-rice-broccoli.jpg",
+  "estimate": true
+ },
+ {
+  "id": "fish-sweet-potato-corn",
+  "name": "سمك مشوي مع بطاطا حلوة وذرة وطماطم",
+  "name_en": "Grilled fish with sweet potato wedges, sweetcorn, tomato and cucumber",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "بحري",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 35,
+  "blurb": "سمك مشوي مع أصابع بطاطا حلوة فالفرن، ذرة، طماطم وخيار.",
+  "method": "قطّع البطاطا الحلوة أصابع وشويها فالفرن بالزيت. شوي السمك. زيد الذرة والطماطم والخيار.",
+  "ing": [
+   [
+    "white_fish",
+    180
+   ],
+   [
+    "sweet_potato",
+    200
+   ],
+   [
+    "corn",
+    80
+   ],
+   [
+    "tomato",
+    80
+   ],
+   [
+    "cucumber",
+    80
+   ],
+   [
+    "olive_oil",
+    6
+   ]
+  ],
+  "img": "assets/img/plate-fish-sweet-potato.jpg",
+  "estimate": true
+ },
+ {
+  "id": "chicken-couscous-cucumber",
+  "name": "دجاج مشوي مع كسكس وخيار وطماطم",
+  "name_en": "Grilled chicken with couscous, cucumber and tomato",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 25,
+  "blurb": "دجاج مشوي مع كسكس وخيار وطماطم.",
+  "method": "حضّر الكسكس. شوي الدجاج المتبّل. قطّع الخيار والطماطم وقدّم كلشي فطبق.",
+  "ing": [
+   [
+    "chicken_breast",
+    180
+   ],
+   [
+    "couscous",
+    70
+   ],
+   [
+    "cucumber",
+    100
+   ],
+   [
+    "tomato",
+    100
+   ],
+   [
+    "olive_oil",
+    5
+   ]
+  ],
+  "img": "assets/img/plate-chicken-couscous.jpg",
+  "estimate": true
  }
 ]
