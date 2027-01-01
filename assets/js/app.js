@@ -19,6 +19,7 @@
   };
   var result = null;
   var plan = null;
+  var planPicks = null;
 
   /* ---------- persisted profile ---------- */
   function loadProfile() {
@@ -57,88 +58,116 @@
     var floored = target < floor;
     if (floored) target = floor;
     var bmi = s.weight / Math.pow(s.height / 100, 2);
-    var pPerKg = s.goal === 'lose' ? 1.8 : (s.goal === 'gain' ? 1.8 : 1.6);
-    var protein = Math.min(s.weight * pPerKg, (target * 0.35) / 4);
-    var fat = (target * 0.27) / 9;
-    var carbs = Math.max(0, (target - protein * 4 - fat * 9) / 4);
+    var pPerKg = 1.8;
+    var protein = Math.min(s.weight * pPerKg, (target * 0.30) / 4);
+    protein = Math.max(protein, (target * 0.15) / 4);
+    var fat = (target * 0.28) / 9;
+    var carbs = Math.max(1, (target - protein * 4 - fat * 9) / 4);
     return {
       bmr: bmr, tdee: tdee, target: target, bmi: bmi, bmiCat: bmiCategory(bmi),
       protein: protein, fat: fat, carbs: carbs, floored: floored
     };
   }
 
-  function scoreMeal(meal, slot, r) {
-    var slotKcal = r.target * slot.share;
-    var portion = Math.min(1.5, Math.max(0.6, slotKcal / meal.kcal));
-    portion = Math.round(portion * 20) / 20;
-    var kcal = meal.kcal * portion;
-    var prot = meal.protein * portion;
-    var kcalFit = 1 - Math.min(1, Math.abs(kcal - slotKcal) / slotKcal);
-    var slotProtein = r.protein * slot.share;
-    var protFit = Math.min(1, prot / Math.max(1, slotProtein));
-    var score = 0.7 * kcalFit + 0.3 * protFit;
-    return {
-      meal: meal, portion: portion, kcal: kcal, protein: prot,
-      carbs: meal.carbs * portion, fat: meal.fat * portion, fiber: meal.fiber * portion,
-      match: Math.max(40, Math.min(99, Math.round(score * 100)))
-    };
+  /* ---------- اختيار الوجبات وتعديل الحصص ---------- */
+  var LO_PORTION = 0.6, HI_PORTION = 2.4;
+
+  function candidatesFor(slot, fixedId) {
+    var list = MEALS.filter(function (m) { return m.slots.indexOf(slot.key) > -1; });
+    if (fixedId) {
+      var chosen = list.filter(function (m) { return m.id === fixedId; })[0];
+      if (chosen) return [chosen];
+    }
+    return list;
   }
 
-  function buildPlan(r) {
-    var used = {};
-    var entries = SLOTS.map(function (slot) {
-      var items = MEALS.filter(function (m) { return m.slots.indexOf(slot.key) > -1; })
-        .map(function (m) { return scoreMeal(m, slot, r); })
-        .sort(function (a, b) { return b.match - a.match; });
-      var pick = 0;
-      for (var i = 0; i < items.length; i++) {
-        if (!used[items[i].meal.id]) { pick = i; break; }
+  function statsOf(combo, portions) {
+    var out = { kcal: 0, protein: 0, carbs: 0, fat: 0, fiber: 0 };
+    for (var i = 0; i < combo.length; i++) {
+      var m = combo[i], q = portions[i];
+      out.kcal += m.kcal * q;
+      out.protein += m.protein * q;
+      out.carbs += m.carbs * q;
+      out.fat += m.fat * q;
+      out.fiber += m.fiber * q;
+    }
+    return out;
+  }
+
+  /* خطأ الماكروز + وزن خفيف باش الحصص تبقى موزّعة على الخانات */
+  function errorFull(combo, portions, r) {
+    var e = errorOf(statsOf(combo, portions), r);
+    var penalty = 0;
+    for (var i = 0; i < combo.length; i++) {
+      var goal = r.target * SLOTS[i].share;
+      var d = (combo[i].kcal * portions[i]) / goal - 1;
+      penalty += d * d;
+    }
+    return e + 0.12 * penalty;
+  }
+
+  function errorOf(st, r) {
+    return Math.pow(st.kcal / r.target - 1, 2) +
+      Math.pow(st.protein / r.protein - 1, 2) +
+      Math.pow(st.carbs / r.carbs - 1, 2) +
+      Math.pow(st.fat / r.fat - 1, 2);
+  }
+
+  /* يقلّب الحصص ديال أربع وجبات باش السعرات والماكروز يوصلو للهدف */
+  function fitCombo(combo, r) {
+    var p = [1, 1, 1, 1];
+    var cur = errorFull(combo, p, r);
+    var step = 0.2;
+    for (var guard = 0; guard < 140 && step > 0.004; guard++) {
+      var improved = false;
+      for (var i = 0; i < 4; i++) {
+        for (var k = 0; k < 2; k++) {
+          var q = p.slice();
+          q[i] = Math.min(HI_PORTION, Math.max(LO_PORTION, q[i] + (k === 0 ? step : -step)));
+          var e = errorFull(combo, q, r);
+          if (e < cur - 1e-9) { p = q; cur = e; improved = true; }
+        }
       }
-      if (items[pick]) used[items[pick].meal.id] = true;
-      if (pick > 0) items.unshift(items.splice(pick, 1)[0]);
-      return { slot: slot, items: items, index: 0 };
+      if (!improved) step = step / 2;
+    }
+    var rounded = p.map(function (x) { return Math.round(x * 20) / 20; });
+    var st = statsOf(combo, rounded);
+    var dev = Math.max(
+      Math.abs(st.kcal / r.target - 1),
+      Math.abs(st.protein / r.protein - 1),
+      Math.abs(st.carbs / r.carbs - 1),
+      Math.abs(st.fat / r.fat - 1)
+    );
+    return { combo: combo, portions: rounded, stats: st, dev: dev };
+  }
+
+  function buildPlan(r, picks) {
+    var lists = SLOTS.map(function (slot) { return candidatesFor(slot, picks && picks[slot.key]); });
+    var best = null;
+    for (var a = 0; a < lists[0].length; a++)
+      for (var b = 0; b < lists[1].length; b++)
+        for (var c = 0; c < lists[2].length; c++)
+          for (var d = 0; d < lists[3].length; d++) {
+            var combo = [lists[0][a], lists[1][b], lists[2][c], lists[3][d]];
+            var seen = {}, dup = false;
+            for (var i = 0; i < 4; i++) {
+              if (seen[combo[i].id]) { dup = true; break; }
+              seen[combo[i].id] = 1;
+            }
+            if (dup) continue;
+            var fit = fitCombo(combo, r);
+            if (!best || fit.dev < best.dev - 1e-6) best = fit;
+          }
+    if (!best) return null;
+    var entries = SLOTS.map(function (slot, i) {
+      var m = best.combo[i], q = best.portions[i];
+      return {
+        slot: slot, meal: m, portion: q,
+        kcal: m.kcal * q, protein: m.protein * q, carbs: m.carbs * q, fat: m.fat * q, fiber: m.fiber * q,
+        share: Math.round(slot.share * 100)
+      };
     });
-    fitPlan(entries, r);
-    return entries;
-  }
-
-  function rescale(entry, portion) {
-    var it = entry.items[entry.index];
-    var m = it.meal;
-    it.portion = portion;
-    it.kcal = m.kcal * portion;
-    it.protein = m.protein * portion;
-    it.carbs = m.carbs * portion;
-    it.fat = m.fat * portion;
-    it.fiber = m.fiber * portion;
-    return it;
-  }
-
-  function rematch(entry, r) {
-    var it = entry.items[entry.index];
-    var slotKcal = r.target * entry.slot.share;
-    var kcalFit = 1 - Math.min(1, Math.abs(it.kcal - slotKcal) / slotKcal);
-    var slotProt = r.protein * entry.slot.share;
-    var protFit = Math.min(1, it.protein / Math.max(1, slotProt));
-    it.match = Math.max(40, Math.min(99, Math.round((0.7 * kcalFit + 0.3 * protFit) * 100)));
-  }
-
-  /* عدّل الحصص باش مجموع اليوم يوصل لهدف السعرات */
-  function fitPlan(entries, r) {
-    var sum = function () {
-      return entries.reduce(function (a, e) { return a + e.items[e.index].kcal; }, 0);
-    };
-    var total = sum();
-    if (!total) return;
-    var gap = (r.target - total) / r.target;
-    if (Math.abs(gap) < 0.015) { entries.forEach(function (e) { rematch(e, r); }); return; }
-    var factor = Math.min(1.35, Math.max(0.75, r.target / total));
-    entries.forEach(function (e) {
-      var p = Math.round(e.items[e.index].portion * factor * 20) / 20;
-      p = Math.min(2.2, Math.max(0.5, p));
-      rescale(e, p);
-      rematch(e, r);
-    });
+    return { entries: entries, totals: best.stats, dev: best.dev };
   }
 
   function ensureDayHead() {
@@ -205,7 +234,8 @@
       ? 'الهدف انضبط على الحد الأدنى الآمن (' + fmt(r.target) + ' سعرة).'
       : (state.goal === 'lose' ? 'عجز 20% تحت الصيانة.' : state.goal === 'gain' ? 'فائض 15% فوق الصيانة.' : 'على سعرات الصيانة.');
 
-    plan = buildPlan(r);
+    planPicks = null;
+    plan = buildPlan(r, planPicks);
     renderPlan();
     var hero = $('#heroTarget');
     if (hero) hero.textContent = fmt(r.target);
@@ -215,21 +245,29 @@
     return p === 1 ? 'حصة واحدة' : '× ' + (Math.round(p * 100) / 100) + ' حصة';
   }
 
+  function devClass(d) { return d <= 0.05 ? 'ok' : (d <= 0.10 ? 'warn' : 'bad'); }
+
+  function devText(val, goal) {
+    var d = (val / goal - 1) * 100;
+    return {
+      text: (d >= 0 ? '+' : '−') + Math.abs(Math.round(d)) + '%',
+      cls: devClass(Math.abs(d) / 100)
+    };
+  }
+
   function renderPlan() {
     var host = $('#planGrid');
     host.innerHTML = '';
-    var total = 0;
-    plan.forEach(function (entry) {
-      var it = entry.items[entry.index];
-      if (!it) return;
-      total += it.kcal;
+    if (!plan) return;
+
+    plan.entries.forEach(function (it) {
       var el = document.createElement('article');
       el.className = 'plan-card';
       el.innerHTML =
         '<div class="plan-media">' +
           '<img src="' + it.meal.img + '" alt="' + it.meal.alt + '" loading="lazy">' +
-          '<span class="plan-slot">' + entry.slot.label + '</span>' +
-          '<span class="match">مطابقة ' + it.match + '%</span>' +
+          '<span class="plan-slot">' + it.slot.label + '</span>' +
+          '<span class="match">' + Math.round((it.kcal / plan.totals.kcal) * 100) + '% من اليوم</span>' +
         '</div>' +
         '<div class="plan-body">' +
           '<h4>' + it.meal.name + '</h4>' +
@@ -242,38 +280,47 @@
           '</div>' +
           '<div class="plan-foot">' +
             '<span class="portion">' + portionLabel(it.portion) + '</span>' +
-            (entry.items.length > 1 ? '<button class="btn-swap" type="button" data-slot="' + entry.slot.key + '">بدّل الوجبة</button>' : '') +
+            '<button class="btn-swap" type="button" data-slot="' + it.slot.key + '">بدّل الوجبة</button>' +
           '</div>' +
         '</div>';
       host.appendChild(el);
     });
-    var pTot = 0, cTot = 0, fTot = 0;
-    plan.forEach(function (e) { var it = e.items[e.index]; pTot += it.protein; cTot += it.carbs; fTot += it.fat; });
-    var pct = Math.min(100, Math.round((total / result.target) * 100));
-    var macroBar = function (label, val, goal, cls) {
+
+    var t = plan.totals;
+    var kd = devText(t.kcal, result.target);
+    var row = function (label, val, goal, cls) {
       var w = Math.min(100, Math.round((val / Math.max(1, goal)) * 100));
-      return '<div class="dm-row"><span>' + label + '</span><i class="' + cls + '" style="--w:' + w + '%"></i><b>' +
-        fmt(val) + ' / ' + fmt(goal) + ' غ</b></div>';
+      var d = devText(val, goal);
+      return '<div class="dm-row"><span>' + label + '</span><i class="' + cls + '" style="--w:' + w + '%"></i>' +
+        '<b>' + fmt(val) + ' / ' + fmt(goal) + ' غ</b><em class="' + d.cls + '">' + d.text + '</em></div>';
     };
     var dayBox = ensureDayHead();
-    if (dayBox) dayBox.innerHTML =
-      '<div class="day-total"><b>' + fmt(total) + '</b><span>من ' + fmt(result.target) + ' سعرة</span>' +
-      '<em style="--p:' + pct + '%">' + pct + '% من هدف اليوم</em></div>' +
-      '<div class="day-macros">' +
-        macroBar('بروتين', pTot, result.protein, 'p') +
-        macroBar('كارب', cTot, result.carbs, 'c') +
-        macroBar('دهون', fTot, result.fat, 'f') +
-      '</div>';
+    if (dayBox) {
+      dayBox.innerHTML =
+        '<div class="day-total"><b>' + fmt(t.kcal) + '</b><span>من ' + fmt(result.target) + ' سعرة</span>' +
+        '<em class="' + kd.cls + '" style="--p:' + Math.min(100, Math.round((t.kcal / result.target) * 100)) + '%">' +
+        kd.text + ' عن هدف السعرات</em></div>' +
+        '<div class="day-macros">' +
+          row('بروتين', t.protein, result.protein, 'p') +
+          row('كارب', t.carbs, result.carbs, 'c') +
+          row('دهون', t.fat, result.fat, 'f') +
+        '</div>';
+    }
 
-    var diff = Math.round(total - result.target);
+    var diff = t.kcal - result.target;
+    var balance = Math.max(
+      Math.abs(t.protein / result.protein - 1),
+      Math.abs(t.carbs / result.carbs - 1),
+      Math.abs(t.fat / result.fat - 1)
+    );
+    var verdict = balance <= 0.05
+      ? 'الماكروز الأربعة داخل ±5% من الهدف.'
+      : (balance <= 0.10
+        ? 'الماكروز الأربعة داخل ±10% من الهدف.'
+        : 'أقرب تركيبة من المكتبة الحالية، الفرق الأكبر ' + Math.round(balance * 100) + '%، بدّل وجبة إلا بغيت تقرّب أكثر.');
     var sign = diff > 0 ? '+' : '−';
-    var advice = Math.abs(diff) <= 120
-      ? 'الفرق طبيعي، الحصص مقرّبة.'
-      : (diff < 0
-        ? 'الخطة أقل من هدفك، زيد سناك خفيف أو حصة إضافية من أي وجبة.'
-        : 'الخطة أعلى من هدفك، نقّص حصة السناك أو جزء من الغداء.');
-    $('#planTotal').innerHTML = 'مجموع الخطة <b>' + fmt(total) + '</b> سعرة، وهدفك <b>' + fmt(result.target) +
-      '</b> سعرة (الفرق ' + sign + fmt(Math.abs(diff)) + '). ' + advice;
+    $('#planTotal').innerHTML = 'مجموع اليوم <b>' + fmt(t.kcal) + '</b> سعرة مقابل هدف <b>' + fmt(result.target) +
+      '</b> سعرة (' + sign + fmt(Math.abs(diff)) + '). ' + verdict;
   }
 
   /* ---------- render: library ---------- */
@@ -320,14 +367,12 @@
     var suggestion = '';
     if (result && plan) {
       var found = null;
-      plan.forEach(function (e) {
-        e.items.forEach(function (it) {
-          if (it.meal.id === id && (!found || it.match > found.match)) found = it;
-        });
+      plan.entries.forEach(function (it) {
+        if (it.meal.id === id) found = it;
       });
       if (found) {
-        suggestion = '<div class="modal-fit"><span>حصتك المقترحة</span><b>' + portionLabel(found.portion) +
-          '</b><span>' + fmt(found.kcal) + ' سعرة · ' + fmt(found.protein) + ' غ بروتين · مطابقة ' + found.match + '%</span></div>';
+        suggestion = '<div class="modal-fit"><span>حصتك المقترحة فخطة اليوم</span><b>' + portionLabel(found.portion) +
+          '</b><span>' + fmt(found.kcal) + ' سعرة · ' + fmt(found.protein) + ' غ بروتين · ' + found.slot.label + '</span></div>';
       }
     }
     $('#modalBody').innerHTML =
@@ -420,10 +465,17 @@
       var btn = e.target.closest('.btn-swap');
       if (!btn) return;
       var key = btn.getAttribute('data-slot');
-      plan.forEach(function (entry) {
-        if (entry.slot.key === key) entry.index = (entry.index + 1) % entry.items.length;
-      });
-      fitPlan(plan, result);
+      if (!plan || !result) return;
+      var slot = SLOTS.filter(function (s) { return s.key === key; })[0];
+      var list = MEALS.filter(function (m) { return m.slots.indexOf(key) > -1; });
+      var current = null;
+      plan.entries.forEach(function (e) { if (e.slot.key === key) current = e.meal.id; });
+      var idx = 0;
+      list.forEach(function (m, i) { if (m.id === current) idx = i; });
+      var next = list[(idx + 1) % list.length].id;
+      planPicks = planPicks || {};
+      planPicks[key] = next;
+      plan = buildPlan(result, planPicks);
       renderPlan();
     });
 
@@ -452,10 +504,11 @@
     $('#copyPlan').addEventListener('click', function () {
       if (!plan) return;
       var lines = ['خطة NutriPlan اليومية (' + fmt(result.target) + ' سعرة)'];
-      plan.forEach(function (entry) {
-        var it = entry.items[entry.index];
-        if (it) lines.push('- ' + entry.slot.label + ': ' + it.meal.name + ' (' + portionLabel(it.portion) + '، ' + fmt(it.kcal) + ' سعرة)');
+      plan.entries.forEach(function (it) {
+        lines.push('- ' + it.slot.label + ': ' + it.meal.name + ' (' + portionLabel(it.portion) + '، ' + fmt(it.kcal) + ' سعرة)');
       });
+      var tt = plan.totals;
+      lines.push('المجموع: ' + fmt(tt.kcal) + ' سعرة · بروتين ' + fmt(tt.protein) + ' غ · كارب ' + fmt(tt.carbs) + ' غ · دهون ' + fmt(tt.fat) + ' غ');
       lines.push('القيم تقديرية وليست نصيحة طبية.');
       var text = lines.join('\n');
       var btn = $('#copyPlan');
