@@ -293,7 +293,7 @@
       var w = Math.min(100, Math.round((val / Math.max(1, goal)) * 100));
       var d = devText(val, goal);
       return '<div class="dm-row"><span>' + label + '</span><i class="' + cls + '" style="--w:' + w + '%"></i>' +
-        '<b>' + fmt(val) + ' / ' + fmt(goal) + ' غ</b><em class="' + d.cls + '">' + d.text + '</em></div>';
+        '<b>' + fmt(val) + ' / ' + fmt(goal) + ' غ</b><em class="' + d.cls + '" dir="ltr">' + d.text + '</em></div>';
     };
     var dayBox = ensureDayHead();
     if (dayBox) {
