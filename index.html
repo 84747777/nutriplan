@@ -3,202 +3,282 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NutriPlan — حاسبة السعرات والماكروز</title>
-<meta name="description" content="حاسبة عربية للسعرات الحرارية: BMR بمعادلة Mifflin-St Jeor، TDEE، مؤشر كتلة الجسم BMI، ماكروز يومية، واقتراح وجبات.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%A5%97%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css">
+<title>NutriPlan — وجبات كاملة محسوبة على قياسك</title>
+<meta name="description" content="NutriPlan: وجبات حقيقية بالصور وقيمها الغذائية. دخّل عمرك وطولك ووزنك، ونحسب سعراتك وماكروزك ونقترح خطة يوم كامل بحصص معدّلة على هدفك.">
+<meta name="theme-color" content="#070a08">
+<meta property="og:title" content="NutriPlan — وجبات كاملة محسوبة على قياسك">
+<meta property="og:description" content="تسع وجبات حقيقية بالصور والقيم الغذائية، وخطة يوم كامل مبنية على عمرك وطولك ووزنك وهدفك.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://84747777.github.io/nutriplan/">
+<meta property="og:image" content="https://84747777.github.io/nutriplan/assets/img/meal-1.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d9b26a'/%3E%3Ccircle cx='16' cy='16' r='8.5' fill='none' stroke='%2310140c' stroke-width='2.2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2310140c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#calculator">تجاوز إلى الحاسبة</a>
 
-<header class="site-header">
-  <div class="wrap">
-    <p class="brand">NutriPlan</p>
-    <h1>حاسبة السعرات والماكروز اليومية</h1>
-    <p class="tagline">BMR و TDEE و BMI مع توزيع الماكروز واقتراح وجبات، بالمعادلات المعروفة.</p>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="NutriPlan الصفحة الرئيسية">
+      <span class="mark">N</span>
+      <span>NutriPlan<small>MEALS &amp; NUMBERS</small></span>
+    </a>
+    <nav class="nav-links" aria-label="روابط الصفحة">
+      <a href="#how">كيف يخدم</a>
+      <a href="#calc">احسب احتياجك</a>
+      <a href="#meals">الوجبات</a>
+      <a href="#notes">تنبيه</a>
+    </nav>
+    <a class="btn btn-gold" href="#calc">احسب خطتي</a>
   </div>
 </header>
 
-<main class="wrap">
+<main id="top">
 
-  <section class="card" id="calculator" aria-labelledby="form-title">
-    <h2 id="form-title">بياناتك</h2>
-
-    <form id="calc-form" novalidate>
-      <fieldset class="group">
-        <legend>الجنس</legend>
-        <div class="radio-row">
-          <label class="radio">
-            <input type="radio" name="gender" value="male" checked>
-            <span>ذكر</span>
-          </label>
-          <label class="radio">
-            <input type="radio" name="gender" value="female">
-            <span>أنثى</span>
-          </label>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <img class="hero-img" src="assets/img/meal-1.jpg" alt="مائدة فيها حوت مشوي وسلطة وخبز كامل وزيتون وكأس ماء بالليمون">
+    <div class="hero-veil"></div>
+    <div class="wrap hero-in">
+      <div>
+        <p class="eyebrow">وجبات حقيقية · أرقام واضحة</p>
+        <h1>وجبات كاملة،<br><em>محسوبة على قياسك.</em></h1>
+        <p class="lead">تسع وجبات حقيقية، كل وحدة بصورتها وقيمها الغذائية كاملة. تدخّل عمرك وطولك ووزنك، ونحسب سعراتك وماكروزك ونقترح خطة يوم كامل بحصص معدّلة على هدفك.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#calc">احسب خطتي الآن</a>
+          <a class="btn btn-ghost" href="#meals">شوف الوجبات</a>
         </div>
-      </fieldset>
-
-      <div class="grid">
-        <div class="field">
-          <label for="age">العمر <span class="unit">(سنة)</span></label>
-          <input id="age" name="age" type="number" inputmode="numeric" min="10" max="100" step="1"
-                 placeholder="25" aria-describedby="age-error" autocomplete="off">
-          <p class="field-error" id="age-error" role="alert"></p>
+        <ul class="hero-stats">
+          <li><b>9</b>وجبات موثّقة بالصور</li>
+          <li><b>4</b>وجبات في خطة اليوم</li>
+          <li><b>Mifflin</b>معادلة السعرات</li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="مثال على هدف يومي">
+        <div class="hc-top"><span>هدفك اليومي</span><span>مثال</span></div>
+        <div class="hc-num"><span id="heroTarget">2,140</span><small>سعرة</small></div>
+        <div class="hc-bars">
+          <div class="hc-bar"><span>بروتين</span><i style="--w:38%;--c:var(--gold)"></i><span>148 غ</span></div>
+          <div class="hc-bar"><span>كارب</span><i style="--w:52%;--c:var(--olive)"></i><span>205 غ</span></div>
+          <div class="hc-bar"><span>دهون</span><i style="--w:26%;--c:var(--blue)"></i><span>64 غ</span></div>
         </div>
-
-        <div class="field">
-          <label for="weight">الوزن <span class="unit">(كغ)</span></label>
-          <input id="weight" name="weight" type="number" inputmode="decimal" min="30" max="300" step="0.1"
-                 placeholder="70" aria-describedby="weight-error" autocomplete="off">
-          <p class="field-error" id="weight-error" role="alert"></p>
-        </div>
-
-        <div class="field">
-          <label for="height">الطول <span class="unit">(سم)</span></label>
-          <input id="height" name="height" type="number" inputmode="numeric" min="100" max="250" step="1"
-                 placeholder="175" aria-describedby="height-error" autocomplete="off">
-          <p class="field-error" id="height-error" role="alert"></p>
-        </div>
-
-        <div class="field">
-          <label for="activity">مستوى النشاط</label>
-          <select id="activity" name="activity" aria-describedby="activity-error">
-            <option value="sedentary">قليل الحركة (بدون رياضة)</option>
-            <option value="light">نشاط خفيف (1–3 أيام/أسبوع)</option>
-            <option value="moderate" selected>نشاط متوسط (3–5 أيام/أسبوع)</option>
-            <option value="active">نشاط عالٍ (6–7 أيام/أسبوع)</option>
-            <option value="very_active">نشاط مرتفع جداً (عمل بدني)</option>
-          </select>
-          <p class="field-error" id="activity-error" role="alert"></p>
-        </div>
-      </div>
-
-      <fieldset class="group">
-        <legend>الهدف</legend>
-        <div class="radio-row">
-          <label class="radio">
-            <input type="radio" name="goal" value="lose">
-            <span>خسارة الوزن <span class="hint">(−500 سعرة)</span></span>
-          </label>
-          <label class="radio">
-            <input type="radio" name="goal" value="maintain" checked>
-            <span>الحفاظ على الوزن</span>
-          </label>
-          <label class="radio">
-            <input type="radio" name="goal" value="gain">
-            <span>زيادة الوزن <span class="hint">(+300 سعرة)</span></span>
-          </label>
-        </div>
-      </fieldset>
-
-      <div class="actions">
-        <button type="submit" class="btn primary">احسب</button>
-        <button type="reset" class="btn ghost" id="reset-btn">إعادة تعيين</button>
-      </div>
-
-      <p class="form-error" id="form-error" role="alert" hidden></p>
-    </form>
-  </section>
-
-  <section id="results" hidden aria-live="polite" aria-labelledby="results-title">
-    <h2 id="results-title" class="section-title">النتائج</h2>
-
-    <div class="stats">
-      <div class="stat">
-        <p class="stat-label">BMR — سعرات الراحة</p>
-        <p class="stat-value"><span id="out-bmr">0</span> <span class="stat-unit">سعرة/يوم</span></p>
-        <p class="stat-note">Mifflin-St Jeor</p>
-      </div>
-      <div class="stat">
-        <p class="stat-label">TDEE — سعرات الصيانة</p>
-        <p class="stat-value"><span id="out-tdee">0</span> <span class="stat-unit">سعرة/يوم</span></p>
-        <p class="stat-note">BMR × <span id="out-factor">1.55</span></p>
-      </div>
-      <div class="stat accent">
-        <p class="stat-label">هدف السعرات اليومي</p>
-        <p class="stat-value"><span id="out-target">0</span> <span class="stat-unit">سعرة/يوم</span></p>
-        <p class="stat-note" id="out-goal-note">الحفاظ على الوزن</p>
-      </div>
-      <div class="stat">
-        <p class="stat-label">مؤشر كتلة الجسم (BMI)</p>
-        <p class="stat-value"><span id="out-bmi">0</span> <span class="stat-unit">kg/m²</span></p>
-        <p class="stat-note"><span class="badge" id="out-bmi-cat">—</span></p>
-      </div>
-    </div>
-
-    <div class="card">
-      <h3>الماكروز اليومية</h3>
-      <p class="card-sub">بروتين 1.8 غ/كغ من وزنك، دهون 25% من السعرات، والباقي كارب.</p>
-
-      <ul class="macros">
-        <li class="macro">
-          <div class="macro-head">
-            <span class="macro-name">بروتين</span>
-            <span class="macro-value"><span id="out-protein">0</span> غ</span>
-          </div>
-          <div class="bar" role="img" aria-label="نسبة سعرات البروتين من المجموع">
-            <span class="bar-fill protein" id="bar-protein"></span>
-          </div>
-          <p class="macro-note"><span id="out-protein-kcal">0</span> سعرة</p>
-        </li>
-        <li class="macro">
-          <div class="macro-head">
-            <span class="macro-name">دهون</span>
-            <span class="macro-value"><span id="out-fat">0</span> غ</span>
-          </div>
-          <div class="bar" role="img" aria-label="نسبة سعرات الدهون">
-            <span class="bar-fill fat" id="bar-fat"></span>
-          </div>
-          <p class="macro-note"><span id="out-fat-kcal">0</span> سعرة</p>
-        </li>
-        <li class="macro">
-          <div class="macro-head">
-            <span class="macro-name">كارب</span>
-            <span class="macro-value"><span id="out-carbs">0</span> غ</span>
-          </div>
-          <div class="bar" role="img" aria-label="نسبة سعرات الكارب">
-            <span class="bar-fill carbs" id="bar-carbs"></span>
-          </div>
-          <p class="macro-note"><span id="out-carbs-kcal">0</span> سعرة</p>
-        </li>
-      </ul>
-
-      <p class="macro-check">
-        مجموع سعرات الماكروز: <strong><span id="out-macro-total">0</span> سعرة</strong>
-        من أصل <strong><span id="out-macro-target">0</span> سعرة</strong>
-        <span class="muted">(الفرق <span id="out-macro-diff">0</span> سعرة، ناتج عن التقريب)</span>
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="meals-head">
-        <h3>اقتراح وجبات لليوم</h3>
-        <button type="button" class="btn small ghost" id="shuffle-btn">بدّل الاقتراح</button>
-      </div>
-      <p class="card-sub">الحصص معدّلة حسب هدف السعرات: لكل وجبة نسبة من الهدف (فطور 25%، غداء 35%، عشاء 30%، سناك 10%).</p>
-      <ul class="meals" id="meals-list"></ul>
+      </aside>
     </div>
   </section>
 
-  <section class="card disclaimer" aria-labelledby="disclaimer-title">
-    <h2 id="disclaimer-title" class="disclaimer-title">تنبيه مهم</h2>
-    <ul>
-      <li>هذا الحساب تقريبي ويعتمد على معادلات معروفة (<span class="ltr">Mifflin-St Jeor</span> وتصنيف منظمة الصحة العالمية لـ <span class="ltr">BMI</span>)، وليس تحليلاً طبياً.</li>
-      <li>ليس نصيحة طبية أو غذائية شخصية. إذا كنت حاملاً، أو تعاني من مرض مزمن، أو تتناول أدوية، أو لديك اضطراب في الأكل، فاستشر طبيباً أو أخصائي تغذية.</li>
-      <li>الحساب مخصص للبالغين (18 سنة وأكثر). الأطفال والمراهقون يحتاجون تقييماً مختلفاً.</li>
-      <li>قد تختلف الأرقام حسب الجسم والحالة الصحية ومستوى النشاط الحقيقي. راقب النتائج على مدى أسابيع ثم عدّل.</li>
-    </ul>
+  <!-- ================= HOW ================= -->
+  <section class="sec" id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">كيف يخدم</span>
+        <h2>ثلاث خطوات، وبعدها عندك خطة يوم كامل</h2>
+        <p>بلا تسجيل وبلا تطبيق تحمّله. كل شي كيتم في الصفحة، والبيانات كتبقى في متصفحك.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <span class="num">01</span>
+          <h3>دخّل بياناتك</h3>
+          <p>العمر، الطول، الوزن، الجنس، ومستوى الحركة. أربع خانات وهدف واحد، وخلاص.</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">02</span>
+          <h3>نحسب احتياجك</h3>
+          <p>سعرات الراحة BMR، سعرات الصيانة TDEE، مؤشر كتلة الجسم، والهدف اليومي مع توزيع الماكروز.</p>
+        </article>
+        <article class="step reveal">
+          <span class="num">03</span>
+          <h3>نقترح وجباتك</h3>
+          <p>لكل فطور وغداء وعشاء وسناك، نختار الوجبة الأقرب لأرقامك ونعدّل الحصة، ونوريك القيم بعد التعديل.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALC ================= -->
+  <section class="sec" id="calc" style="padding-top:24px">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">الحساب</span>
+        <h2>احسب احتياجك اليومي</h2>
+        <p>النتائج تقديرية بمعادلات معروفة، ماشي تحليل طبي. استعملها كنقطة بداية وراقب جسمك على مدى أسابيع.</p>
+      </div>
+
+      <div class="calc-wrap">
+        <form class="panel reveal" id="profileForm" novalidate>
+          <h3>بياناتك</h3>
+          <p class="sub">دقيقة واحدة، وبلا تسجيل.</p>
+
+          <div class="field">
+            <div class="field-top"><label for="age">العمر</label><output id="ageOut">25<small>سنة</small></output></div>
+            <input type="range" id="age" min="18" max="80" step="1" value="25" aria-label="العمر">
+          </div>
+
+          <div class="field">
+            <div class="field-top"><label for="height">الطول</label><output id="heightOut">175<small>سم</small></output></div>
+            <input type="range" id="height" min="140" max="210" step="1" value="175" aria-label="الطول بالسنتيمتر">
+          </div>
+
+          <div class="field">
+            <div class="field-top"><label for="weight">الوزن</label><output id="weightOut">75<small>كغ</small></output></div>
+            <input type="range" id="weight" min="40" max="140" step="1" value="75" aria-label="الوزن بالكيلوغرام">
+          </div>
+
+          <div class="field">
+            <div class="field-top"><label>الجنس</label></div>
+            <div class="seg-row">
+              <label class="seg on"><input type="radio" name="sex" value="male" checked> رجل</label>
+              <label class="seg"><input type="radio" name="sex" value="female"> امرأة</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="field-top"><label for="activity">مستوى الحركة</label></div>
+            <select id="activity">
+              <option value="1.2">قليل الحركة (شغل مكتبي، بلا رياضة)</option>
+              <option value="1.375">نشاط خفيف (رياضة 1-3 أيام)</option>
+              <option value="1.55" selected>نشاط متوسط (رياضة 3-5 أيام)</option>
+              <option value="1.725">نشاط عالي (رياضة 6-7 أيام)</option>
+              <option value="1.9">نشاط عالي بزاف (عمل بدني + رياضة)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <div class="field-top"><label>الهدف</label></div>
+            <div class="seg-row">
+              <label class="seg"><input type="radio" name="goal" value="lose"> خسارة</label>
+              <label class="seg on"><input type="radio" name="goal" value="maintain" checked> ثبات</label>
+              <label class="seg"><input type="radio" name="goal" value="gain"> زيادة</label>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-gold" type="submit">احسب خطتي</button>
+            <span class="form-hint">الحساب للبالغين (18 سنة وأكثر).</span>
+          </div>
+        </form>
+
+        <div class="panel reveal" aria-live="polite">
+          <h3>النتائج</h3>
+          <p class="sub" id="targetHint">دخّل بياناتك واضغط «احسب خطتي» باش تبان الأرقام هنا.</p>
+
+          <div class="results" id="results" hidden>
+            <div class="stats">
+              <div class="stat">
+                <span class="lbl">BMR · سعرات الراحة</span>
+                <b><span id="statBmr">0</span><small>سعرة</small></b>
+                <span class="stat-note">Mifflin-St Jeor</span>
+              </div>
+              <div class="stat">
+                <span class="lbl">TDEE · سعرات الصيانة</span>
+                <b><span id="statTdee">0</span><small>سعرة</small></b>
+                <span class="stat-note">BMR × مستوى الحركة</span>
+              </div>
+              <div class="stat gold">
+                <span class="lbl">هدفك اليومي</span>
+                <b><span id="statTarget">0</span><small>سعرة</small></b>
+                <span class="stat-note" id="goalNote">حسب الهدف المختار</span>
+              </div>
+              <div class="stat">
+                <span class="lbl">مؤشر كتلة الجسم</span>
+                <b><span id="statBmi">0</span><small>kg/m²</small></b>
+                <span class="stat-note" id="statBmiCat">—</span>
+              </div>
+            </div>
+
+            <div class="macros">
+              <div class="donut" id="donut" role="img" aria-label="توزيع الماكروز">
+                <div class="donut-center"><b id="donutCenter">0</b><span>سعرة</span></div>
+              </div>
+              <div class="macro-list">
+                <div class="macro-row"><i class="dot dot-p"></i><span class="name">بروتين</span><span class="val" id="macroP">0 غ</span></div>
+                <div class="macro-row"><i class="dot dot-c"></i><span class="name">كارب</span><span class="val" id="macroC">0 غ</span></div>
+                <div class="macro-row"><i class="dot dot-f"></i><span class="name">دهون</span><span class="val" id="macroF">0 غ</span></div>
+                <p id="macroNote">—</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="results" id="planSection" hidden>
+        <div class="plan-head">
+          <div>
+            <h3>خطة اليوم المقترحة</h3>
+            <p>الحصص معدّلة حسب هدفك: فطور 25% · غداء 35% · عشاء 30% · سناك 10% من السعرات.</p>
+          </div>
+        </div>
+        <div class="plan-grid" id="planGrid"></div>
+        <p class="plan-total" id="planTotal"></p>
+        <div class="results-actions">
+          <button class="btn btn-ghost" type="button" id="copyPlan">انسخ الخطة</button>
+          <a class="btn btn-ghost" href="#meals">بدّل من مكتبة الوجبات</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MEALS ================= -->
+  <section class="sec" id="meals">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">المكتبة</span>
+        <h2>تسع وجبات، كل وحدة بصورة وقيمها</h2>
+        <p>اضغط على أي وجبة باش تشوف المكوّنات والقيم الغذائية كاملة، وحصتك المقترحة إذا حسبت خطتك.</p>
+      </div>
+      <div class="chips" role="group" aria-label="تصفية الوجبات">
+        <button class="chip on" type="button" data-filter="all">الكل</button>
+        <button class="chip" type="button" data-filter="slot:breakfast">فطور</button>
+        <button class="chip" type="button" data-filter="slot:lunch">غداء</button>
+        <button class="chip" type="button" data-filter="slot:dinner">عشاء</button>
+        <button class="chip" type="button" data-filter="slot:snack">سناك</button>
+        <button class="chip" type="button" data-filter="tag:بحري">بحري</button>
+        <button class="chip" type="button" data-filter="tag:نباتي">نباتي</button>
+        <button class="chip" type="button" data-filter="tag:عالي البروتين">عالي البروتين</button>
+        <button class="chip" type="button" data-filter="tag:سريع">سريع</button>
+      </div>
+      <div class="grid" id="mealsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= NOTES ================= -->
+  <section class="sec" id="notes" style="padding-top:20px">
+    <div class="wrap">
+      <div class="disclaimer reveal">
+        <h2>اقرأ هذا قبل ما تعتمد الأرقام</h2>
+        <ul>
+          <li>الحساب تقريبي، مبني على معادلة Mifflin-St Jeor وتصنيف منظمة الصحة العالمية لـ BMI. ماشي تحليل طبي ولا نصيحة غذائية شخصية.</li>
+          <li>القيم الغذائية لكل وجبة تقديرية لحصة واحدة كما في الصورة، وكتختلف حسب العلامة التجارية وطريقة الطهي.</li>
+          <li>إذا كنت حامل، أو عندك مرض مزمن، أو كتاخد أدوية، أو عندك اضطراب في الأكل، استشر طبيب أو أخصائي تغذية قبل أي تغيير.</li>
+          <li>الحساب للبالغين (18 سنة وأكثر). الأطفال والمراهقون كيحتاجو تقييم مختلف.</li>
+          <li>راقب النتائج على مدى 2 إلى 3 أسابيع، وإذا الوزن ما تحركش، عدّل السعرات ب 100 إلى 200 سعرة.</li>
+        </ul>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <p>NutriPlan — صفحة ساكنة بلا مكتبات خارجية. المعادلات: <span class="ltr">Mifflin-St Jeor (1990)</span> وتصنيف منظمة الصحة العالمية لـ <span class="ltr">BMI</span>.</p>
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p>NutriPlan · صفحة ساكنة بلا مكتبات خارجية. المعادلات: Mifflin-St Jeor (1990) وتصنيف منظمة الصحة العالمية.</p>
+    <nav class="footer-links" aria-label="روابط">
+      <a href="https://github.com/84747777/nutriplan" target="_blank" rel="noopener">GitHub</a>
+      <a href="calculator.html">الحاسبة الكلاسيكية</a>
+      <a href="#top">فوق</a>
+    </nav>
   </div>
 </footer>
 
-<script src="nutrition.js"></script>
-<script src="app.js"></script>
+<!-- ================= MODAL ================= -->
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="تفاصيل الوجبة">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="سد النافذة">✕</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="assets/js/meals.js"></script>
+<script src="assets/js/app.js"></script>
 </body>
 </html>
