@@ -1,0 +1,1262 @@
+{
+ "chicken_breast": {
+  "ar": "صدور دجاج",
+  "fdc_id": 171477,
+  "usda": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+  "per100": {
+   "kcal": 165.0,
+   "protein": 31.0,
+   "carbs": 0.0,
+   "fat": 3.6,
+   "fiber": 0.0
+  }
+ },
+ "chicken_thigh": {
+  "ar": "أفخاذ دجاج",
+  "fdc_id": 172388,
+  "usda": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+  "per100": {
+   "kcal": 179.0,
+   "protein": 24.8,
+   "carbs": 0.0,
+   "fat": 8.2,
+   "fiber": 0.0
+  }
+ },
+ "lamb": {
+  "ar": "لحم غنم مقطع",
+  "fdc_id": 172509,
+  "usda": "Lamb, cubed for stew or kabob (leg and shoulder), separable lean only, trimmed to 1/4\" fat, cooked, braised",
+  "per100": {
+   "kcal": 223.0,
+   "protein": 33.7,
+   "carbs": 0.0,
+   "fat": 8.8,
+   "fiber": 0.0
+  }
+ },
+ "beef_chuck": {
+  "ar": "لحم بقر للطاجين",
+  "fdc_id": 171205,
+  "usda": "Beef, chuck for stew, separable lean and fat, choice, cooked, braised",
+  "per100": {
+   "kcal": 194.0,
+   "protein": 32.5,
+   "carbs": 0.0,
+   "fat": 7.1,
+   "fiber": 0.0
+  }
+ },
+ "ground_beef": {
+  "ar": "لحم مفروم",
+  "fdc_id": 174033,
+  "usda": "Beef, ground, 85% lean meat / 15% fat, patty, cooked, pan-broiled",
+  "per100": {
+   "kcal": 232.0,
+   "protein": 24.6,
+   "carbs": 0.0,
+   "fat": 14.0,
+   "fiber": 0.0
+  }
+ },
+ "sardines": {
+  "ar": "سردين",
+  "fdc_id": 175139,
+  "usda": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
+  "per100": {
+   "kcal": 208.0,
+   "protein": 24.6,
+   "carbs": 0.0,
+   "fat": 11.4,
+   "fiber": 0.0
+  }
+ },
+ "white_fish": {
+  "ar": "حوت أبيض",
+  "fdc_id": 171956,
+  "usda": "Fish, cod, Atlantic, cooked, dry heat",
+  "per100": {
+   "kcal": 105.0,
+   "protein": 22.8,
+   "carbs": 0.0,
+   "fat": 0.9,
+   "fiber": 0.0
+  }
+ },
+ "tuna_water": {
+  "ar": "تونة في الماء",
+  "fdc_id": 175158,
+  "usda": "Fish, tuna, white, canned in water, drained solids",
+  "per100": {
+   "kcal": 128.0,
+   "protein": 23.6,
+   "carbs": 0.0,
+   "fat": 3.0,
+   "fiber": 0.0
+  }
+ },
+ "chickpeas": {
+  "ar": "حمص مسلوق",
+  "fdc_id": 173757,
+  "usda": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+  "per100": {
+   "kcal": 164.0,
+   "protein": 8.9,
+   "carbs": 27.4,
+   "fat": 2.6,
+   "fiber": 7.6
+  }
+ },
+ "lentils": {
+  "ar": "عدس مسلوق",
+  "fdc_id": 172421,
+  "usda": "Lentils, mature seeds, cooked, boiled, without salt",
+  "per100": {
+   "kcal": 116.0,
+   "protein": 9.0,
+   "carbs": 20.1,
+   "fat": 0.4,
+   "fiber": 7.9
+  }
+ },
+ "white_beans": {
+  "ar": "لوبيا بيضاء مسلوقة",
+  "fdc_id": 175203,
+  "usda": "Beans, white, mature seeds, cooked, boiled, without salt",
+  "per100": {
+   "kcal": 139.0,
+   "protein": 9.7,
+   "carbs": 25.1,
+   "fat": 0.3,
+   "fiber": 6.3
+  }
+ },
+ "fava": {
+  "ar": "فول مسلوق",
+  "fdc_id": 173753,
+  "usda": "Broadbeans (fava beans), mature seeds, cooked, boiled, without salt",
+  "per100": {
+   "kcal": 110.0,
+   "protein": 7.6,
+   "carbs": 19.6,
+   "fat": 0.4,
+   "fiber": 5.4
+  }
+ },
+ "rice_white": {
+  "ar": "أرز أبيض مطبوخ",
+  "fdc_id": 169753,
+  "usda": "Rice, white, long-grain, regular, cooked, enriched, with salt",
+  "per100": {
+   "kcal": 130.0,
+   "protein": 2.7,
+   "carbs": 28.2,
+   "fat": 0.3,
+   "fiber": 0.4
+  }
+ },
+ "rice_brown": {
+  "ar": "أرز بني مطبوخ",
+  "fdc_id": 169704,
+  "usda": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 123.0,
+   "protein": 2.7,
+   "carbs": 25.6,
+   "fat": 1.0,
+   "fiber": 1.6
+  }
+ },
+ "couscous": {
+  "ar": "كسكس مطبوخ",
+  "fdc_id": 169700,
+  "usda": "Couscous, cooked",
+  "per100": {
+   "kcal": 112.0,
+   "protein": 3.8,
+   "carbs": 23.2,
+   "fat": 0.2,
+   "fiber": 1.4
+  }
+ },
+ "semolina": {
+  "ar": "سميد",
+  "fdc_id": 168933,
+  "usda": "Semolina, unenriched",
+  "per100": {
+   "kcal": 360.0,
+   "protein": 12.7,
+   "carbs": 72.8,
+   "fat": 1.1,
+   "fiber": 3.9
+  }
+ },
+ "flour_white": {
+  "ar": "دقيق أبيض",
+  "fdc_id": 168894,
+  "usda": "Wheat flour, white, all-purpose, enriched, bleached",
+  "per100": {
+   "kcal": 364.0,
+   "protein": 10.3,
+   "carbs": 76.3,
+   "fat": 1.0,
+   "fiber": 2.7
+  }
+ },
+ "flour_whole": {
+  "ar": "دقيق كامل",
+  "fdc_id": 168944,
+  "usda": "Wheat flour, whole-grain, soft wheat",
+  "per100": {
+   "kcal": 332.0,
+   "protein": 9.6,
+   "carbs": 74.5,
+   "fat": 1.9,
+   "fiber": 13.1
+  }
+ },
+ "pasta_dry": {
+  "ar": "معكرونة جافة",
+  "fdc_id": 169736,
+  "usda": "Pasta, dry, enriched",
+  "per100": {
+   "kcal": 371.0,
+   "protein": 13.0,
+   "carbs": 74.7,
+   "fat": 1.5,
+   "fiber": 3.2
+  }
+ },
+ "bread_whole": {
+  "ar": "خبز كامل",
+  "fdc_id": 172688,
+  "usda": "Bread, whole-wheat, commercially prepared",
+  "per100": {
+   "kcal": 252.0,
+   "protein": 12.4,
+   "carbs": 42.7,
+   "fat": 3.5,
+   "fiber": 6.0
+  }
+ },
+ "potato": {
+  "ar": "بطاطا مسلوقة",
+  "fdc_id": 170440,
+  "usda": "Potatoes, boiled, cooked without skin, flesh, without salt",
+  "per100": {
+   "kcal": 86.0,
+   "protein": 1.7,
+   "carbs": 20.0,
+   "fat": 0.1,
+   "fiber": 1.8
+  }
+ },
+ "tomato": {
+  "ar": "طماطم",
+  "fdc_id": 170457,
+  "usda": "Tomatoes, red, ripe, raw, year round average",
+  "per100": {
+   "kcal": 18.0,
+   "protein": 0.9,
+   "carbs": 3.9,
+   "fat": 0.2,
+   "fiber": 1.2
+  }
+ },
+ "tomato_paste": {
+  "ar": "مركز طماطم",
+  "fdc_id": 170459,
+  "usda": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 82.0,
+   "protein": 4.3,
+   "carbs": 18.9,
+   "fat": 0.5,
+   "fiber": 4.1
+  }
+ },
+ "onion": {
+  "ar": "بصل",
+  "fdc_id": 170000,
+  "usda": "Onions, raw",
+  "per100": {
+   "kcal": 40.0,
+   "protein": 1.1,
+   "carbs": 9.3,
+   "fat": 0.1,
+   "fiber": 1.7
+  }
+ },
+ "garlic": {
+  "ar": "ثوم",
+  "fdc_id": 169230,
+  "usda": "Garlic, raw",
+  "per100": {
+   "kcal": 149.0,
+   "protein": 6.4,
+   "carbs": 33.1,
+   "fat": 0.5,
+   "fiber": 2.1
+  }
+ },
+ "carrot": {
+  "ar": "جزر",
+  "fdc_id": 170393,
+  "usda": "Carrots, raw",
+  "per100": {
+   "kcal": 41.0,
+   "protein": 0.9,
+   "carbs": 9.6,
+   "fat": 0.2,
+   "fiber": 2.8
+  }
+ },
+ "zucchini": {
+  "ar": "كوسة",
+  "fdc_id": 169291,
+  "usda": "Squash, summer, zucchini, includes skin, raw",
+  "per100": {
+   "kcal": 17.0,
+   "protein": 1.2,
+   "carbs": 3.1,
+   "fat": 0.3,
+   "fiber": 1.0
+  }
+ },
+ "eggplant": {
+  "ar": "باذنجان",
+  "fdc_id": 169228,
+  "usda": "Eggplant, raw",
+  "per100": {
+   "kcal": 25.0,
+   "protein": 1.0,
+   "carbs": 5.9,
+   "fat": 0.2,
+   "fiber": 3.0
+  }
+ },
+ "green_pepper": {
+  "ar": "فلفل أخضر",
+  "fdc_id": 170427,
+  "usda": "Peppers, sweet, green, raw",
+  "per100": {
+   "kcal": 20.0,
+   "protein": 0.9,
+   "carbs": 4.6,
+   "fat": 0.2,
+   "fiber": 1.7
+  }
+ },
+ "turnip": {
+  "ar": "لفت",
+  "fdc_id": 170465,
+  "usda": "Turnips, raw",
+  "per100": {
+   "kcal": 28.0,
+   "protein": 0.9,
+   "carbs": 6.4,
+   "fat": 0.1,
+   "fiber": 1.8
+  }
+ },
+ "pumpkin": {
+  "ar": "قرعة حمراء",
+  "fdc_id": 168448,
+  "usda": "Pumpkin, raw",
+  "per100": {
+   "kcal": 26.0,
+   "protein": 1.0,
+   "carbs": 6.5,
+   "fat": 0.1,
+   "fiber": 0.5
+  }
+ },
+ "cabbage": {
+  "ar": "ملفوف",
+  "fdc_id": 169975,
+  "usda": "Cabbage, raw",
+  "per100": {
+   "kcal": 25.0,
+   "protein": 1.3,
+   "carbs": 5.8,
+   "fat": 0.1,
+   "fiber": 2.5
+  }
+ },
+ "celery": {
+  "ar": "كرفس",
+  "fdc_id": 169988,
+  "usda": "Celery, raw",
+  "per100": {
+   "kcal": 14.0,
+   "protein": 0.7,
+   "carbs": 3.0,
+   "fat": 0.2,
+   "fiber": 1.6
+  }
+ },
+ "parsley": {
+  "ar": "بقدونس",
+  "fdc_id": 170416,
+  "usda": "Parsley, fresh",
+  "per100": {
+   "kcal": 36.0,
+   "protein": 3.0,
+   "carbs": 6.3,
+   "fat": 0.8,
+   "fiber": 3.3
+  }
+ },
+ "cilantro": {
+  "ar": "كزبر",
+  "fdc_id": 169997,
+  "usda": "Coriander (cilantro) leaves, raw",
+  "per100": {
+   "kcal": 23.0,
+   "protein": 2.1,
+   "carbs": 3.7,
+   "fat": 0.5,
+   "fiber": 2.8
+  }
+ },
+ "spinach": {
+  "ar": "سبانخ",
+  "fdc_id": 168462,
+  "usda": "Spinach, raw",
+  "per100": {
+   "kcal": 23.0,
+   "protein": 2.9,
+   "carbs": 3.6,
+   "fat": 0.4,
+   "fiber": 2.2
+  }
+ },
+ "cucumber": {
+  "ar": "خيار",
+  "fdc_id": 168409,
+  "usda": "Cucumber, with peel, raw",
+  "per100": {
+   "kcal": 15.0,
+   "protein": 0.7,
+   "carbs": 3.6,
+   "fat": 0.1,
+   "fiber": 0.5
+  }
+ },
+ "lettuce": {
+  "ar": "خس",
+  "fdc_id": 169248,
+  "usda": "Lettuce, iceberg (includes crisphead types), raw",
+  "per100": {
+   "kcal": 14.0,
+   "protein": 0.9,
+   "carbs": 3.0,
+   "fat": 0.1,
+   "fiber": 1.2
+  }
+ },
+ "avocado": {
+  "ar": "أفوكادو",
+  "fdc_id": 171705,
+  "usda": "Avocados, raw, all commercial varieties",
+  "per100": {
+   "kcal": 160.0,
+   "protein": 2.0,
+   "carbs": 8.5,
+   "fat": 14.7,
+   "fiber": 6.7
+  }
+ },
+ "lemon_juice": {
+  "ar": "عصير ليمون",
+  "fdc_id": 167747,
+  "usda": "Lemon juice, raw",
+  "per100": {
+   "kcal": 22.0,
+   "protein": 0.3,
+   "carbs": 6.9,
+   "fat": 0.2,
+   "fiber": 0.3
+  }
+ },
+ "lemon_peel": {
+  "ar": "قشر ليمون مصير",
+  "fdc_id": 167749,
+  "usda": "Lemon peel, raw",
+  "per100": {
+   "kcal": 47.0,
+   "protein": 1.5,
+   "carbs": 16.0,
+   "fat": 0.3,
+   "fiber": 10.6
+  }
+ },
+ "orange": {
+  "ar": "برتقال",
+  "fdc_id": 169097,
+  "usda": "Oranges, raw, all commercial varieties",
+  "per100": {
+   "kcal": 47.0,
+   "protein": 0.9,
+   "carbs": 11.8,
+   "fat": 0.1,
+   "fiber": 2.4
+  }
+ },
+ "banana": {
+  "ar": "موز",
+  "fdc_id": 173944,
+  "usda": "Bananas, raw",
+  "per100": {
+   "kcal": 89.0,
+   "protein": 1.1,
+   "carbs": 22.8,
+   "fat": 0.3,
+   "fiber": 2.6
+  }
+ },
+ "apple": {
+  "ar": "تفاح",
+  "fdc_id": 168201,
+  "usda": "Apples, raw, red delicious, with skin (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 59.0,
+   "protein": 0.3,
+   "carbs": 14.1,
+   "fat": 0.2,
+   "fiber": 2.3
+  }
+ },
+ "dates": {
+  "ar": "تمر",
+  "fdc_id": 168191,
+  "usda": "Dates, medjool",
+  "per100": {
+   "kcal": 277.0,
+   "protein": 1.8,
+   "carbs": 75.0,
+   "fat": 0.1,
+   "fiber": 6.7
+  }
+ },
+ "raisins": {
+  "ar": "زبيب",
+  "fdc_id": 168165,
+  "usda": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 299.0,
+   "protein": 3.3,
+   "carbs": 79.3,
+   "fat": 0.2,
+   "fiber": 4.5
+  }
+ },
+ "prunes": {
+  "ar": "برقوق مجفف",
+  "fdc_id": 168162,
+  "usda": "Plums, dried (prunes), uncooked",
+  "per100": {
+   "kcal": 240.0,
+   "protein": 2.2,
+   "carbs": 63.9,
+   "fat": 0.4,
+   "fiber": 7.1
+  }
+ },
+ "almonds": {
+  "ar": "لوز",
+  "fdc_id": 170567,
+  "usda": "Nuts, almonds",
+  "per100": {
+   "kcal": 579.0,
+   "protein": 21.1,
+   "carbs": 21.6,
+   "fat": 49.9,
+   "fiber": 12.5
+  }
+ },
+ "sesame": {
+  "ar": "زنجلان",
+  "fdc_id": 170150,
+  "usda": "Seeds, sesame seeds, whole, dried",
+  "per100": {
+   "kcal": 573.0,
+   "protein": 17.7,
+   "carbs": 23.4,
+   "fat": 49.7,
+   "fiber": 11.8
+  }
+ },
+ "tahini": {
+  "ar": "طحينة",
+  "fdc_id": 170189,
+  "usda": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+  "per100": {
+   "kcal": 595.0,
+   "protein": 17.0,
+   "carbs": 21.2,
+   "fat": 53.8,
+   "fiber": 9.3
+  }
+ },
+ "honey": {
+  "ar": "عسل",
+  "fdc_id": 169640,
+  "usda": "Honey",
+  "per100": {
+   "kcal": 304.0,
+   "protein": 0.3,
+   "carbs": 82.4,
+   "fat": 0.0,
+   "fiber": 0.2
+  }
+ },
+ "sugar": {
+  "ar": "سكر",
+  "fdc_id": 169655,
+  "usda": "Sugars, granulated",
+  "per100": {
+   "kcal": 387.0,
+   "protein": 0.0,
+   "carbs": 100.0,
+   "fat": 0.0,
+   "fiber": 0.0
+  }
+ },
+ "olive_oil": {
+  "ar": "زيت زيتون",
+  "fdc_id": 171413,
+  "usda": "Oil, olive, salad or cooking",
+  "per100": {
+   "kcal": 884.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 100.0,
+   "fiber": 0.0
+  }
+ },
+ "butter": {
+  "ar": "زبدة",
+  "fdc_id": 173410,
+  "usda": "Butter, salted",
+  "per100": {
+   "kcal": 717.0,
+   "protein": 0.8,
+   "carbs": 0.1,
+   "fat": 81.1,
+   "fiber": 0.0
+  }
+ },
+ "ghee": {
+  "ar": "سمن",
+  "fdc_id": 173412,
+  "usda": "Butter oil, anhydrous",
+  "per100": {
+   "kcal": 876.0,
+   "protein": 0.3,
+   "carbs": 0.0,
+   "fat": 99.5,
+   "fiber": 0.0
+  }
+ },
+ "milk": {
+  "ar": "حليب كامل",
+  "fdc_id": 171265,
+  "usda": "Milk, whole, 3.25% milkfat, with added vitamin D",
+  "per100": {
+   "kcal": 61.0,
+   "protein": 3.1,
+   "carbs": 4.8,
+   "fat": 3.2,
+   "fiber": 0.0
+  }
+ },
+ "yogurt": {
+  "ar": "زبادي",
+  "fdc_id": 171284,
+  "usda": "Yogurt, plain, whole milk",
+  "per100": {
+   "kcal": 61.0,
+   "protein": 3.5,
+   "carbs": 4.7,
+   "fat": 3.2,
+   "fiber": 0.0
+  }
+ },
+ "greek_yogurt": {
+  "ar": "زبادي يوناني",
+  "fdc_id": 171304,
+  "usda": "Yogurt, Greek, plain, whole milk",
+  "per100": {
+   "kcal": 97.0,
+   "protein": 9.0,
+   "carbs": 4.0,
+   "fat": 5.0,
+   "fiber": 0.0
+  }
+ },
+ "egg": {
+  "ar": "بيض",
+  "fdc_id": 171287,
+  "usda": "Egg, whole, raw, fresh",
+  "per100": {
+   "kcal": 143.0,
+   "protein": 12.6,
+   "carbs": 0.7,
+   "fat": 9.5,
+   "fiber": 0.0
+  }
+ },
+ "oats": {
+  "ar": "شوفان",
+  "fdc_id": 173904,
+  "usda": "Cereals, oats, regular and quick, not fortified, dry",
+  "per100": {
+   "kcal": 379.0,
+   "protein": 13.2,
+   "carbs": 67.7,
+   "fat": 6.5,
+   "fiber": 10.1
+  }
+ },
+ "cheese": {
+  "ar": "جبن",
+  "fdc_id": 173419,
+  "usda": "Cheese, edam",
+  "per100": {
+   "kcal": 357.0,
+   "protein": 25.0,
+   "carbs": 1.4,
+   "fat": 28.6,
+   "fiber": 0.0
+  }
+ },
+ "olives": {
+  "ar": "زيتون أخضر",
+  "fdc_id": 169096,
+  "usda": "Olives, pickled, canned or bottled, green",
+  "per100": {
+   "kcal": 145.0,
+   "protein": 1.0,
+   "carbs": 3.8,
+   "fat": 15.3,
+   "fiber": 3.3
+  }
+ },
+ "cumin": {
+  "ar": "كمون",
+  "fdc_id": 170923,
+  "usda": "Spices, cumin seed",
+  "per100": {
+   "kcal": 375.0,
+   "protein": 17.8,
+   "carbs": 44.2,
+   "fat": 22.3,
+   "fiber": 10.5
+  }
+ },
+ "paprika": {
+  "ar": "تحميرة (بابريكا)",
+  "fdc_id": 171329,
+  "usda": "Spices, paprika",
+  "per100": {
+   "kcal": 282.0,
+   "protein": 14.1,
+   "carbs": 54.0,
+   "fat": 12.9,
+   "fiber": 34.9
+  }
+ },
+ "cinnamon": {
+  "ar": "قرفة",
+  "fdc_id": 171320,
+  "usda": "Spices, cinnamon, ground",
+  "per100": {
+   "kcal": 247.0,
+   "protein": 4.0,
+   "carbs": 80.6,
+   "fat": 1.2,
+   "fiber": 53.1
+  }
+ },
+ "turmeric": {
+  "ar": "كركم",
+  "fdc_id": 172231,
+  "usda": "Spices, turmeric, ground",
+  "per100": {
+   "kcal": 312.0,
+   "protein": 9.7,
+   "carbs": 67.1,
+   "fat": 3.2,
+   "fiber": 22.7
+  }
+ },
+ "ginger": {
+  "ar": "سكينجبير",
+  "fdc_id": 170926,
+  "usda": "Spices, ginger, ground",
+  "per100": {
+   "kcal": 335.0,
+   "protein": 9.0,
+   "carbs": 71.6,
+   "fat": 4.2,
+   "fiber": 14.1
+  }
+ },
+ "black_pepper": {
+  "ar": "فلفل أسود",
+  "fdc_id": 170931,
+  "usda": "Spices, pepper, black",
+  "per100": {
+   "kcal": 251.0,
+   "protein": 10.4,
+   "carbs": 64.0,
+   "fat": 3.3,
+   "fiber": 25.3
+  }
+ },
+ "quinoa": {
+  "ar": "كينوا مطبوخة",
+  "fdc_id": 168917,
+  "usda": "Quinoa, cooked",
+  "per100": {
+   "kcal": 120.0,
+   "protein": 4.4,
+   "carbs": 21.3,
+   "fat": 1.9,
+   "fiber": 2.8
+  }
+ },
+ "strawberries": {
+  "ar": "فراولة",
+  "fdc_id": 167762,
+  "usda": "Strawberries, raw",
+  "per100": {
+   "kcal": 32.0,
+   "protein": 0.7,
+   "carbs": 7.7,
+   "fat": 0.3,
+   "fiber": 2.0
+  }
+ },
+ "blueberries": {
+  "ar": "توت أزرق",
+  "fdc_id": 171711,
+  "usda": "Blueberries, raw",
+  "per100": {
+   "kcal": 57.0,
+   "protein": 0.7,
+   "carbs": 14.5,
+   "fat": 0.3,
+   "fiber": 2.4
+  }
+ },
+ "kiwi": {
+  "ar": "كيوي",
+  "fdc_id": 168153,
+  "usda": "Kiwifruit, green, raw",
+  "per100": {
+   "kcal": 61.0,
+   "protein": 1.1,
+   "carbs": 14.7,
+   "fat": 0.5,
+   "fiber": 3.0
+  }
+ },
+ "mint": {
+  "ar": "نعنع",
+  "fdc_id": 173474,
+  "usda": "Peppermint, fresh",
+  "per100": {
+   "kcal": 70.0,
+   "protein": 3.8,
+   "carbs": 14.9,
+   "fat": 0.9,
+   "fiber": 8.0
+  }
+ },
+ "peanuts": {
+  "ar": "كاوكاو",
+  "fdc_id": 173806,
+  "usda": "Peanuts, all types, dry-roasted, without salt",
+  "per100": {
+   "kcal": 587.0,
+   "protein": 24.4,
+   "carbs": 21.3,
+   "fat": 49.7,
+   "fiber": 8.4
+  }
+ },
+ "walnuts": {
+  "ar": "جوز",
+  "fdc_id": 170187,
+  "usda": "Nuts, walnuts, english",
+  "per100": {
+   "kcal": 654.0,
+   "protein": 15.2,
+   "carbs": 13.7,
+   "fat": 65.2,
+   "fiber": 6.7
+  }
+ },
+ "yeast": {
+  "ar": "خميرة",
+  "fdc_id": 175043,
+  "usda": "Leavening agents, yeast, baker's, active dry",
+  "per100": {
+   "kcal": 325.0,
+   "protein": 40.4,
+   "carbs": 41.2,
+   "fat": 7.6,
+   "fiber": 26.9
+  }
+ },
+ "salt": {
+  "ar": "ملح",
+  "fdc_id": 173468,
+  "usda": "Salt, table",
+  "per100": {
+   "kcal": 0.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 0.0,
+   "fiber": 0.0
+  }
+ },
+ "phyllo": {
+  "ar": "أوراق البسطيلة (فيلو)",
+  "fdc_id": 172791,
+  "usda": "Phyllo dough",
+  "per100": {
+   "kcal": 299.0,
+   "protein": 7.1,
+   "carbs": 52.6,
+   "fat": 6.0,
+   "fiber": 1.9
+  }
+ },
+ "feta": {
+  "ar": "جبن فيتا",
+  "fdc_id": 173420,
+  "usda": "Cheese, feta",
+  "per100": {
+   "kcal": 265.0,
+   "protein": 14.2,
+   "carbs": 3.9,
+   "fat": 21.5,
+   "fiber": 0.0
+  }
+ },
+ "parmesan": {
+  "ar": "جبن بارميزان",
+  "fdc_id": 171247,
+  "usda": "Cheese, parmesan, grated",
+  "per100": {
+   "kcal": 420.0,
+   "protein": 28.4,
+   "carbs": 13.9,
+   "fat": 27.8,
+   "fiber": 0.0
+  }
+ },
+ "mayonnaise": {
+  "ar": "مايونيز",
+  "fdc_id": 171009,
+  "usda": "Salad dressing, mayonnaise, regular",
+  "per100": {
+   "kcal": 680.0,
+   "protein": 1.0,
+   "carbs": 0.6,
+   "fat": 74.8,
+   "fiber": 0.0
+  }
+ },
+ "soy_sauce": {
+  "ar": "صوص الصويا",
+  "fdc_id": 172473,
+  "usda": "Soy sauce made from soy and wheat (shoyu), low sodium",
+  "per100": {
+   "kcal": 57.0,
+   "protein": 9.1,
+   "carbs": 5.6,
+   "fat": 0.3,
+   "fiber": 0.7
+  }
+ },
+ "sesame_oil": {
+  "ar": "زيت السمسم",
+  "fdc_id": 171016,
+  "usda": "Oil, sesame, salad or cooking",
+  "per100": {
+   "kcal": 884.0,
+   "protein": 0.0,
+   "carbs": 0.0,
+   "fat": 100.0,
+   "fiber": 0.0
+  }
+ },
+ "tofu": {
+  "ar": "توفو",
+  "fdc_id": 172448,
+  "usda": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+  "per100": {
+   "kcal": 78.0,
+   "protein": 9.0,
+   "carbs": 2.9,
+   "fat": 4.2,
+   "fiber": 0.9
+  }
+ },
+ "peas": {
+  "ar": "بازلاء",
+  "fdc_id": 170420,
+  "usda": "Peas, green, cooked, boiled, drained, without salt",
+  "per100": {
+   "kcal": 84.0,
+   "protein": 5.4,
+   "carbs": 15.6,
+   "fat": 0.2,
+   "fiber": 5.5
+  }
+ },
+ "broccoli": {
+  "ar": "بروكلي",
+  "fdc_id": 169967,
+  "usda": "Broccoli, cooked, boiled, drained, without salt",
+  "per100": {
+   "kcal": 35.0,
+   "protein": 2.4,
+   "carbs": 7.2,
+   "fat": 0.4,
+   "fiber": 3.3
+  }
+ },
+ "mushrooms": {
+  "ar": "مشروم",
+  "fdc_id": 169252,
+  "usda": "Mushrooms, white, cooked, boiled, drained, without salt",
+  "per100": {
+   "kcal": 28.0,
+   "protein": 2.2,
+   "carbs": 5.3,
+   "fat": 0.5,
+   "fiber": 2.2
+  }
+ },
+ "kidney_beans": {
+  "ar": "فاصوليا حمراء",
+  "fdc_id": 173740,
+  "usda": "Beans, kidney, all types, mature seeds, cooked, boiled, without salt",
+  "per100": {
+   "kcal": 127.0,
+   "protein": 8.7,
+   "carbs": 22.8,
+   "fat": 0.5,
+   "fiber": 6.4
+  }
+ },
+ "oregano": {
+  "ar": "أوريغانو",
+  "fdc_id": 171328,
+  "usda": "Spices, oregano, dried",
+  "per100": {
+   "kcal": 265.0,
+   "protein": 9.0,
+   "carbs": 68.9,
+   "fat": 4.3,
+   "fiber": 42.5
+  }
+ },
+ "chili_flakes": {
+  "ar": "فلفل حار مجفف",
+  "fdc_id": 170932,
+  "usda": "Spices, pepper, red or cayenne",
+  "per100": {
+   "kcal": 318.0,
+   "protein": 12.0,
+   "carbs": 56.6,
+   "fat": 17.3,
+   "fiber": 27.2
+  }
+ },
+ "sourdough_bread": {
+  "ar": "خبز عجين مخمّر",
+  "fdc_id": 172675,
+  "usda": "Bread, french or vienna (includes sourdough)",
+  "per100": {
+   "kcal": 272.0,
+   "protein": 10.8,
+   "carbs": 51.9,
+   "fat": 2.4,
+   "fiber": 2.2
+  }
+ },
+ "rye_bread": {
+  "ar": "خبز الشيلم",
+  "fdc_id": 172684,
+  "usda": "Bread, rye",
+  "per100": {
+   "kcal": 259.0,
+   "protein": 8.5,
+   "carbs": 48.3,
+   "fat": 3.3,
+   "fiber": 5.8
+  }
+ },
+ "labneh": {
+  "ar": "لبنة",
+  "fdc_id": 171304,
+  "usda": "Yogurt, Greek, plain, whole milk",
+  "per100": {
+   "kcal": 97.0,
+   "protein": 9.0,
+   "carbs": 4.0,
+   "fat": 5.0,
+   "fiber": 0.0
+  }
+ },
+ "smoked_salmon": {
+  "ar": "سلمون مدخّن",
+  "fdc_id": 171985,
+  "usda": "Fish, salmon, chinook, smoked, (lox), regular",
+  "per100": {
+   "kcal": 117.0,
+   "protein": 18.3,
+   "carbs": 0.0,
+   "fat": 4.3,
+   "fiber": 0.0
+  }
+ },
+ "turkey_breast": {
+  "ar": "صدر ديك رومي",
+  "fdc_id": 171481,
+  "usda": "Turkey, whole, meat only, cooked, roasted",
+  "per100": {
+   "kcal": 159.0,
+   "protein": 29.1,
+   "carbs": 0.0,
+   "fat": 3.8,
+   "fiber": 0.0
+  }
+ },
+ "edamame": {
+  "ar": "إدامامي",
+  "fdc_id": 168411,
+  "usda": "Edamame, frozen, prepared",
+  "per100": {
+   "kcal": 121.0,
+   "protein": 11.9,
+   "carbs": 8.9,
+   "fat": 5.2,
+   "fiber": 5.2
+  }
+ },
+ "kefir": {
+  "ar": "كفير",
+  "fdc_id": 170904,
+  "usda": "Kefir, lowfat, plain, LIFEWAY",
+  "per100": {
+   "kcal": 43.0,
+   "protein": 3.8,
+   "carbs": 4.8,
+   "fat": 1.0,
+   "fiber": 0.0
+  }
+ },
+ "peanut_butter": {
+  "ar": "زبدة الفول السوداني",
+  "fdc_id": 174266,
+  "usda": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+  "per100": {
+   "kcal": 598.0,
+   "protein": 22.2,
+   "carbs": 22.3,
+   "fat": 51.4,
+   "fiber": 5.0
+  }
+ },
+ "pumpkin_seeds": {
+  "ar": "بزر القرع",
+  "fdc_id": 170557,
+  "usda": "Seeds, pumpkin and squash seed kernels, roasted, without salt",
+  "per100": {
+   "kcal": 574.0,
+   "protein": 29.8,
+   "carbs": 14.7,
+   "fat": 49.0,
+   "fiber": 6.5
+  }
+ },
+ "chia": {
+  "ar": "بذور الشيا",
+  "fdc_id": 170554,
+  "usda": "Seeds, chia seeds, dried",
+  "per100": {
+   "kcal": 486.0,
+   "protein": 16.5,
+   "carbs": 42.1,
+   "fat": 30.7,
+   "fiber": 34.4
+  }
+ },
+ "corn": {
+  "ar": "ذرة",
+  "fdc_id": 169999,
+  "usda": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+  "per100": {
+   "kcal": 96.0,
+   "protein": 3.4,
+   "carbs": 21.0,
+   "fat": 1.5,
+   "fiber": 2.4
+  }
+ },
+ "red_cabbage": {
+  "ar": "ملفوف أحمر",
+  "fdc_id": 169977,
+  "usda": "Cabbage, red, raw",
+  "per100": {
+   "kcal": 31.0,
+   "protein": 1.4,
+   "carbs": 7.4,
+   "fat": 0.2,
+   "fiber": 2.1
+  }
+ },
+ "arugula": {
+  "ar": "جرجير",
+  "fdc_id": 169387,
+  "usda": "Arugula, raw",
+  "per100": {
+   "kcal": 25.0,
+   "protein": 2.6,
+   "carbs": 3.6,
+   "fat": 0.7,
+   "fiber": 1.6
+  }
+ },
+ "sweet_potato": {
+  "ar": "بطاطا حلوة",
+  "fdc_id": 168483,
+  "usda": "Sweet potato, cooked, baked in skin, flesh, without salt",
+  "per100": {
+   "kcal": 90.0,
+   "protein": 2.0,
+   "carbs": 20.7,
+   "fat": 0.1,
+   "fiber": 3.3
+  }
+ },
+ "hummus_ready": {
+  "ar": "حمص بالطحينة (جاهز)",
+  "fdc_id": 172454,
+  "usda": "Hummus, home prepared",
+  "per100": {
+   "kcal": 177.0,
+   "protein": 4.9,
+   "carbs": 20.1,
+   "fat": 8.6,
+   "fiber": 3.3
+  }
+ }
+}

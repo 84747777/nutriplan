@@ -1,0 +1,2261 @@
+[
+ {
+  "id": "oatmeal-berries",
+  "name": "شوفان بالحليب والتوت",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 1,
+  "time": 10,
+  "blurb": "شوفان مطبوخ بالحليب مع التوت والموز واللوز. فطور كل صباح.",
+  "method": "طيّب الشوفان فالحليب 5 دقائق، زيد القرفة والعسل، وزيّن بالتوت والموز واللوز.",
+  "ing": [
+   [
+    "oats",
+    60
+   ],
+   [
+    "milk",
+    200
+   ],
+   [
+    "blueberries",
+    60
+   ],
+   [
+    "banana",
+    60
+   ],
+   [
+    "almonds",
+    10
+   ],
+   [
+    "honey",
+    10
+   ],
+   [
+    "cinnamon",
+    1
+   ]
+  ],
+  "img": "assets/img/dish-oatmeal.jpg"
+ },
+ {
+  "id": "veggie-omelette",
+  "name": "أومليت بالخضر والجبن",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "عالي البروتين",
+   "سريع"
+  ],
+  "servings": 2,
+  "time": 15,
+  "blurb": "بيض مخفوق بالطماطم والبصل والجبن. أسرع فطور بروتيني.",
+  "method": "شوّح البصل والطماطم، زيد البيض المخفوق بالحليب، رشّ الجبن والبقدونس واطوِ الأومليت.",
+  "ing": [
+   [
+    "egg",
+    200
+   ],
+   [
+    "milk",
+    30
+   ],
+   [
+    "cheese",
+    40
+   ],
+   [
+    "tomato",
+    100
+   ],
+   [
+    "onion",
+    50
+   ],
+   [
+    "olive_oil",
+    10
+   ],
+   [
+    "parsley",
+    10
+   ],
+   [
+    "salt",
+    2
+   ]
+  ],
+  "img": "assets/img/dish-omelette.jpg"
+ },
+ {
+  "id": "avocado-toast-egg",
+  "name": "توست أفوكادو بالبيض",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "سريع"
+  ],
+  "servings": 1,
+  "time": 10,
+  "blurb": "خبز كامل محمّص بالأفوكادو والبيض المسلوق. فطور عصري خفيف.",
+  "method": "حمّص الخبز، هرس الأفوكادو مع الليمون والملح، وحطّ فوقه البيض والفلفل الحار.",
+  "ing": [
+   [
+    "bread_whole",
+    60
+   ],
+   [
+    "avocado",
+    70
+   ],
+   [
+    "egg",
+    50
+   ],
+   [
+    "lemon_juice",
+    5
+   ],
+   [
+    "chili_flakes",
+    1
+   ],
+   [
+    "salt",
+    1
+   ]
+  ],
+  "img": "assets/img/dish-avocado-toast.jpg"
+ },
+ {
+  "id": "greek-salad",
+  "name": "سلطة يونانية",
+  "slots": [
+   "lunch",
+   "snack"
+  ],
+  "tags": [
+   "متوسطي",
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 2,
+  "time": 10,
+  "blurb": "طماطم وخيار وبصل وزيتون وجبن فيتا بزيت الزيتون والأوريغانو.",
+  "method": "قطّع الخضر خشين، زيد الزيتون والفيتا، ورشّ الزيت والأوريغانو والملح.",
+  "ing": [
+   [
+    "tomato",
+    300
+   ],
+   [
+    "cucumber",
+    200
+   ],
+   [
+    "onion",
+    60
+   ],
+   [
+    "olives",
+    60
+   ],
+   [
+    "feta",
+    80
+   ],
+   [
+    "olive_oil",
+    25
+   ],
+   [
+    "oregano",
+    2
+   ],
+   [
+    "salt",
+    2
+   ]
+  ],
+  "img": "assets/img/dish-greek-salad.jpg"
+ },
+ {
+  "id": "caesar-chicken",
+  "name": "سلطة سيزر بالدجاج",
+  "slots": [
+   "lunch"
+  ],
+  "tags": [
+   "عالي البروتين",
+   "سريع"
+  ],
+  "servings": 2,
+  "time": 20,
+  "blurb": "خس روماني مع دجاج مشوي وخبز محمّص وصلصة سيزر بالبارميزان.",
+  "method": "اشوي الدجاج وقطّعو. خلّط المايونيز والليمون والثوم والبارميزان، وخلّط مع الخس والخبز.",
+  "ing": [
+   [
+    "lettuce",
+    200
+   ],
+   [
+    "chicken_breast",
+    200
+   ],
+   [
+    "bread_whole",
+    50
+   ],
+   [
+    "parmesan",
+    30
+   ],
+   [
+    "mayonnaise",
+    40
+   ],
+   [
+    "lemon_juice",
+    15
+   ],
+   [
+    "garlic",
+    5
+   ],
+   [
+    "olive_oil",
+    10
+   ]
+  ],
+  "img": "assets/img/dish-caesar-salad.jpg"
+ },
+ {
+  "id": "tabbouleh",
+  "name": "تبولة",
+  "slots": [
+   "lunch",
+   "snack"
+  ],
+  "tags": [
+   "شرقي",
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 4,
+  "time": 20,
+  "blurb": "بقدونس وطماطم وخيار ونعنع مع كسكس وليمون.",
+  "method": "قطّع البقدونس والطماطم والخيار والنعنع، زيد الكسكس والليمون والزيت، وخلّط.",
+  "ing": [
+   [
+    "parsley",
+    150
+   ],
+   [
+    "tomato",
+    250
+   ],
+   [
+    "cucumber",
+    150
+   ],
+   [
+    "mint",
+    20
+   ],
+   [
+    "couscous",
+    150
+   ],
+   [
+    "olive_oil",
+    30
+   ],
+   [
+    "lemon_juice",
+    30
+   ],
+   [
+    "salt",
+    3
+   ]
+  ],
+  "img": "assets/img/dish-tabbouleh.jpg"
+ },
+ {
+  "id": "spaghetti-bolognese",
+  "name": "سباغيتي بولونيز",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "إيطالي",
+   "عالي البروتين"
+  ],
+  "servings": 3,
+  "time": 40,
+  "blurb": "معكرونة بصلصة لحم مفروم وطماطم مطبوخة ببطء.",
+  "method": "شوّح البصل والثوم، زيد اللحم المفروم حتى يحمارّ، زيد الطماطم والمركز والأوريغانو، وطيّب 25 دقيقة. قدّم مع المعكرونة.",
+  "ing": [
+   [
+    "pasta_dry",
+    250
+   ],
+   [
+    "ground_beef",
+    300
+   ],
+   [
+    "tomato",
+    400
+   ],
+   [
+    "onion",
+    100
+   ],
+   [
+    "garlic",
+    10
+   ],
+   [
+    "tomato_paste",
+    30
+   ],
+   [
+    "olive_oil",
+    20
+   ],
+   [
+    "oregano",
+    3
+   ],
+   [
+    "salt",
+    4
+   ]
+  ],
+  "img": "assets/img/dish-spaghetti-bolognese.jpg"
+ },
+ {
+  "id": "fried-rice",
+  "name": "أرز مقلي بالخضر والبيض",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "آسيوي",
+   "سريع"
+  ],
+  "servings": 3,
+  "time": 20,
+  "blurb": "أرز مطبوخ مقلي بالبيض والبازلاء والجزر وصوص الصويا.",
+  "method": "سخّن الزيت، اقلِ البيض، زيد الخضر، من بعد الأرز البارد وصوص الصويا وزيت السمسم، وقلّب على نار قوية.",
+  "ing": [
+   [
+    "rice_white",
+    450
+   ],
+   [
+    "egg",
+    100
+   ],
+   [
+    "peas",
+    100
+   ],
+   [
+    "carrot",
+    100
+   ],
+   [
+    "onion",
+    80
+   ],
+   [
+    "soy_sauce",
+    30
+   ],
+   [
+    "sesame_oil",
+    10
+   ],
+   [
+    "garlic",
+    8
+   ]
+  ],
+  "img": "assets/img/dish-fried-rice.jpg"
+ },
+ {
+  "id": "chicken-biryani",
+  "name": "برياني بالدجاج",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "هندي",
+   "عالي البروتين"
+  ],
+  "servings": 4,
+  "time": 60,
+  "blurb": "أرز بالدجاج والزبادي والبهارات الهندية.",
+  "method": "تبّل الدجاج بالزبادي والبهارات، شوّح البصل، رتّب الأرز فوق الدجاج مع الماء وطيّب 25 دقيقة مغطى، وزيّن بالكزبر.",
+  "ing": [
+   [
+    "rice_white",
+    400
+   ],
+   [
+    "chicken_thigh",
+    600
+   ],
+   [
+    "yogurt",
+    150
+   ],
+   [
+    "onion",
+    150
+   ],
+   [
+    "garlic",
+    15
+   ],
+   [
+    "ginger",
+    10
+   ],
+   [
+    "turmeric",
+    3
+   ],
+   [
+    "cumin",
+    4
+   ],
+   [
+    "paprika",
+    4
+   ],
+   [
+    "olive_oil",
+    30
+   ],
+   [
+    "cilantro",
+    20
+   ],
+   [
+    "salt",
+    6
+   ]
+  ],
+  "img": "assets/img/dish-biryani.jpg"
+ },
+ {
+  "id": "lentil-soup",
+  "name": "شوربة العدس",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 4,
+  "time": 35,
+  "blurb": "عدس بالجزر والبصل والكمون، مع ليمون فوقه.",
+  "method": "شوّح البصل والجزر والكرفس والثوم، زيد العدس والطماطم والكمون والماء، وطيّب 25 دقيقة، وخلّط إلا بغيت.",
+  "ing": [
+   [
+    "lentils",
+    300
+   ],
+   [
+    "onion",
+    120
+   ],
+   [
+    "carrot",
+    100
+   ],
+   [
+    "celery",
+    60
+   ],
+   [
+    "garlic",
+    10
+   ],
+   [
+    "olive_oil",
+    20
+   ],
+   [
+    "cumin",
+    3
+   ],
+   [
+    "tomato_paste",
+    20
+   ],
+   [
+    "lemon_juice",
+    15
+   ],
+   [
+    "salt",
+    4
+   ]
+  ],
+  "img": "assets/img/dish-lentil-soup.jpg"
+ },
+ {
+  "id": "minestrone",
+  "name": "شوربة مينستروني",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "إيطالي",
+   "نباتي"
+  ],
+  "servings": 4,
+  "time": 40,
+  "blurb": "شوربة خضر إيطالية بالفاصوليا والمعكرونة الصغيرة.",
+  "method": "شوّح البصل والجزر والكرفس، زيد الطماطم والفاصوليا والكوسة والماء، وطيّب 20 دقيقة، وزيد المعكرونة آخر 10 دقائق.",
+  "ing": [
+   [
+    "white_beans",
+    200
+   ],
+   [
+    "tomato",
+    300
+   ],
+   [
+    "carrot",
+    120
+   ],
+   [
+    "celery",
+    60
+   ],
+   [
+    "onion",
+    100
+   ],
+   [
+    "garlic",
+    10
+   ],
+   [
+    "zucchini",
+    150
+   ],
+   [
+    "pasta_dry",
+    60
+   ],
+   [
+    "olive_oil",
+    20
+   ],
+   [
+    "oregano",
+    2
+   ],
+   [
+    "salt",
+    4
+   ]
+  ],
+  "img": "assets/img/dish-minestrone.jpg"
+ },
+ {
+  "id": "chicken-noodle-soup",
+  "name": "شوربة الدجاج بالشعرية",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "عالي البروتين"
+  ],
+  "servings": 4,
+  "time": 40,
+  "blurb": "مرقة دجاج صافية بالجزر والكرفس والشعرية. دوا الروح.",
+  "method": "طيّب الدجاج مع البصل والجزر والكرفس 25 دقيقة، فتّت الدجاج، زيد الشعرية وطيّب 8 دقائق، ورشّ البقدونس.",
+  "ing": [
+   [
+    "chicken_breast",
+    400
+   ],
+   [
+    "pasta_dry",
+    80
+   ],
+   [
+    "carrot",
+    120
+   ],
+   [
+    "celery",
+    60
+   ],
+   [
+    "onion",
+    100
+   ],
+   [
+    "garlic",
+    8
+   ],
+   [
+    "parsley",
+    15
+   ],
+   [
+    "olive_oil",
+    15
+   ],
+   [
+    "salt",
+    4
+   ]
+  ],
+  "img": "assets/img/dish-chicken-soup.jpg"
+ },
+ {
+  "id": "chana-masala",
+  "name": "حمص بالكاري (شانا ماسالا)",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "هندي",
+   "نباتي"
+  ],
+  "servings": 4,
+  "time": 35,
+  "blurb": "حمص فمرقة طماطم بالبهارات الهندية. نباتي ورخيص.",
+  "method": "شوّح البصل والثوم والزنجبيل، زيد الطماطم والبهارات، من بعد الحمص وقليل من الماء وطيّب 20 دقيقة، ورشّ الكزبر.",
+  "ing": [
+   [
+    "chickpeas",
+    500
+   ],
+   [
+    "tomato",
+    400
+   ],
+   [
+    "onion",
+    150
+   ],
+   [
+    "garlic",
+    15
+   ],
+   [
+    "ginger",
+    10
+   ],
+   [
+    "cumin",
+    4
+   ],
+   [
+    "paprika",
+    4
+   ],
+   [
+    "turmeric",
+    3
+   ],
+   [
+    "olive_oil",
+    25
+   ],
+   [
+    "cilantro",
+    20
+   ],
+   [
+    "salt",
+    4
+   ]
+  ],
+  "img": "assets/img/dish-chana-masala.jpg"
+ },
+ {
+  "id": "stir-fry-tofu",
+  "name": "ستير فراي توفو بالخضر",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "آسيوي",
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 2,
+  "time": 20,
+  "blurb": "توفو مقلّي مع بروكلي وجزر وفلفل وصوص الصويا فوق أرز.",
+  "method": "قلّي التوفو حتى يحمارّ، زيد الخضر والثوم والزنجبيل، زيد صوص الصويا وزيت السمسم، وقدّمو فوق الأرز.",
+  "ing": [
+   [
+    "tofu",
+    250
+   ],
+   [
+    "broccoli",
+    150
+   ],
+   [
+    "carrot",
+    100
+   ],
+   [
+    "green_pepper",
+    100
+   ],
+   [
+    "soy_sauce",
+    25
+   ],
+   [
+    "sesame_oil",
+    10
+   ],
+   [
+    "garlic",
+    8
+   ],
+   [
+    "ginger",
+    5
+   ],
+   [
+    "rice_white",
+    300
+   ]
+  ],
+  "img": "assets/img/dish-stir-fry-tofu.jpg"
+ },
+ {
+  "id": "chili-con-carne",
+  "name": "تشيلي كون كارني",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "أمريكي",
+   "عالي البروتين"
+  ],
+  "servings": 4,
+  "time": 45,
+  "blurb": "لحم مفروم وفاصوليا حمراء وطماطم بالكمون والفلفل الحار.",
+  "method": "شوّح البصل والثوم، زيد اللحم، من بعد الطماطم والمركز والبهارات والفاصوليا، وطيّب 30 دقيقة.",
+  "ing": [
+   [
+    "ground_beef",
+    400
+   ],
+   [
+    "kidney_beans",
+    400
+   ],
+   [
+    "tomato",
+    400
+   ],
+   [
+    "onion",
+    150
+   ],
+   [
+    "garlic",
+    12
+   ],
+   [
+    "tomato_paste",
+    30
+   ],
+   [
+    "cumin",
+    4
+   ],
+   [
+    "paprika",
+    5
+   ],
+   [
+    "olive_oil",
+    20
+   ],
+   [
+    "salt",
+    4
+   ]
+  ],
+  "img": "assets/img/dish-chili-con-carne.jpg"
+ },
+ {
+  "id": "risotto",
+  "name": "ريزوتو بالمشروم",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "إيطالي",
+   "نباتي"
+  ],
+  "servings": 3,
+  "time": 35,
+  "blurb": "أرز كريمي بالمشروم والبارميزان والزبدة.",
+  "method": "شوّح البصل والمشروم، زيد الأرز وقلّب، زيد الماء سخون شوية بشوية 20 دقيقة، وآخر شي الزبدة والبارميزان.",
+  "ing": [
+   [
+    "rice_white",
+    250
+   ],
+   [
+    "mushrooms",
+    200
+   ],
+   [
+    "parmesan",
+    40
+   ],
+   [
+    "butter",
+    30
+   ],
+   [
+    "onion",
+    100
+   ],
+   [
+    "olive_oil",
+    15
+   ],
+   [
+    "salt",
+    3
+   ]
+  ],
+  "img": "assets/img/dish-risotto.jpg"
+ },
+ {
+  "id": "hummus",
+  "name": "حمص بطحينة",
+  "slots": [
+   "snack",
+   "lunch"
+  ],
+  "tags": [
+   "شرقي",
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 4,
+  "time": 15,
+  "blurb": "حمص مهروس بالطحينة والليمون والثوم مع زيت زيتون.",
+  "method": "خلّط الحمص مع الطحينة والليمون والثوم والكمون وقليل من الماء حتى يولي كريمي، وزيّد الزيت.",
+  "ing": [
+   [
+    "chickpeas",
+    400
+   ],
+   [
+    "tahini",
+    80
+   ],
+   [
+    "lemon_juice",
+    40
+   ],
+   [
+    "garlic",
+    10
+   ],
+   [
+    "olive_oil",
+    30
+   ],
+   [
+    "cumin",
+    3
+   ],
+   [
+    "salt",
+    4
+   ]
+  ],
+  "img": "assets/img/dish-hummus.jpg"
+ },
+ {
+  "id": "falafel",
+  "name": "فلافل",
+  "slots": [
+   "lunch",
+   "snack"
+  ],
+  "tags": [
+   "شرقي",
+   "نباتي"
+  ],
+  "servings": 4,
+  "time": 40,
+  "blurb": "أقراص حمص بالكزبر والكمون، مقليّة، كتتقدّم فخبز مع سلطة.",
+  "method": "اخلط الحمص مع البصل والثوم والكزبر والتوابل، زيد الدقيق، شكّل أقراص واقليها.",
+  "ing": [
+   [
+    "chickpeas",
+    300
+   ],
+   [
+    "onion",
+    100
+   ],
+   [
+    "garlic",
+    10
+   ],
+   [
+    "parsley",
+    30
+   ],
+   [
+    "cilantro",
+    30
+   ],
+   [
+    "cumin",
+    5
+   ],
+   [
+    "flour_white",
+    30
+   ],
+   [
+    "olive_oil",
+    60
+   ],
+   [
+    "salt",
+    4
+   ]
+  ],
+  "img": "assets/img/dish-falafel.jpg"
+ },
+ {
+  "id": "yogurt-oats",
+  "name": "زبادي يوناني بالشوفان والتوت",
+  "slots": [
+   "breakfast",
+   "snack"
+  ],
+  "tags": [
+   "فطور",
+   "عالي البروتين",
+   "سريع"
+  ],
+  "servings": 1,
+  "time": 5,
+  "blurb": "زبادي يوناني مع شوفان وتوت وعسلة. فطور بارد بتحضير دقيقتين.",
+  "method": "حط الزبادي فبول، زيد الشوفان والتوت والعسلة والقرفة.",
+  "ing": [
+   [
+    "greek_yogurt",
+    200
+   ],
+   [
+    "oats",
+    40
+   ],
+   [
+    "blueberries",
+    50
+   ],
+   [
+    "strawberries",
+    50
+   ],
+   [
+    "honey",
+    10
+   ]
+  ],
+  "img": "assets/img/meal-10.jpg"
+ },
+ {
+  "id": "shakshuka",
+  "name": "شكشوكة بالبيض",
+  "slots": [
+   "breakfast",
+   "dinner"
+  ],
+  "tags": [
+   "شرقي",
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 2,
+  "time": 25,
+  "blurb": "بيض مطبوخ في صلصة طماطم وفلفل بالكمون.",
+  "method": "شوّح الفلفل والبصل والثوم، زيد الطماطم والكمون والتحميرة، طيّب 10 دقائق، وكسّر البيض فوقها وغطّي.",
+  "ing": [
+   [
+    "egg",
+    150
+   ],
+   [
+    "tomato",
+    400
+   ],
+   [
+    "green_pepper",
+    100
+   ],
+   [
+    "onion",
+    80
+   ],
+   [
+    "garlic",
+    8
+   ],
+   [
+    "olive_oil",
+    20
+   ],
+   [
+    "cumin",
+    2
+   ],
+   [
+    "paprika",
+    3
+   ],
+   [
+    "cilantro",
+    10
+   ],
+   [
+    "salt",
+    3
+   ]
+  ],
+  "img": "assets/img/meal-8.jpg"
+ },
+ {
+  "id": "fruit-bowl",
+  "name": "بول فواكه باللوز",
+  "slots": [
+   "breakfast",
+   "snack"
+  ],
+  "tags": [
+   "فطور",
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 1,
+  "time": 5,
+  "blurb": "موز وتفاح وكيوي وتمر مع لوز وعسلة.",
+  "method": "قطّع الفواكه، زيد التمر واللوز والعسلة.",
+  "ing": [
+   [
+    "banana",
+    100
+   ],
+   [
+    "kiwi",
+    100
+   ],
+   [
+    "apple",
+    100
+   ],
+   [
+    "dates",
+    30
+   ],
+   [
+    "almonds",
+    20
+   ],
+   [
+    "honey",
+    10
+   ]
+  ],
+  "img": "assets/img/meal-4.jpg"
+ },
+ {
+  "id": "quinoa-bowl",
+  "name": "سلطة كينوا بالحمص",
+  "slots": [
+   "lunch",
+   "snack"
+  ],
+  "tags": [
+   "نباتي",
+   "سريع"
+  ],
+  "servings": 3,
+  "time": 20,
+  "blurb": "كينوا وخمص وخيار وطماطم وأفوكادو بصلصة ليمون.",
+  "method": "طيّب الكينوا، خلّطها مع الحمص والخضر، وزيد الزيت والليمون والبقدونس.",
+  "ing": [
+   [
+    "quinoa",
+    300
+   ],
+   [
+    "chickpeas",
+    150
+   ],
+   [
+    "cucumber",
+    100
+   ],
+   [
+    "tomato",
+    150
+   ],
+   [
+    "avocado",
+    100
+   ],
+   [
+    "olive_oil",
+    15
+   ],
+   [
+    "lemon_juice",
+    20
+   ],
+   [
+    "parsley",
+    15
+   ],
+   [
+    "salt",
+    3
+   ]
+  ],
+  "img": "assets/img/meal-9.jpg"
+ },
+ {
+  "id": "tuna-pasta",
+  "name": "معكرونة بالتونة",
+  "slots": [
+   "lunch"
+  ],
+  "tags": [
+   "بحري",
+   "سريع"
+  ],
+  "servings": 2,
+  "time": 15,
+  "blurb": "معكرونة كاملة السمرة مع تونة وطماطم وزيت زيتون.",
+  "method": "طيّب المعكرونة. شوّح البصل والثوم والطماطم، زيد التونة والزيت، وخلّط.",
+  "ing": [
+   [
+    "pasta_dry",
+    180
+   ],
+   [
+    "tuna_water",
+    240
+   ],
+   [
+    "tomato",
+    200
+   ],
+   [
+    "onion",
+    80
+   ],
+   [
+    "garlic",
+    8
+   ],
+   [
+    "olive_oil",
+    15
+   ],
+   [
+    "salt",
+    3
+   ]
+  ],
+  "img": "assets/img/meal-3.jpg"
+ },
+ {
+  "id": "chicken-rice",
+  "name": "دجاج مشوي مع أرز بني وكوسة",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "عالي البروتين"
+  ],
+  "servings": 1,
+  "time": 30,
+  "blurb": "صدر دجاج مشوي مع أرز بني وكوسة مشوية.",
+  "method": "تبّل الدجاج واشويه 15 دقيقة، طيّب الأرز، واشوي الكوسة مع شوية زيت.",
+  "ing": [
+   [
+    "chicken_breast",
+    180
+   ],
+   [
+    "rice_brown",
+    200
+   ],
+   [
+    "zucchini",
+    100
+   ],
+   [
+    "olive_oil",
+    10
+   ],
+   [
+    "salt",
+    2
+   ]
+  ],
+  "img": "assets/img/meal-7.jpg"
+ },
+ {
+  "id": "fish-salad",
+  "name": "حوت مشوي مع سلطة وخبز كامل",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "بحري",
+   "عالي البروتين"
+  ],
+  "servings": 2,
+  "time": 25,
+  "blurb": "فيليه حوت مشوي بالليمون والكمون مع سلطة خضراء وخبز كامل.",
+  "method": "تبّل الحوت بالليمون والكمون والزيت، واشويه 12 دقيقة، وقدّمو مع السلطة والخبز.",
+  "ing": [
+   [
+    "white_fish",
+    300
+   ],
+   [
+    "lettuce",
+    100
+   ],
+   [
+    "tomato",
+    100
+   ],
+   [
+    "cucumber",
+    100
+   ],
+   [
+    "olive_oil",
+    15
+   ],
+   [
+    "lemon_juice",
+    20
+   ],
+   [
+    "bread_whole",
+    60
+   ],
+   [
+    "salt",
+    2
+   ]
+  ],
+  "img": "assets/img/meal-2.jpg"
+ },
+ {
+  "id": "sardines-bread",
+  "name": "سردين مشوي مع خبز وزيتون",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "بحري",
+   "سريع"
+  ],
+  "servings": 2,
+  "time": 20,
+  "blurb": "سردين مشوي بالكمون والليمون مع خبز كامل وزيتون.",
+  "method": "تبّل السردين بالكمون والثوم والليمون، واشويه 8 دقائق، وقدّمو مع الخبز والزيتون.",
+  "ing": [
+   [
+    "sardines",
+    300
+   ],
+   [
+    "bread_whole",
+    120
+   ],
+   [
+    "olives",
+    40
+   ],
+   [
+    "lemon_juice",
+    20
+   ],
+   [
+    "cumin",
+    2
+   ],
+   [
+    "olive_oil",
+    10
+   ],
+   [
+    "salt",
+    2
+   ]
+  ],
+  "img": "assets/img/meal-6.jpg"
+ },
+ {
+  "id": "stuffed-potato",
+  "name": "بطاطا محشية بالجبن والأعشاب",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "نباتي"
+  ],
+  "servings": 2,
+  "time": 45,
+  "blurb": "نصفان بطاطا مشوية محشية بالجبن والزبادي والبقدونس.",
+  "method": "اشوي البطاطا 40 دقيقة، نقّيها وحشّيها بالجبن والزبادي والبقدونس، ورجّعها للفرن 5 دقائق.",
+  "ing": [
+   [
+    "potato",
+    400
+   ],
+   [
+    "cheese",
+    60
+   ],
+   [
+    "greek_yogurt",
+    40
+   ],
+   [
+    "olive_oil",
+    15
+   ],
+   [
+    "parsley",
+    10
+   ],
+   [
+    "paprika",
+    3
+   ],
+   [
+    "salt",
+    3
+   ]
+  ],
+  "img": "assets/img/meal-5.jpg"
+ },
+ {
+  "id": "tagine-chicken",
+  "name": "طاجين الدجاج بالليمون والزيتون",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "مغربي",
+   "عالي البروتين"
+  ],
+  "servings": 4,
+  "time": 60,
+  "blurb": "طاجين دجاج بالزيتون وقشر الليمون المصير. الطبق المغربي الوحيد فاللائحة.",
+  "method": "شوّح البصل والثوم، زيد الدجاج والتوابل، مرّق بقليل من الماء وطيّب 40 دقيقة، وزيد الزيتون والليمون آخر 10 دقائق.",
+  "ing": [
+   [
+    "chicken_thigh",
+    800
+   ],
+   [
+    "onion",
+    250
+   ],
+   [
+    "garlic",
+    15
+   ],
+   [
+    "olive_oil",
+    30
+   ],
+   [
+    "olives",
+    80
+   ],
+   [
+    "lemon_peel",
+    15
+   ],
+   [
+    "ginger",
+    5
+   ],
+   [
+    "turmeric",
+    3
+   ],
+   [
+    "cumin",
+    3
+   ],
+   [
+    "cilantro",
+    25
+   ],
+   [
+    "parsley",
+    20
+   ],
+   [
+    "salt",
+    6
+   ]
+  ],
+  "img": "assets/img/dish-tagine-chicken.jpg"
+ },
+ {
+  "id": "couscous-veg",
+  "name": "كسكس بالخضر",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "مغربي",
+   "نباتي"
+  ],
+  "servings": 6,
+  "time": 75,
+  "blurb": "كسكس بالجزر واللفت والقرعة والحمص فمرقة خفيفة.",
+  "method": "طيّب الخضر والحمص فمرقة بالطماطم والتوابل 40 دقيقة. فتّت الكسكس وطيّبو بالبخار، وقدّمو بالمرقة.",
+  "ing": [
+   [
+    "couscous",
+    900
+   ],
+   [
+    "carrot",
+    250
+   ],
+   [
+    "zucchini",
+    250
+   ],
+   [
+    "turnip",
+    200
+   ],
+   [
+    "pumpkin",
+    250
+   ],
+   [
+    "chickpeas",
+    200
+   ],
+   [
+    "tomato",
+    200
+   ],
+   [
+    "onion",
+    150
+   ],
+   [
+    "olive_oil",
+    40
+   ],
+   [
+    "cumin",
+    4
+   ],
+   [
+    "turmeric",
+    3
+   ],
+   [
+    "salt",
+    8
+   ]
+  ],
+  "img": "assets/img/dish-couscous-veg.jpg"
+ },
+ {
+  "id": "tr-toast-avocado-egg",
+  "name": "توست أفوكادو بالبيض المخفوق والجرجير",
+  "name_en": "Sourdough toast with avocado, scrambled egg, rocket & cherry tomatoes",
+  "name_tr": "Ekşi maya ekmek • Avokado • Çırpılmış yumurta • Roka & çeri domates",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "سريع",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 12,
+  "blurb": "خبز عجين مخمّر مع أفوكادو وبيض مخفوق وجرجير وطماطم كرزية.",
+  "method": "حمّص الخبز، اهرس الأفوكادو بالليمون والملح، حطّ البيض المخفوق والجرجير والطماطم.",
+  "ing": [
+   [
+    "sourdough_bread",
+    70
+   ],
+   [
+    "avocado",
+    70
+   ],
+   [
+    "egg",
+    100
+   ],
+   [
+    "arugula",
+    25
+   ],
+   [
+    "tomato",
+    80
+   ],
+   [
+    "olive_oil",
+    5
+   ],
+   [
+    "salt",
+    1
+   ]
+  ],
+  "img": "assets/img/dish-avocado-toast.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-yogurt-bowl-pb",
+  "name": "بول زبادي بالشوفان والموز وزبدة الفول السوداني",
+  "name_en": "Greek yogurt bowl with oats, banana, berries, peanut butter & pumpkin seeds",
+  "name_tr": "Süzme yoğurt • Yulaf • Muz • Orman meyveleri • Fıstık ezmesi & kabak çekirdeği",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "عالي البروتين",
+   "سريع",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 6,
+  "blurb": "زبادي يوناني بالشوفان والموز والتوت وزبدة الفول السوداني وبزر القرع.",
+  "method": "حط الزبادي، زيد الشوفان والموز والتوت، وملعقة زبدة فول سوداني وبزر القرع.",
+  "ing": [
+   [
+    "greek_yogurt",
+    200
+   ],
+   [
+    "oats",
+    40
+   ],
+   [
+    "banana",
+    80
+   ],
+   [
+    "blueberries",
+    60
+   ],
+   [
+    "peanut_butter",
+    15
+   ],
+   [
+    "pumpkin_seeds",
+    10
+   ]
+  ],
+  "img": "assets/img/meal-10.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-turkish-breakfast",
+  "name": "فطور تركي: بيض مسلوق وجبن أبيض وزيتون",
+  "name_en": "Turkish breakfast plate: boiled eggs, white cheese, olives, tomato & cucumber, wholewheat bread",
+  "name_tr": "Haşlanmış yumurta • Beyaz peynir • Zeytin • Domates & salatalık • Tam buğday ekmeği",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 10,
+  "blurb": "طبق فطور تركي: بيض مسلوق وجبن مالح وزيتون وطماطم وخيار وخبز كامل.",
+  "method": "سلق البيض، رتّب الجبن والزيتون والخضر فالطبق، وقدّم مع الخبز.",
+  "ing": [
+   [
+    "egg",
+    100
+   ],
+   [
+    "feta",
+    50
+   ],
+   [
+    "olives",
+    30
+   ],
+   [
+    "tomato",
+    100
+   ],
+   [
+    "cucumber",
+    100
+   ],
+   [
+    "bread_whole",
+    60
+   ],
+   [
+    "olive_oil",
+    5
+   ]
+  ],
+  "img": "assets/img/plate-turkish-breakfast.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-rye-labneh-salmon",
+  "name": "توست شيلم باللبنة والسلمون المدخّن",
+  "name_en": "Rye toast with labneh, smoked salmon, avocado & cucumber",
+  "name_tr": "Tam çavdar ekmeği • Labne • Somon füme • Avokado & salatalık",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "بحري",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 8,
+  "blurb": "خبز شيلم باللبنة والسلمون المدخّن والأفوكادو والخيار.",
+  "method": "حمّص الخبز، دهنو باللبنة، حط السلمون والأفوكادو والخيار.",
+  "ing": [
+   [
+    "rye_bread",
+    70
+   ],
+   [
+    "labneh",
+    50
+   ],
+   [
+    "smoked_salmon",
+    60
+   ],
+   [
+    "avocado",
+    50
+   ],
+   [
+    "cucumber",
+    60
+   ]
+  ],
+  "img": "assets/img/plate-rye-salmon.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-salmon-rice-bowl",
+  "name": "بول سلمون مع أرز بسمتي وإدامامي",
+  "name_en": "Salmon bowl with basmati rice, edamame, avocado & cucumber",
+  "name_tr": "Somon • Basmati pirinci • Edamame • Avokado & salatalık",
+  "slots": [
+   "lunch"
+  ],
+  "tags": [
+   "بحري",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 25,
+  "blurb": "سلمون مشوي فوق أرز بسمتي مع إدامامي وأفوكادو وخيار.",
+  "method": "اشوي السلمون، طيّب الأرز والإدامامي، ورتّب الكل فبول مع الأفوكادو والخيار.",
+  "ing": [
+   [
+    "smoked_salmon",
+    150
+   ],
+   [
+    "rice_white",
+    180
+   ],
+   [
+    "edamame",
+    80
+   ],
+   [
+    "avocado",
+    60
+   ],
+   [
+    "cucumber",
+    80
+   ],
+   [
+    "olive_oil",
+    8
+   ]
+  ],
+  "img": "assets/img/plate-salmon-bowl.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-chicken-quinoa-hummus",
+  "name": "دجاج مشوي مع كينوا وحمص وخضر",
+  "name_en": "Grilled chicken with quinoa, hummus & seasonal greens",
+  "name_tr": "Izgara tavuk • Kinoa • Humus • Mevsim yeşillikleri",
+  "slots": [
+   "lunch"
+  ],
+  "tags": [
+   "عالي البروتين",
+   "متوسطي",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 25,
+  "blurb": "صدر دجاج مشوي مع كينوا وحمص وخضر موسمية.",
+  "method": "اشوي الدجاج، طيّب الكينوا، وحط معاهم الحمص والخضر.",
+  "ing": [
+   [
+    "chicken_breast",
+    180
+   ],
+   [
+    "quinoa",
+    150
+   ],
+   [
+    "hummus_ready",
+    60
+   ],
+   [
+    "arugula",
+    40
+   ],
+   [
+    "tomato",
+    80
+   ],
+   [
+    "olive_oil",
+    8
+   ]
+  ],
+  "img": "assets/img/meal-7.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-sandwich-labneh-turkey",
+  "name": "ساندويتش عجين مخمّر باللبنة والديك الرومي",
+  "name_en": "Sourdough sandwich with labneh, turkey, avocado, rocket & cherry tomatoes",
+  "name_tr": "Ekşi maya ekmek • Labne • Hindi • Avokado • Roka & çeri domates",
+  "slots": [
+   "lunch"
+  ],
+  "tags": [
+   "سريع",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 10,
+  "blurb": "ساندويتش خبز مخمّر باللبنة والديك الرومي والأفوكادو والجرجير.",
+  "method": "دهن الخبز باللبنة، حط الديك الرومي والأفوكادو والجرجير والطماطم، وسدّو.",
+  "ing": [
+   [
+    "sourdough_bread",
+    90
+   ],
+   [
+    "labneh",
+    40
+   ],
+   [
+    "turkey_breast",
+    100
+   ],
+   [
+    "avocado",
+    50
+   ],
+   [
+    "arugula",
+    25
+   ],
+   [
+    "tomato",
+    60
+   ]
+  ],
+  "img": "assets/img/plate-sandwich-turkey.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-tuna-chickpea-salad",
+  "name": "سلطة تونة وحمص بالأفوكادو والذرة",
+  "name_en": "Tuna & chickpea salad with avocado, corn, red cabbage & green salad",
+  "name_tr": "Ton balığı • Nohut • Avokado • Mısır • Mor lahana & yeşil salata",
+  "slots": [
+   "lunch"
+  ],
+  "tags": [
+   "بحري",
+   "سريع",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 12,
+  "blurb": "تونة وحمص وأفوكادو وذرة وملفوف أحمر على قاعدة خضراء.",
+  "method": "خلّط التونة والحمص والذرة والملفوف والأفوكادو مع زيت الزيتون والليمون.",
+  "ing": [
+   [
+    "tuna_water",
+    120
+   ],
+   [
+    "chickpeas",
+    120
+   ],
+   [
+    "avocado",
+    60
+   ],
+   [
+    "corn",
+    60
+   ],
+   [
+    "red_cabbage",
+    60
+   ],
+   [
+    "lettuce",
+    60
+   ],
+   [
+    "olive_oil",
+    10
+   ],
+   [
+    "lemon_juice",
+    10
+   ]
+  ],
+  "img": "assets/img/plate-tuna-salad.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-hummus-sticks",
+  "name": "حمص بزيت الزيتون مع أعواد الخضر",
+  "name_en": "Hummus with olive oil and carrot, cucumber & celery sticks",
+  "name_tr": "Zeytinyağlı humus • Havuç, salatalık & kereviz çubukları",
+  "slots": [
+   "snack"
+  ],
+  "tags": [
+   "نباتي",
+   "سريع",
+   "شرقي",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 5,
+  "blurb": "حمص بزيت الزيتون مع أعواد جزر وخيار وكرفس.",
+  "method": "حط الحمص فطبق، زيد الزيت، وقدّم مع أعواد الخضر.",
+  "ing": [
+   [
+    "hummus_ready",
+    80
+   ],
+   [
+    "carrot",
+    80
+   ],
+   [
+    "cucumber",
+    80
+   ],
+   [
+    "celery",
+    60
+   ],
+   [
+    "olive_oil",
+    5
+   ]
+  ],
+  "img": "assets/img/dish-hummus (2).jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-kefir-kiwi-almonds",
+  "name": "كفير مع كيوي ولوز",
+  "name_en": "Plain kefir with kiwi & raw almonds",
+  "name_tr": "Sade kefir • Kivi • Çiğ badem",
+  "slots": [
+   "snack"
+  ],
+  "tags": [
+   "سريع",
+   "نباتي",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 3,
+  "blurb": "كفير بارد مع كيوي ولوز نيء.",
+  "method": "صبّ الكفير فكأس، زيد الكيوي مقطّع واللوز.",
+  "ing": [
+   [
+    "kefir",
+    200
+   ],
+   [
+    "kiwi",
+    100
+   ],
+   [
+    "almonds",
+    20
+   ]
+  ],
+  "img": "assets/img/plate-kefir-kiwi.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-yogurt-berries-almond",
+  "name": "زبادي يوناني بالتوت واللوز والقرفة",
+  "name_en": "Greek yogurt with mixed berries, flaked almonds & cinnamon",
+  "name_tr": "Süzme yoğurt • Orman meyveleri • File badem & tarçın",
+  "slots": [
+   "snack"
+  ],
+  "tags": [
+   "سريع",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 3,
+  "blurb": "زبادي يوناني مع توت ولوز مقطّع وقرفة.",
+  "method": "حط الزبادي، زيد التوت واللوز والقرفة.",
+  "ing": [
+   [
+    "greek_yogurt",
+    170
+   ],
+   [
+    "blueberries",
+    60
+   ],
+   [
+    "strawberries",
+    60
+   ],
+   [
+    "almonds",
+    15
+   ],
+   [
+    "cinnamon",
+    1
+   ]
+  ],
+  "img": "assets/img/meal-10.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-rye-crispbread-pb",
+  "name": "خبز شيلم مقرمش بزبدة الفول السوداني والموز",
+  "name_en": "Rye crispbread with peanut butter, banana & chia",
+  "name_tr": "Çavdar gevreği • Fıstık ezmesi • Muz & chia",
+  "slots": [
+   "snack"
+  ],
+  "tags": [
+   "سريع",
+   "نباتي",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 3,
+  "blurb": "خبز شيلم مقرمش بزبدة الفول السوداني والموز وبذور الشيا.",
+  "method": "دهن الخبز المقرمش بزبدة الفول السوداني، زيد الموز ورشّ الشيا.",
+  "ing": [
+   [
+    "rye_bread",
+    40
+   ],
+   [
+    "peanut_butter",
+    20
+   ],
+   [
+    "banana",
+    80
+   ],
+   [
+    "chia",
+    8
+   ]
+  ],
+  "img": "assets/img/plate-crispbread.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-chicken-fajita-pasta",
+  "name": "دجاج مشوي مع خضر فاهيتا ومعكرونة كاملة وزبادي",
+  "name_en": "Grilled chicken with fajita vegetable sauté, wholewheat pasta & yogurt",
+  "name_tr": "Izgara tavuk • Fajita sebze sote • Tam buğday makarna • Yoğurt",
+  "slots": [
+   "dinner"
+  ],
+  "tags": [
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "blurb": "دجاج مشوي مع خضر مقلية ومعكرونة كاملة وزبادي.",
+  "method": "اشوي الدجاج، سوتّي الفلفل والبصل، طيّب المعكرونة، وقدّم مع الزبادي.",
+  "ing": [
+   [
+    "chicken_breast",
+    180
+   ],
+   [
+    "green_pepper",
+    100
+   ],
+   [
+    "onion",
+    80
+   ],
+   [
+    "pasta_dry",
+    70
+   ],
+   [
+    "yogurt",
+    80
+   ],
+   [
+    "olive_oil",
+    10
+   ],
+   [
+    "paprika",
+    2
+   ]
+  ],
+  "img": "assets/img/plate-chicken-fajita.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-beef-sweet-potato",
+  "name": "لحم مفروم مع بطاطا حلوة مشوية وأفوكادو",
+  "name_en": "Ground beef with oven-baked sweet potato, avocado, rocket & cherry tomatoes",
+  "name_tr": "Dana kıyma • Fırın tatlı patates • Avokado • Roka & çeri domates",
+  "slots": [
+   "dinner"
+  ],
+  "tags": [
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 35,
+  "blurb": "لحم مفروم مع بطاطا حلوة مشوية وأفوكادو وجرجير وطماطم.",
+  "method": "اشوي البطاطا الحلوة، شوّح اللحم المفروم، ورتّب مع الأفوكادو والجرجير والطماطم.",
+  "ing": [
+   [
+    "ground_beef",
+    150
+   ],
+   [
+    "sweet_potato",
+    250
+   ],
+   [
+    "avocado",
+    60
+   ],
+   [
+    "arugula",
+    30
+   ],
+   [
+    "tomato",
+    80
+   ],
+   [
+    "olive_oil",
+    8
+   ]
+  ],
+  "img": "assets/img/plate-beef-sweet-potato.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-chicken-thigh-rice",
+  "name": "فخذ دجاج مشوي مع أرز بسمتي وبازلاء وخضر",
+  "name_en": "Oven-baked chicken thigh with basmati rice, peas & roasted vegetables",
+  "name_tr": "Fırın tavuk but • Basmati pirinci • Bezelye • Fırın sebzeler",
+  "slots": [
+   "dinner"
+  ],
+  "tags": [
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 45,
+  "blurb": "فخذ دجاج مشوي فالفرن مع أرز بسمتي وبازلاء وخضر مشوية.",
+  "method": "اشوي فخذ الدجاج 35 دقيقة، طيّب الأرز والبازلاء، واشوي الخضر مع الزيت.",
+  "ing": [
+   [
+    "chicken_thigh",
+    200
+   ],
+   [
+    "rice_white",
+    180
+   ],
+   [
+    "peas",
+    100
+   ],
+   [
+    "carrot",
+    80
+   ],
+   [
+    "zucchini",
+    80
+   ],
+   [
+    "olive_oil",
+    10
+   ]
+  ],
+  "img": "assets/img/meal-7.jpg",
+  "estimate": true
+ },
+ {
+  "id": "tr-sea-bass-winter-salad",
+  "name": "قاروص مشوي مع سلطة شتوية وخبز مخمّر",
+  "name_en": "Grilled sea bass with winter salad & sourdough bread",
+  "name_tr": "Izgara levrek • Kış salatası • Ekşi maya ekmek",
+  "slots": [
+   "dinner"
+  ],
+  "tags": [
+   "بحري",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 25,
+  "blurb": "سمك قاروص مشوي مع سلطة شتوية وخبز مخمّر.",
+  "method": "اشوي السمك بالليمون والزيت، حضّر سلطة من الخس والطماطم والخيار، وقدّم مع الخبز.",
+  "ing": [
+   [
+    "white_fish",
+    200
+   ],
+   [
+    "lettuce",
+    80
+   ],
+   [
+    "tomato",
+    80
+   ],
+   [
+    "cucumber",
+    80
+   ],
+   [
+    "olive_oil",
+    10
+   ],
+   [
+    "lemon_juice",
+    10
+   ],
+   [
+    "sourdough_bread",
+    60
+   ]
+  ],
+  "img": "assets/img/meal-2.jpg",
+  "estimate": true
+ }
+]
