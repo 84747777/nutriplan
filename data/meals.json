@@ -16,9 +16,6 @@
   "img": "assets/img/dish-oatmeal.jpg",
   "alt": "شوفان بالحليب والتوت",
   "method": "طيّب الشوفان فالحليب 5 دقائق، زيد القرفة والعسل، وزيّن بالتوت والموز واللوز.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "oats",
@@ -107,9 +104,6 @@
   "img": "assets/img/dish-omelette.jpg",
   "alt": "أومليت بالخضر والجبن",
   "method": "شوّح البصل والطماطم، زيد البيض المخفوق بالحليب، رشّ الجبن والبقدونس واطوِ الأومليت.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "egg",
@@ -206,9 +200,6 @@
   "img": "assets/img/dish-avocado-toast.jpg",
   "alt": "توست أفوكادو بالبيض",
   "method": "حمّص الخبز، هرس الأفوكادو مع الليمون والملح، وحطّ فوقه البيض والفلفل الحار.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "bread_whole",
@@ -234,7 +225,7 @@
     "g": 50,
     "kcal": 71.5,
     "p": 6.3,
-    "c": 0.4,
+    "c": 0.3,
     "f": 4.8
    },
    {
@@ -289,9 +280,6 @@
   "img": "assets/img/dish-greek-salad.jpg",
   "alt": "سلطة يونانية",
   "method": "قطّع الخضر خشين، زيد الزيتون والفيتا، ورشّ الزيت والأوريغانو والملح.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "tomato",
@@ -388,9 +376,6 @@
   "img": "assets/img/dish-caesar-salad.jpg",
   "alt": "سلطة سيزر بالدجاج",
   "method": "اشوي الدجاج وقطّعو. خلّط المايونيز والليمون والثوم والبارميزان، وخلّط مع الخس والخبز.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "lettuce",
@@ -489,9 +474,6 @@
   "img": "assets/img/dish-tabbouleh.jpg",
   "alt": "تبولة",
   "method": "قطّع البقدونس والطماطم والخيار والنعنع، زيد الكسكس والليمون والزيت، وخلّط.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "parsley",
@@ -499,7 +481,7 @@
     "g": 150,
     "kcal": 54.0,
     "p": 4.5,
-    "c": 9.5,
+    "c": 9.4,
     "f": 1.2
    },
    {
@@ -507,7 +489,7 @@
     "ar": "طماطم",
     "g": 250,
     "kcal": 45.0,
-    "p": 2.3,
+    "p": 2.2,
     "c": 9.8,
     "f": 0.5
    },
@@ -518,7 +500,7 @@
     "kcal": 22.5,
     "p": 1.1,
     "c": 5.4,
-    "f": 0.2
+    "f": 0.1
    },
    {
     "key": "mint",
@@ -589,9 +571,6 @@
   "img": "assets/img/dish-spaghetti-bolognese.jpg",
   "alt": "سباغيتي بولونيز",
   "method": "شوّح البصل والثوم، زيد اللحم المفروم حتى يحمارّ، زيد الطماطم والمركز والأوريغانو، وطيّب 25 دقيقة. قدّم مع المعكرونة.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "pasta_dry",
@@ -645,7 +624,7 @@
     "kcal": 24.6,
     "p": 1.3,
     "c": 5.7,
-    "f": 0.2
+    "f": 0.1
    },
    {
     "key": "olive_oil",
@@ -698,9 +677,6 @@
   "img": "assets/img/dish-fried-rice.jpg",
   "alt": "أرز مقلي بالخضر والبيض",
   "method": "سخّن الزيت، اقلِ البيض، زيد الخضر، من بعد الأرز البارد وصوص الصويا وزيت السمسم، وقلّب على نار قوية.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "rice_white",
@@ -798,9 +774,6 @@
   "img": "assets/img/dish-biryani.jpg",
   "alt": "برياني بالدجاج",
   "method": "تبّل الدجاج بالزبادي والبهارات، شوّح البصل، رتّب الأرز فوق الدجاج مع الماء وطيّب 25 دقيقة مغطى، وزيّن بالكزبر.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "rice_white",
@@ -825,8 +798,8 @@
     "ar": "زبادي",
     "g": 150,
     "kcal": 91.5,
-    "p": 5.3,
-    "c": 7.1,
+    "p": 5.2,
+    "c": 7.0,
     "f": 4.8
    },
    {
@@ -834,9 +807,9 @@
     "ar": "بصل",
     "g": 150,
     "kcal": 60.0,
-    "p": 1.7,
-    "c": 14.0,
-    "f": 0.2
+    "p": 1.6,
+    "c": 13.9,
+    "f": 0.1
    },
    {
     "key": "garlic",
@@ -934,9 +907,6 @@
   "img": "assets/img/dish-lentil-soup.jpg",
   "alt": "شوربة العدس",
   "method": "شوّح البصل والجزر والكرفس والثوم، زيد العدس والطماطم والكمون والماء، وطيّب 25 دقيقة، وخلّط إلا بغيت.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "lentils",
@@ -996,7 +966,7 @@
     "key": "cumin",
     "ar": "كمون",
     "g": 3,
-    "kcal": 11.3,
+    "kcal": 11.2,
     "p": 0.5,
     "c": 1.3,
     "f": 0.7
@@ -1052,9 +1022,6 @@
   "img": "assets/img/dish-minestrone.jpg",
   "alt": "شوربة مينستروني",
   "method": "شوّح البصل والجزر والكرفس، زيد الطماطم والفاصوليا والكوسة والماء، وطيّب 20 دقيقة، وزيد المعكرونة آخر 10 دقائق.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "white_beans",
@@ -1178,9 +1145,6 @@
   "img": "assets/img/dish-chicken-soup.jpg",
   "alt": "شوربة الدجاج بالشعرية",
   "method": "طيّب الدجاج مع البصل والجزر والكرفس 25 دقيقة، فتّت الدجاج، زيد الشعرية وطيّب 8 دقائق، ورشّ البقدونس.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "chicken_breast",
@@ -1266,7 +1230,7 @@
   ],
   "kcal": 301,
   "protein": 34,
-  "carbs": 22,
+  "carbs": 21,
   "fat": 8,
   "fiber": 2
  },
@@ -1287,9 +1251,6 @@
   "img": "assets/img/dish-chana-masala.jpg",
   "alt": "حمص بالكاري (شانا ماسالا)",
   "method": "شوّح البصل والثوم والزنجبيل، زيد الطماطم والبهارات، من بعد الحمص وقليل من الماء وطيّب 20 دقيقة، ورشّ الكزبر.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "chickpeas",
@@ -1314,9 +1275,9 @@
     "ar": "بصل",
     "g": 150,
     "kcal": 60.0,
-    "p": 1.7,
-    "c": 14.0,
-    "f": 0.2
+    "p": 1.6,
+    "c": 13.9,
+    "f": 0.1
    },
    {
     "key": "garlic",
@@ -1395,7 +1356,7 @@
   "protein": 13,
   "carbs": 46,
   "fat": 10,
-  "fiber": 12
+  "fiber": 13
  },
  {
   "id": "stir-fry-tofu",
@@ -1415,9 +1376,6 @@
   "img": "assets/img/dish-stir-fry-tofu.jpg",
   "alt": "ستير فراي توفو بالخضر",
   "method": "قلّي التوفو حتى يحمارّ، زيد الخضر والثوم والزنجبيل، زيد صوص الصويا وزيت السمسم، وقدّمو فوق الأرز.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "tofu",
@@ -1425,7 +1383,7 @@
     "g": 250,
     "kcal": 195.0,
     "p": 22.5,
-    "c": 7.3,
+    "c": 7.2,
     "f": 10.5
    },
    {
@@ -1459,7 +1417,7 @@
     "key": "soy_sauce",
     "ar": "صوص الصويا",
     "g": 25,
-    "kcal": 14.3,
+    "kcal": 14.2,
     "p": 2.3,
     "c": 1.4,
     "f": 0.1
@@ -1524,9 +1482,6 @@
   "img": "assets/img/dish-chili-con-carne.jpg",
   "alt": "تشيلي كون كارني",
   "method": "شوّح البصل والثوم، زيد اللحم، من بعد الطماطم والمركز والبهارات والفاصوليا، وطيّب 30 دقيقة.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "ground_beef",
@@ -1560,9 +1515,9 @@
     "ar": "بصل",
     "g": 150,
     "kcal": 60.0,
-    "p": 1.7,
-    "c": 14.0,
-    "f": 0.2
+    "p": 1.6,
+    "c": 13.9,
+    "f": 0.1
    },
    {
     "key": "garlic",
@@ -1580,7 +1535,7 @@
     "kcal": 24.6,
     "p": 1.3,
     "c": 5.7,
-    "f": 0.2
+    "f": 0.1
    },
    {
     "key": "cumin",
@@ -1620,7 +1575,7 @@
    }
   ],
   "kcal": 454,
-  "protein": 36,
+  "protein": 35,
   "carbs": 34,
   "fat": 20,
   "fiber": 9
@@ -1642,9 +1597,6 @@
   "img": "assets/img/dish-risotto.jpg",
   "alt": "ريزوتو بالمشروم",
   "method": "شوّح البصل والمشروم، زيد الأرز وقلّب، زيد الماء سخون شوية بشوية 20 دقيقة، وآخر شي الزبدة والبارميزان.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "rice_white",
@@ -1734,9 +1686,6 @@
   "img": "assets/img/dish-hummus.jpg",
   "alt": "حمص بطحينة",
   "method": "خلّط الحمص مع الطحينة والليمون والثوم والكمون وقليل من الماء حتى يولي كريمي، وزيّد الزيت.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "chickpeas",
@@ -1787,7 +1736,7 @@
     "key": "cumin",
     "ar": "كمون",
     "g": 3,
-    "kcal": 11.3,
+    "kcal": 11.2,
     "p": 0.5,
     "c": 1.3,
     "f": 0.7
@@ -1804,7 +1753,7 @@
   ],
   "kcal": 358,
   "protein": 13,
-  "carbs": 34,
+  "carbs": 33,
   "fat": 21,
   "fiber": 10
  },
@@ -1825,9 +1774,6 @@
   "img": "assets/img/dish-falafel.jpg",
   "alt": "فلافل",
   "method": "اخلط الحمص مع البصل والثوم والكزبر والتوابل، زيد الدقيق، شكّل أقراص واقليها.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "chickpeas",
@@ -1872,7 +1818,7 @@
     "kcal": 6.9,
     "p": 0.6,
     "c": 1.1,
-    "f": 0.2
+    "f": 0.1
    },
    {
     "key": "cumin",
@@ -1935,9 +1881,6 @@
   "img": "assets/img/meal-10.jpg",
   "alt": "زبادي يوناني بالشوفان والتوت",
   "method": "حط الزبادي فبول، زيد الشوفان والتوت والعسلة والقرفة.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "greek_yogurt",
@@ -1962,18 +1905,18 @@
     "ar": "توت أزرق",
     "g": 50,
     "kcal": 28.5,
-    "p": 0.4,
-    "c": 7.3,
-    "f": 0.2
+    "p": 0.3,
+    "c": 7.2,
+    "f": 0.1
    },
    {
     "key": "strawberries",
     "ar": "فراولة",
     "g": 50,
     "kcal": 16.0,
-    "p": 0.4,
+    "p": 0.3,
     "c": 3.9,
-    "f": 0.2
+    "f": 0.1
    },
    {
     "key": "honey",
@@ -2009,9 +1952,6 @@
   "img": "assets/img/meal-8.jpg",
   "alt": "شكشوكة بالبيض",
   "method": "شوّح الفلفل والبصل والثوم، زيد الطماطم والكمون والتحميرة، طيّب 10 دقائق، وكسّر البيض فوقها وغطّي.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "egg",
@@ -2020,7 +1960,7 @@
     "kcal": 214.5,
     "p": 18.9,
     "c": 1.1,
-    "f": 14.3
+    "f": 14.2
    },
    {
     "key": "tomato",
@@ -2128,9 +2068,6 @@
   "img": "assets/img/meal-4.jpg",
   "alt": "بول فواكه باللوز",
   "method": "قطّع الفواكه، زيد التمر واللوز والعسلة.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "banana",
@@ -2210,9 +2147,6 @@
   "img": "assets/img/meal-9.jpg",
   "alt": "سلطة كينوا بالحمص",
   "method": "طيّب الكينوا، خلّطها مع الحمص والخضر، وزيد الزيت والليمون والبقدونس.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "quinoa",
@@ -2228,7 +2162,7 @@
     "ar": "حمص مسلوق",
     "g": 150,
     "kcal": 246.0,
-    "p": 13.4,
+    "p": 13.3,
     "c": 41.1,
     "f": 3.9
    },
@@ -2247,7 +2181,7 @@
     "g": 150,
     "kcal": 27.0,
     "p": 1.4,
-    "c": 5.9,
+    "c": 5.8,
     "f": 0.3
    },
    {
@@ -2318,9 +2252,6 @@
   "img": "assets/img/meal-3.jpg",
   "alt": "معكرونة بالتونة",
   "method": "طيّب المعكرونة. شوّح البصل والثوم والطماطم، زيد التونة والزيت، وخلّط.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "pasta_dry",
@@ -2408,9 +2339,6 @@
   "img": "assets/img/meal-7.jpg",
   "alt": "دجاج مشوي مع أرز بني وكوسة",
   "method": "تبّل الدجاج واشويه 15 دقيقة، طيّب الأرز، واشوي الكوسة مع شوية زيت.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "chicken_breast",
@@ -2481,9 +2409,6 @@
   "img": "assets/img/meal-2.jpg",
   "alt": "حوت مشوي مع سلطة وخبز كامل",
   "method": "تبّل الحوت بالليمون والكمون والزيت، واشويه 12 دقيقة، وقدّمو مع السلطة والخبز.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "white_fish",
@@ -2581,9 +2506,6 @@
   "img": "assets/img/meal-6.jpg",
   "alt": "سردين مشوي مع خبز وزيتون",
   "method": "تبّل السردين بالكمون والثوم والليمون، واشويه 8 دقائق، وقدّمو مع الخبز والزيتون.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "sardines",
@@ -2671,9 +2593,6 @@
   "img": "assets/img/meal-5.jpg",
   "alt": "بطاطا محشية بالجبن والأعشاب",
   "method": "اشوي البطاطا 40 دقيقة، نقّيها وحشّيها بالجبن والزبادي والبقدونس، ورجّعها للفرن 5 دقائق.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "potato",
@@ -2762,9 +2681,6 @@
   "img": "assets/img/dish-tagine-chicken.jpg",
   "alt": "طاجين الدجاج بالليمون والزيتون",
   "method": "شوّح البصل والثوم، زيد الدجاج والتوابل، مرّق بقليل من الماء وطيّب 40 دقيقة، وزيد الزيتون والليمون آخر 10 دقائق.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "chicken_thigh",
@@ -2781,8 +2697,8 @@
     "g": 250,
     "kcal": 100.0,
     "p": 2.8,
-    "c": 23.3,
-    "f": 0.3
+    "c": 23.2,
+    "f": 0.2
    },
    {
     "key": "garlic",
@@ -2815,7 +2731,7 @@
     "key": "lemon_peel",
     "ar": "قشر ليمون مصير",
     "g": 15,
-    "kcal": 7.1,
+    "kcal": 7.0,
     "p": 0.2,
     "c": 2.4,
     "f": 0.0
@@ -2842,7 +2758,7 @@
     "key": "cumin",
     "ar": "كمون",
     "g": 3,
-    "kcal": 11.3,
+    "kcal": 11.2,
     "p": 0.5,
     "c": 1.3,
     "f": 0.7
@@ -2898,9 +2814,6 @@
   "img": "assets/img/dish-couscous-veg.jpg",
   "alt": "كسكس بالخضر",
   "method": "طيّب الخضر والحمص فمرقة بالطماطم والتوابل 40 دقيقة. فتّت الكسكس وطيّبو بالبخار، وقدّمو بالمرقة.",
-  "name_en": null,
-  "name_tr": null,
-  "estimate": false,
   "ingredients": [
    {
     "key": "couscous",
@@ -2916,7 +2829,7 @@
     "ar": "جزر",
     "g": 250,
     "kcal": 102.5,
-    "p": 2.3,
+    "p": 2.2,
     "c": 24.0,
     "f": 0.5
    },
@@ -2944,8 +2857,8 @@
     "g": 250,
     "kcal": 65.0,
     "p": 2.5,
-    "c": 16.3,
-    "f": 0.3
+    "c": 16.2,
+    "f": 0.2
    },
    {
     "key": "chickpeas",
@@ -2970,9 +2883,9 @@
     "ar": "بصل",
     "g": 150,
     "kcal": 60.0,
-    "p": 1.7,
-    "c": 14.0,
-    "f": 0.2
+    "p": 1.6,
+    "c": 13.9,
+    "f": 0.1
    },
    {
     "key": "olive_oil",
@@ -3069,7 +2982,7 @@
     "key": "arugula",
     "ar": "جرجير",
     "g": 25,
-    "kcal": 6.3,
+    "kcal": 6.2,
     "p": 0.7,
     "c": 0.9,
     "f": 0.2
@@ -3227,7 +3140,7 @@
     "g": 50,
     "kcal": 132.5,
     "p": 7.1,
-    "c": 2.0,
+    "c": 1.9,
     "f": 10.8
    },
    {
@@ -3336,8 +3249,8 @@
     "g": 50,
     "kcal": 80.0,
     "p": 1.0,
-    "c": 4.3,
-    "f": 7.4
+    "c": 4.2,
+    "f": 7.3
    },
    {
     "key": "cucumber",
@@ -3381,7 +3294,7 @@
     "ar": "سلمون مدخّن",
     "g": 150,
     "kcal": 175.5,
-    "p": 27.5,
+    "p": 27.4,
     "c": 0.0,
     "f": 6.5
    },
@@ -3473,7 +3386,7 @@
     "g": 150,
     "kcal": 180.0,
     "p": 6.6,
-    "c": 32.0,
+    "c": 31.9,
     "f": 2.9
    },
    {
@@ -3573,14 +3486,14 @@
     "g": 50,
     "kcal": 80.0,
     "p": 1.0,
-    "c": 4.3,
-    "f": 7.4
+    "c": 4.2,
+    "f": 7.3
    },
    {
     "key": "arugula",
     "ar": "جرجير",
     "g": 25,
-    "kcal": 6.3,
+    "kcal": 6.2,
     "p": 0.7,
     "c": 0.9,
     "f": 0.2
@@ -3882,7 +3795,7 @@
     "key": "almonds",
     "ar": "لوز",
     "g": 15,
-    "kcal": 86.9,
+    "kcal": 86.8,
     "p": 3.2,
     "c": 3.2,
     "f": 7.5
@@ -4093,7 +4006,7 @@
     "kcal": 225.0,
     "p": 5.0,
     "c": 51.8,
-    "f": 0.3
+    "f": 0.2
    },
    {
     "key": "avocado",
@@ -4215,7 +4128,7 @@
   ],
   "kcal": 811,
   "protein": 62,
-  "carbs": 76,
+  "carbs": 77,
   "fat": 28,
   "fiber": 9
  },
@@ -4309,5 +4222,910 @@
   "carbs": 40,
   "fat": 14,
   "fiber": 4
+ },
+ {
+  "id": "protein-pancakes",
+  "name": "بان كيك عالي البروتين بالزبادي اليوناني",
+  "blurb": "بان كيك سميك بالزبادي اليوناني والشوفان المطحون. المقادير من صاحب الوصفة. حسابنا: 559 سعرة، 36 غ بروتين، 75 غ كارب، 13 غ دهون — والمصدر كيقول 564 سعرة، 30 غ بروتين، 81 غ كارب، 12 غ دهون. الفرق فالبروتين (+19%) حيت المصدر ما ذكرش حجم علبة الزبادي (حسبناها 170 غ).",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "عالي البروتين",
+   "سريع",
+   "حلو",
+   "مقارنة مع المصدر"
+  ],
+  "servings": 1,
+  "time": 15,
+  "img": "assets/img/plate-protein-pancakes.jpg",
+  "alt": "بان كيك عالي البروتين بالزبادي اليوناني",
+  "method": "اخلط الزبادي والبيض والفانيلا، زيد الشوفان المطحون وبيكنغ باودر وصودا. خلّط بشوية برك. إذا الخليط ثقيل بزاف زيد شوية ما. سخّن المقلاة بزيت خفيف وطيّب البان كيك على نار متوسطة حتى ينتفخ ويولي ذهبي. المصدر كيعطي هاد المقدار كامل كحصة واحدة.",
+  "name_en": "High-protein pancakes with Greek yogurt & ground oats",
+  "ingredients": [
+   {
+    "key": "greek_yogurt_lowfat",
+    "ar": "زبادي يوناني قليل الدسم",
+    "g": 170,
+    "kcal": 91.8,
+    "p": 16.2,
+    "c": 5.8,
+    "f": 0.4
+   },
+   {
+    "key": "egg",
+    "ar": "بيض",
+    "g": 50,
+    "kcal": 71.5,
+    "p": 6.3,
+    "c": 0.3,
+    "f": 4.8
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 1,
+    "kcal": 8.8,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 1.0
+   },
+   {
+    "key": "baking_powder",
+    "ar": "بيكنغ باودر",
+    "g": 4,
+    "kcal": 2.0,
+    "p": 0.0,
+    "c": 1.0,
+    "f": 0.0
+   },
+   {
+    "key": "baking_soda",
+    "ar": "بيكربونات الصودا",
+    "g": 0.5,
+    "kcal": 0.0,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 0.0
+   },
+   {
+    "key": "vanilla",
+    "ar": "فانيلا (خلاصة)",
+    "g": 2,
+    "kcal": 5.8,
+    "p": 0.0,
+    "c": 0.3,
+    "f": 0.0
+   },
+   {
+    "key": "oats",
+    "ar": "شوفان",
+    "g": 100,
+    "kcal": 379.0,
+    "p": 13.2,
+    "c": 67.7,
+    "f": 6.5
+   }
+  ],
+  "kcal": 559,
+  "protein": 36,
+  "carbs": 75,
+  "fat": 13,
+  "fiber": 10
+ },
+ {
+  "id": "chicken-drumstick-spaghetti-salad",
+  "name": "أفخاذ دجاج مع سباغيتي وسلطة خضر",
+  "blurb": "طبق عادي: أفخاذ دجاج مشوية، سباغيتي، وسلطة خيار وطماطم وبصل وفجل.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 35,
+  "img": "assets/img/plate-chicken-drumstick-spaghetti.jpg",
+  "alt": "أفخاذ دجاج مع سباغيتي وسلطة خضر",
+  "method": "شوي الأفخاذ بالزيت والملح والفلفل حتى تطيب. طيّب السباغيتي. قطّع الخضر وخلّطهم بالليمون والزيت. قدّم كلشي فطبق واحد.",
+  "name_en": "Chicken drumsticks with spaghetti and cucumber, tomato, onion & radish salad",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "chicken_drumstick",
+    "ar": "أفخاذ دجاج بالجلد",
+    "g": 200,
+    "kcal": 322.0,
+    "p": 36.2,
+    "c": 0.2,
+    "f": 18.4
+   },
+   {
+    "key": "pasta_dry",
+    "ar": "معكرونة جافة",
+    "g": 80,
+    "kcal": 296.8,
+    "p": 10.4,
+    "c": 59.8,
+    "f": 1.2
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 60,
+    "kcal": 9.0,
+    "p": 0.4,
+    "c": 2.2,
+    "f": 0.1
+   },
+   {
+    "key": "tomato",
+    "ar": "طماطم",
+    "g": 80,
+    "kcal": 14.4,
+    "p": 0.7,
+    "c": 3.1,
+    "f": 0.2
+   },
+   {
+    "key": "onion",
+    "ar": "بصل",
+    "g": 20,
+    "kcal": 8.0,
+    "p": 0.2,
+    "c": 1.9,
+    "f": 0.0
+   },
+   {
+    "key": "radish",
+    "ar": "فجل",
+    "g": 30,
+    "kcal": 4.8,
+    "p": 0.2,
+    "c": 1.0,
+    "f": 0.0
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 5,
+    "kcal": 44.2,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 5.0
+   },
+   {
+    "key": "lemon_juice",
+    "ar": "عصير ليمون",
+    "g": 10,
+    "kcal": 2.2,
+    "p": 0.0,
+    "c": 0.7,
+    "f": 0.0
+   }
+  ],
+  "kcal": 701,
+  "protein": 48,
+  "carbs": 69,
+  "fat": 25,
+  "fiber": 5
+ },
+ {
+  "id": "chicken-spaghetti-corn",
+  "name": "قطع دجاج مع سباغيتي وخيار وذرة",
+  "blurb": "قطع دجاج مشوية مع سباغيتي وخيار مقطع وذرة حلوة.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "img": "assets/img/plate-chicken-spaghetti-corn.jpg",
+  "alt": "قطع دجاج مع سباغيتي وخيار وذرة",
+  "method": "شوي الدجاج المقطع. طيّب السباغيتي. قطّع الخيار وزيد الذرة. جمع كلشي بزيت الزيتون والليمون.",
+  "name_en": "Chicken pieces with spaghetti, cucumber and sweetcorn",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "chicken_thigh",
+    "ar": "أفخاذ دجاج",
+    "g": 180,
+    "kcal": 322.2,
+    "p": 44.6,
+    "c": 0.0,
+    "f": 14.8
+   },
+   {
+    "key": "pasta_dry",
+    "ar": "معكرونة جافة",
+    "g": 80,
+    "kcal": 296.8,
+    "p": 10.4,
+    "c": 59.8,
+    "f": 1.2
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 80,
+    "kcal": 12.0,
+    "p": 0.6,
+    "c": 2.9,
+    "f": 0.1
+   },
+   {
+    "key": "corn",
+    "ar": "ذرة",
+    "g": 80,
+    "kcal": 76.8,
+    "p": 2.7,
+    "c": 16.8,
+    "f": 1.2
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 5,
+    "kcal": 44.2,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 5.0
+   }
+  ],
+  "kcal": 752,
+  "protein": 58,
+  "carbs": 79,
+  "fat": 22,
+  "fiber": 5
+ },
+ {
+  "id": "chicken-breast-spaghetti-tomato",
+  "name": "صدر دجاج مشوي مع سباغيتي وطماطم وخيار",
+  "blurb": "صدر دجاج مشوي، سباغيتي، وقطع طماطم وخيار.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "img": "assets/img/plate-chicken-breast-spaghetti.jpg",
+  "alt": "صدر دجاج مشوي مع سباغيتي وطماطم وخيار",
+  "method": "شوي صدر الدجاج المتبّل. طيّب السباغيتي. قطّع الطماطم والخيار وقدّمهم حدا بعضهم.",
+  "name_en": "Grilled chicken breast with spaghetti, tomato wedges and cucumber",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "chicken_breast",
+    "ar": "صدور دجاج",
+    "g": 180,
+    "kcal": 297.0,
+    "p": 55.8,
+    "c": 0.0,
+    "f": 6.5
+   },
+   {
+    "key": "pasta_dry",
+    "ar": "معكرونة جافة",
+    "g": 80,
+    "kcal": 296.8,
+    "p": 10.4,
+    "c": 59.8,
+    "f": 1.2
+   },
+   {
+    "key": "tomato",
+    "ar": "طماطم",
+    "g": 100,
+    "kcal": 18.0,
+    "p": 0.9,
+    "c": 3.9,
+    "f": 0.2
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 100,
+    "kcal": 15.0,
+    "p": 0.7,
+    "c": 3.6,
+    "f": 0.1
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 5,
+    "kcal": 44.2,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 5.0
+   }
+  ],
+  "kcal": 671,
+  "protein": 68,
+  "carbs": 67,
+  "fat": 13,
+  "fiber": 4
+ },
+ {
+  "id": "white-fish-couscous-salad",
+  "name": "سمك أبيض مع كسكس وسلطة خضر مقطعة",
+  "blurb": "فيليه سمك أبيض مشوي مع كسكس وسلطة خضر مقطعة.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "بحري",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "img": "assets/img/plate-white-fish-couscous.jpg",
+  "alt": "سمك أبيض مع كسكس وسلطة خضر مقطعة",
+  "method": "شوي السمك بالزيت والليمون. حضّر الكسكس بالماء السخون. قطّع الخيار والطماطم والخس وخلّطهم.",
+  "name_en": "White fish with couscous and chopped cucumber, tomato & green salad",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "white_fish",
+    "ar": "حوت أبيض",
+    "g": 180,
+    "kcal": 189.0,
+    "p": 41.0,
+    "c": 0.0,
+    "f": 1.6
+   },
+   {
+    "key": "couscous",
+    "ar": "كسكس مطبوخ",
+    "g": 70,
+    "kcal": 78.4,
+    "p": 2.7,
+    "c": 16.2,
+    "f": 0.1
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 60,
+    "kcal": 9.0,
+    "p": 0.4,
+    "c": 2.2,
+    "f": 0.1
+   },
+   {
+    "key": "tomato",
+    "ar": "طماطم",
+    "g": 60,
+    "kcal": 10.8,
+    "p": 0.5,
+    "c": 2.3,
+    "f": 0.1
+   },
+   {
+    "key": "lettuce",
+    "ar": "خس",
+    "g": 40,
+    "kcal": 5.6,
+    "p": 0.4,
+    "c": 1.2,
+    "f": 0.0
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 5,
+    "kcal": 44.2,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 5.0
+   },
+   {
+    "key": "lemon_juice",
+    "ar": "عصير ليمون",
+    "g": 10,
+    "kcal": 2.2,
+    "p": 0.0,
+    "c": 0.7,
+    "f": 0.0
+   }
+  ],
+  "kcal": 339,
+  "protein": 45,
+  "carbs": 23,
+  "fat": 7,
+  "fiber": 3
+ },
+ {
+  "id": "tuna-salad-toast",
+  "name": "تونة فوق سلطة مقطعة مع مثلثات خبز محمّص",
+  "blurb": "تونة فوق سلطة خضر مقطعة، مع مثلثات خبز محمّص.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "بحري",
+   "سريع",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 15,
+  "img": "assets/img/plate-tuna-salad-toast.jpg",
+  "alt": "تونة فوق سلطة مقطعة مع مثلثات خبز محمّص",
+  "method": "قطّع الخضر وخلّطهم. حط التونة فوقهم. حمّص الخبز وقطّعه مثلثات وقدّمه حدا السلطة.",
+  "name_en": "Tuna over chopped salad with toasted bread triangles",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "tuna_water",
+    "ar": "تونة في الماء",
+    "g": 120,
+    "kcal": 153.6,
+    "p": 28.3,
+    "c": 0.0,
+    "f": 3.6
+   },
+   {
+    "key": "lettuce",
+    "ar": "خس",
+    "g": 80,
+    "kcal": 11.2,
+    "p": 0.7,
+    "c": 2.4,
+    "f": 0.1
+   },
+   {
+    "key": "tomato",
+    "ar": "طماطم",
+    "g": 80,
+    "kcal": 14.4,
+    "p": 0.7,
+    "c": 3.1,
+    "f": 0.2
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 80,
+    "kcal": 12.0,
+    "p": 0.6,
+    "c": 2.9,
+    "f": 0.1
+   },
+   {
+    "key": "bread_whole",
+    "ar": "خبز كامل",
+    "g": 60,
+    "kcal": 151.2,
+    "p": 7.4,
+    "c": 25.6,
+    "f": 2.1
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 5,
+    "kcal": 44.2,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 5.0
+   },
+   {
+    "key": "lemon_juice",
+    "ar": "عصير ليمون",
+    "g": 10,
+    "kcal": 2.2,
+    "p": 0.0,
+    "c": 0.7,
+    "f": 0.0
+   }
+  ],
+  "kcal": 389,
+  "protein": 38,
+  "carbs": 35,
+  "fat": 11,
+  "fiber": 6
+ },
+ {
+  "id": "roast-chicken-potato-pepper",
+  "name": "دجاج مشوي مع بطاطا وفلفل أحمر وطماطم كرزية",
+  "blurb": "دجاج مشوي فالفرن مع مكعبات بطاطا، شرائح فلفل أحمر، وطماطم كرزية وخيار.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 45,
+  "img": "assets/img/plate-roast-chicken-potato.jpg",
+  "alt": "دجاج مشوي مع بطاطا وفلفل أحمر وطماطم كرزية",
+  "method": "قطّع البطاطا والفلفل، خلّطهم بالزيت والملح، وشويهم مع الدجاج فالفرن على 200 درجة. زيد الطماطم والخيار آخر شي.",
+  "name_en": "Roast chicken with potato chunks, red pepper strips, cherry tomatoes and cucumber",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "chicken_thigh",
+    "ar": "أفخاذ دجاج",
+    "g": 180,
+    "kcal": 322.2,
+    "p": 44.6,
+    "c": 0.0,
+    "f": 14.8
+   },
+   {
+    "key": "potato",
+    "ar": "بطاطا مسلوقة",
+    "g": 200,
+    "kcal": 172.0,
+    "p": 3.4,
+    "c": 40.0,
+    "f": 0.2
+   },
+   {
+    "key": "red_pepper",
+    "ar": "فلفل أحمر",
+    "g": 80,
+    "kcal": 20.8,
+    "p": 0.8,
+    "c": 4.8,
+    "f": 0.2
+   },
+   {
+    "key": "tomato",
+    "ar": "طماطم",
+    "g": 80,
+    "kcal": 14.4,
+    "p": 0.7,
+    "c": 3.1,
+    "f": 0.2
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 60,
+    "kcal": 9.0,
+    "p": 0.4,
+    "c": 2.2,
+    "f": 0.1
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 8,
+    "kcal": 70.7,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 8.0
+   }
+  ],
+  "kcal": 609,
+  "protein": 50,
+  "carbs": 50,
+  "fat": 23,
+  "fiber": 7
+ },
+ {
+  "id": "chicken-polenta-cucumber",
+  "name": "دجاج مشوي مع بولنتا وخيار وطماطم كرزية",
+  "blurb": "دجاج مشوي مع بولنتا (دقيق الذرة) وخيار وطماطم كرزية.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "img": "assets/img/plate-chicken-polenta.jpg",
+  "alt": "دجاج مشوي مع بولنتا وخيار وطماطم كرزية",
+  "method": "طيّب البولنتا فالماء ولا الحليب مع شوية ملح حتى تعقّد. شوي الدجاج. قطّع الخيار والطماطم وقدّم.",
+  "name_en": "Grilled chicken with polenta, cucumber and cherry tomatoes",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "chicken_breast",
+    "ar": "صدور دجاج",
+    "g": 180,
+    "kcal": 297.0,
+    "p": 55.8,
+    "c": 0.0,
+    "f": 6.5
+   },
+   {
+    "key": "cornmeal",
+    "ar": "دقيق الذرة (بولنتا)",
+    "g": 70,
+    "kcal": 259.0,
+    "p": 5.0,
+    "c": 55.6,
+    "f": 1.2
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 100,
+    "kcal": 15.0,
+    "p": 0.7,
+    "c": 3.6,
+    "f": 0.1
+   },
+   {
+    "key": "tomato",
+    "ar": "طماطم",
+    "g": 100,
+    "kcal": 18.0,
+    "p": 0.9,
+    "c": 3.9,
+    "f": 0.2
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 5,
+    "kcal": 44.2,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 5.0
+   }
+  ],
+  "kcal": 633,
+  "protein": 62,
+  "carbs": 63,
+  "fat": 13,
+  "fiber": 4
+ },
+ {
+  "id": "salmon-rice-broccoli",
+  "name": "سلمون مع أرز أبيض وبروكلي",
+  "blurb": "فيليه سلمون مشوي مع أرز أبيض وبروكلي مطيّب بالبخار.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "بحري",
+   "عالي البروتين",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 30,
+  "img": "assets/img/plate-salmon-rice-broccoli.jpg",
+  "alt": "سلمون مع أرز أبيض وبروكلي",
+  "method": "طيّب الأرز. بخّر البروكلي 5 دقائق. شوي السلمون بالزيت والليمون وقدّم كلشي.",
+  "name_en": "Salmon with white rice and broccoli",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "salmon",
+    "ar": "سلمون",
+    "g": 160,
+    "kcal": 332.8,
+    "p": 32.6,
+    "c": 0.0,
+    "f": 21.4
+   },
+   {
+    "key": "rice_white",
+    "ar": "أرز أبيض مطبوخ",
+    "g": 70,
+    "kcal": 91.0,
+    "p": 1.9,
+    "c": 19.7,
+    "f": 0.2
+   },
+   {
+    "key": "broccoli",
+    "ar": "بروكلي",
+    "g": 150,
+    "kcal": 52.5,
+    "p": 3.6,
+    "c": 10.8,
+    "f": 0.6
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 5,
+    "kcal": 44.2,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 5.0
+   },
+   {
+    "key": "lemon_juice",
+    "ar": "عصير ليمون",
+    "g": 10,
+    "kcal": 2.2,
+    "p": 0.0,
+    "c": 0.7,
+    "f": 0.0
+   }
+  ],
+  "kcal": 523,
+  "protein": 38,
+  "carbs": 31,
+  "fat": 27,
+  "fiber": 5
+ },
+ {
+  "id": "fish-sweet-potato-corn",
+  "name": "سمك مشوي مع بطاطا حلوة وذرة وطماطم",
+  "blurb": "سمك مشوي مع أصابع بطاطا حلوة فالفرن، ذرة، طماطم وخيار.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "بحري",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 35,
+  "img": "assets/img/plate-fish-sweet-potato.jpg",
+  "alt": "سمك مشوي مع بطاطا حلوة وذرة وطماطم",
+  "method": "قطّع البطاطا الحلوة أصابع وشويها فالفرن بالزيت. شوي السمك. زيد الذرة والطماطم والخيار.",
+  "name_en": "Grilled fish with sweet potato wedges, sweetcorn, tomato and cucumber",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "white_fish",
+    "ar": "حوت أبيض",
+    "g": 180,
+    "kcal": 189.0,
+    "p": 41.0,
+    "c": 0.0,
+    "f": 1.6
+   },
+   {
+    "key": "sweet_potato",
+    "ar": "بطاطا حلوة",
+    "g": 200,
+    "kcal": 180.0,
+    "p": 4.0,
+    "c": 41.4,
+    "f": 0.2
+   },
+   {
+    "key": "corn",
+    "ar": "ذرة",
+    "g": 80,
+    "kcal": 76.8,
+    "p": 2.7,
+    "c": 16.8,
+    "f": 1.2
+   },
+   {
+    "key": "tomato",
+    "ar": "طماطم",
+    "g": 80,
+    "kcal": 14.4,
+    "p": 0.7,
+    "c": 3.1,
+    "f": 0.2
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 80,
+    "kcal": 12.0,
+    "p": 0.6,
+    "c": 2.9,
+    "f": 0.1
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 6,
+    "kcal": 53.0,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 6.0
+   }
+  ],
+  "kcal": 525,
+  "protein": 49,
+  "carbs": 64,
+  "fat": 9,
+  "fiber": 10
+ },
+ {
+  "id": "chicken-couscous-cucumber",
+  "name": "دجاج مشوي مع كسكس وخيار وطماطم",
+  "blurb": "دجاج مشوي مع كسكس وخيار وطماطم.",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "غداء",
+   "دجاج",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 25,
+  "img": "assets/img/plate-chicken-couscous.jpg",
+  "alt": "دجاج مشوي مع كسكس وخيار وطماطم",
+  "method": "حضّر الكسكس. شوي الدجاج المتبّل. قطّع الخيار والطماطم وقدّم كلشي فطبق.",
+  "name_en": "Grilled chicken with couscous, cucumber and tomato",
+  "estimate": true,
+  "ingredients": [
+   {
+    "key": "chicken_breast",
+    "ar": "صدور دجاج",
+    "g": 180,
+    "kcal": 297.0,
+    "p": 55.8,
+    "c": 0.0,
+    "f": 6.5
+   },
+   {
+    "key": "couscous",
+    "ar": "كسكس مطبوخ",
+    "g": 70,
+    "kcal": 78.4,
+    "p": 2.7,
+    "c": 16.2,
+    "f": 0.1
+   },
+   {
+    "key": "cucumber",
+    "ar": "خيار",
+    "g": 100,
+    "kcal": 15.0,
+    "p": 0.7,
+    "c": 3.6,
+    "f": 0.1
+   },
+   {
+    "key": "tomato",
+    "ar": "طماطم",
+    "g": 100,
+    "kcal": 18.0,
+    "p": 0.9,
+    "c": 3.9,
+    "f": 0.2
+   },
+   {
+    "key": "olive_oil",
+    "ar": "زيت زيتون",
+    "g": 5,
+    "kcal": 44.2,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 5.0
+   }
+  ],
+  "kcal": 453,
+  "protein": 60,
+  "carbs": 24,
+  "fat": 12,
+  "fiber": 3
  }
 ]
