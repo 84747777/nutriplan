@@ -44,7 +44,7 @@
     1
    ]
   ],
-  "img": "assets/img/dish-oatmeal.jpg"
+  "img": "assets/img/dish-v2-oatmeal-berries.jpg"
  },
  {
   "id": "veggie-omelette",
@@ -95,7 +95,7 @@
     2
    ]
   ],
-  "img": "assets/img/dish-omelette.jpg"
+  "img": "assets/img/dish-v2-veggie-omelette.jpg"
  },
  {
   "id": "avocado-toast-egg",
@@ -137,7 +137,7 @@
     1
    ]
   ],
-  "img": "assets/img/dish-avocado-toast.jpg"
+  "img": "assets/img/dish-v2-avocado-toast-egg.jpg"
  },
  {
   "id": "greek-salad",
@@ -189,7 +189,7 @@
     2
    ]
   ],
-  "img": "assets/img/dish-greek-salad.jpg"
+  "img": "assets/img/dish-v2-greek-salad.jpg"
  },
  {
   "id": "caesar-chicken",
@@ -291,7 +291,7 @@
     3
    ]
   ],
-  "img": "assets/img/dish-tabbouleh.jpg"
+  "img": "assets/img/dish-v2-tabbouleh.jpg"
  },
  {
   "id": "spaghetti-bolognese",
@@ -346,7 +346,7 @@
     4
    ]
   ],
-  "img": "assets/img/dish-spaghetti-bolognese.jpg"
+  "img": "assets/img/dish-v2-spaghetti-bolognese.jpg"
  },
  {
   "id": "fried-rice",
@@ -397,7 +397,7 @@
     8
    ]
   ],
-  "img": "assets/img/dish-fried-rice.jpg"
+  "img": "assets/img/dish-v2-fried-rice.jpg"
  },
  {
   "id": "chicken-biryani",
@@ -464,7 +464,7 @@
     6
    ]
   ],
-  "img": "assets/img/dish-biryani.jpg"
+  "img": "assets/img/dish-v2-chicken-biryani.jpg"
  },
  {
   "id": "lentil-soup",
@@ -523,7 +523,7 @@
     4
    ]
   ],
-  "img": "assets/img/dish-lentil-soup.jpg"
+  "img": "assets/img/dish-v2-lentil-soup.jpg"
  },
  {
   "id": "minestrone",
@@ -586,7 +586,7 @@
     4
    ]
   ],
-  "img": "assets/img/dish-minestrone.jpg"
+  "img": "assets/img/dish-v2-minestrone.jpg"
  },
  {
   "id": "chicken-noodle-soup",
@@ -640,7 +640,7 @@
     4
    ]
   ],
-  "img": "assets/img/dish-chicken-soup.jpg"
+  "img": "assets/img/dish-v2-chicken-noodle-soup.jpg"
  },
  {
   "id": "chana-masala",
@@ -703,7 +703,7 @@
     4
    ]
   ],
-  "img": "assets/img/dish-chana-masala.jpg"
+  "img": "assets/img/dish-v2-chana-masala.jpg"
  },
  {
   "id": "stir-fry-tofu",
@@ -759,7 +759,7 @@
     300
    ]
   ],
-  "img": "assets/img/dish-stir-fry-tofu.jpg"
+  "img": "assets/img/dish-v2-stir-fry-tofu.jpg"
  },
  {
   "id": "chili-con-carne",
@@ -818,7 +818,7 @@
     4
    ]
   ],
-  "img": "assets/img/dish-chili-con-carne.jpg"
+  "img": "assets/img/dish-v2-chili-con-carne.jpg"
  },
  {
   "id": "risotto",
@@ -865,7 +865,7 @@
     3
    ]
   ],
-  "img": "assets/img/dish-risotto.jpg"
+  "img": "assets/img/dish-v2-risotto.jpg"
  },
  {
   "id": "hummus",
@@ -913,7 +913,7 @@
     4
    ]
   ],
-  "img": "assets/img/dish-hummus.jpg"
+  "img": "assets/img/dish-v2-hummus.jpg"
  },
  {
   "id": "falafel",
@@ -968,7 +968,7 @@
     4
    ]
   ],
-  "img": "assets/img/dish-falafel.jpg"
+  "img": "assets/img/dish-v2-falafel.jpg"
  },
  {
   "id": "yogurt-oats",
@@ -1462,7 +1462,7 @@
     6
    ]
   ],
-  "img": "assets/img/dish-tagine-chicken.jpg"
+  "img": "assets/img/dish-v2-tagine-chicken.jpg"
  },
  {
   "id": "couscous-veg",
@@ -1529,7 +1529,7 @@
     8
    ]
   ],
-  "img": "assets/img/dish-couscous-veg.jpg"
+  "img": "assets/img/dish-v2-couscous-veg.jpg"
  },
  {
   "id": "tr-toast-avocado-egg",
