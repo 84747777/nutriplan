@@ -1068,7 +1068,7 @@
     3
    ]
   ],
-  "img": "assets/img/meal-8.jpg"
+  "img": "assets/img/dish-shakshuka.jpg"
  },
  {
   "id": "fruit-bowl",
@@ -1952,7 +1952,7 @@
     5
    ]
   ],
-  "img": "assets/img/dish-hummus.jpg",
+  "img": "assets/img/dish-hummus-bowl.jpg",
   "estimate": true
  },
  {
@@ -2401,7 +2401,7 @@
     5
    ]
   ],
-  "img": "assets/img/plate-chicken-spaghetti-corn.jpg",
+  "img": "assets/img/dish-chicken-spaghetti.jpg",
   "estimate": true
  },
  {
