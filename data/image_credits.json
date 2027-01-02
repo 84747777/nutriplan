@@ -355,5 +355,40 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
   "page_url": "https://commons.wikimedia.org/wiki/File:GrilledCaesarSalad.jpg",
   "source": "Wikimedia Commons"
+ },
+ "dish-pomodoro.jpg": {
+  "author": "Benreis",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Spaghetti_al_Pomodoro.JPG",
+  "source": "Wikimedia Commons"
+ },
+ "dish-egg-toast.jpg": {
+  "author": "DromoTetteh",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:BREAD_TOAST_WITH_FRIED_EGG.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-grilled-cheese.jpg": {
+  "author": "rick from San Francisco, USA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Grilled_cheese_sandwich_prepared_in_toaster_oven.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-beef-stew.jpg": {
+  "author": "vauvau",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Rago%C3%BBt_de_b%C5%93uf_pommes_de_terre_carottes.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-pumpkin-soup.jpg": {
+  "author": "Kgbo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Pumpkin_soup_at_Pizzeria_Ristorante_%22O_Sole_Mio%22,_Mielec,_Poland.jpg",
+  "source": "Wikimedia Commons"
  }
 }
