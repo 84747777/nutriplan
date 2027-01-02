@@ -1008,7 +1008,7 @@
     10
    ]
   ],
-  "img": "assets/img/meal-10.jpg"
+  "img": "assets/img/dish-yogurt-oats.jpg"
  },
  {
   "id": "shakshuka",
@@ -1112,7 +1112,7 @@
     10
    ]
   ],
-  "img": "assets/img/meal-4.jpg"
+  "img": "assets/img/dish-fruit-bowl.jpg"
  },
  {
   "id": "quinoa-bowl",
@@ -1167,7 +1167,7 @@
     3
    ]
   ],
-  "img": "assets/img/meal-9.jpg"
+  "img": "assets/img/dish-quinoa-salad.jpg"
  },
  {
   "id": "tuna-pasta",
@@ -1302,7 +1302,7 @@
     2
    ]
   ],
-  "img": "assets/img/meal-2.jpg"
+  "img": "assets/img/dish-fish-salad.jpg"
  },
  {
   "id": "sardines-bread",
@@ -1349,7 +1349,7 @@
     2
    ]
   ],
-  "img": "assets/img/meal-6.jpg"
+  "img": "assets/img/dish-sardines-bread.jpg"
  },
  {
   "id": "stuffed-potato",
@@ -1395,7 +1395,7 @@
     3
    ]
   ],
-  "img": "assets/img/meal-5.jpg"
+  "img": "assets/img/dish-stuffed-potato.jpg"
  },
  {
   "id": "tagine-chicken",
@@ -1675,7 +1675,7 @@
     5
    ]
   ],
-  "img": "assets/img/plate-turkish-breakfast.jpg",
+  "img": "assets/img/dish-turkish-breakfast.jpg",
   "estimate": true
  },
  {
@@ -1909,7 +1909,7 @@
     10
    ]
   ],
-  "img": "assets/img/plate-tuna-salad.jpg",
+  "img": "assets/img/dish-tuna-nicoise.jpg",
   "estimate": true
  },
  {
@@ -1986,7 +1986,7 @@
     20
    ]
   ],
-  "img": "assets/img/plate-kefir-kiwi.jpg",
+  "img": "assets/img/dish-kefir.jpg",
   "estimate": true
  },
  {
@@ -2066,7 +2066,7 @@
     8
    ]
   ],
-  "img": "assets/img/plate-crispbread.jpg",
+  "img": "assets/img/dish-crispbread.jpg",
   "estimate": true
  },
  {
@@ -2115,7 +2115,7 @@
     2
    ]
   ],
-  "img": "assets/img/plate-chicken-fajita.jpg",
+  "img": "assets/img/dish-chicken-pasta.jpg",
   "estimate": true
  },
  {
@@ -2205,7 +2205,7 @@
     10
    ]
   ],
-  "img": "assets/img/meal-7.jpg",
+  "img": "assets/img/dish-chicken-thigh-rice.jpg",
   "estimate": true
  },
  {
@@ -2591,7 +2591,7 @@
     8
    ]
   ],
-  "img": "assets/img/plate-roast-chicken-potato.jpg",
+  "img": "assets/img/dish-roast-chicken-potatoes.jpg",
   "estimate": true
  },
  {
@@ -2676,7 +2676,7 @@
     10
    ]
   ],
-  "img": "assets/img/plate-salmon-rice-broccoli.jpg",
+  "img": "assets/img/dish-salmon-rice.jpg",
   "estimate": true
  },
  {
@@ -2722,7 +2722,7 @@
     6
    ]
   ],
-  "img": "assets/img/plate-fish-sweet-potato.jpg",
+  "img": "assets/img/dish-grilled-fish.jpg",
   "estimate": true
  },
  {
@@ -2764,7 +2764,7 @@
     5
    ]
   ],
-  "img": "assets/img/plate-chicken-couscous.jpg",
+  "img": "assets/img/dish-chicken-couscous.jpg",
   "estimate": true
  }
 ]
