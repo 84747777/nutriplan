@@ -1251,7 +1251,7 @@
     2
    ]
   ],
-  "img": "assets/img/meal-7.jpg"
+  "img": "assets/img/dish-chicken-pilaf.jpg"
  },
  {
   "id": "fish-salad",
@@ -1717,7 +1717,7 @@
     60
    ]
   ],
-  "img": "assets/img/plate-rye-salmon.jpg",
+  "img": "assets/img/dish-salmon-bread.jpg",
   "estimate": true
  },
  {
@@ -1763,7 +1763,7 @@
     8
    ]
   ],
-  "img": "assets/img/plate-salmon-bowl.jpg",
+  "img": "assets/img/dish-salmon-bowl.jpg",
   "estimate": true
  },
  {
@@ -2255,7 +2255,7 @@
     60
    ]
   ],
-  "img": "assets/img/meal-2.jpg",
+  "img": "assets/img/dish-sea-bass.jpg",
   "estimate": true
  },
  {
@@ -2359,7 +2359,7 @@
     10
    ]
   ],
-  "img": "assets/img/plate-chicken-drumstick-spaghetti.jpg",
+  "img": "assets/img/dish-chicken-mushroom-spaghetti.jpg",
   "estimate": true
  },
  {
@@ -2444,7 +2444,7 @@
     5
    ]
   ],
-  "img": "assets/img/plate-chicken-breast-spaghetti.jpg",
+  "img": "assets/img/dish-chicken-cacciatore.jpg",
   "estimate": true
  },
  {
@@ -2633,7 +2633,7 @@
     5
    ]
   ],
-  "img": "assets/img/plate-chicken-polenta.jpg",
+  "img": "assets/img/dish-chicken-piccata-polenta.jpg",
   "estimate": true
  },
  {
