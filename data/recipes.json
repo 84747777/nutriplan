@@ -193,53 +193,48 @@
  },
  {
   "id": "caesar-chicken",
-  "name": "سلطة سيزر بالدجاج",
+  "name": "سلطة سيزر مشوية",
   "slots": [
-   "lunch"
+   "lunch",
+   "dinner"
   ],
   "tags": [
-   "عالي البروتين",
+   "سلطة",
+   "نباتي",
    "سريع"
   ],
   "servings": 2,
   "time": 20,
-  "blurb": "خس روماني مع دجاج مشوي وخبز محمّص وصلصة سيزر بالبارميزان.",
-  "method": "اشوي الدجاج وقطّعو. خلّط المايونيز والليمون والثوم والبارميزان، وخلّط مع الخس والخبز.",
+  "blurb": "خس رومين مشوي على الجريل مع صوص سيزر، بارميزان، وخبز محمّص.",
+  "method": "شوي الخس الرومين نصين على الجريل. حضّر الصوص بالزيت والليمون والثوم والبارميزان. قدّم مع الخبز المحمّص ورشة بارميزان.",
   "ing": [
    [
     "lettuce",
-    200
-   ],
-   [
-    "chicken_breast",
-    200
-   ],
-   [
-    "bread_whole",
-    50
+    140
    ],
    [
     "parmesan",
+    20
+   ],
+   [
+    "bread_whole",
     30
-   ],
-   [
-    "mayonnaise",
-    40
-   ],
-   [
-    "lemon_juice",
-    15
-   ],
-   [
-    "garlic",
-    5
    ],
    [
     "olive_oil",
     10
+   ],
+   [
+    "lemon_juice",
+    10
+   ],
+   [
+    "garlic",
+    5
    ]
   ],
-  "img": "assets/img/dish-caesar-salad.jpg"
+  "img": "assets/img/dish-v2-caesar-chicken.jpg",
+  "name_en": "Grilled Caesar salad with parmesan & croutons"
  },
  {
   "id": "tabbouleh",
