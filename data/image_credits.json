@@ -215,5 +215,138 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "page_url": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4618397089--Chicken_cacciatore.jpg",
   "source": "Wikimedia Commons"
+ },
+ "dish-v2-avocado-toast-egg.jpg": {
+  "author": "Bex Walton from London, England",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Avocado_toast_at_Voyager_Espresso_(33134505776).jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-tabbouleh.jpg": {
+  "author": "Jerry Pank",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Bulgur_wheat_salad.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-veggie-omelette.jpg": {
+  "author": "V.S.Pooja",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Egg_omelet_(HOMEMADE)_with_onions_with_coriander.JPG",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-oatmeal-berries.jpg": {
+  "author": "by oskarlin",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Swedish_cuisine-Oatmeal_with_cloudberry.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-greek-salad.jpg": {
+  "author": "Benoît Prieur",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tavern_Library_(Likotinarea)_-_salade_grecque.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-chicken-biryani.jpg": {
+  "author": "Dheerajk88",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Chicken_Hyderabadi_Biryani.JPG",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-minestrone.jpg": {
+  "author": "Katrin Morenz from Aachen, Deutschland",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Minestrone_soup.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-lentil-soup.jpg": {
+  "author": "Emna Mizouni",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Moroccan_Lentil_Soup.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-fried-rice.jpg": {
+  "author": "D.W. Fisher-Freberg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Nasi_goreng_istimewa.JPG",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-spaghetti-bolognese.jpg": {
+  "author": "The original uploader was Noblige at English Wikipedia.",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Spaghetti_bolognese.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-chana-masala.jpg": {
+  "author": "T.Tseng",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Butter_chicken_curry,_chana_masala,_garlic_naan,_samosa_(24536534723).jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-chicken-noodle-soup.jpg": {
+  "author": "Bruin from Columbus, Ohio, U.S.A.",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Chicken_noodle_soup_(1).jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-chili-con-carne.jpg": {
+  "author": "cyclonebill from Copenhagen, Denmark",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Chili_con_carne_(4431800858).jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-risotto.jpg": {
+  "author": "Number55",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Risotto_alla_Milanese.JPG",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-stir-fry-tofu.jpg": {
+  "author": "BrokenSphere",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tofu_with_spinach_and_mushrooms.JPG",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-couscous-veg.jpg": {
+  "author": "Meriem Mach",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Couscous_with_vegetables_%D9%83%D8%B3%D9%83%D8%B3_%D8%A8%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A9_TN.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-falafel.jpg": {
+  "author": "yummyporky",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Falafel_balls.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-hummus.jpg": {
+  "author": "Beyrouthhh at English Wikipedia",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg",
+  "source": "Wikimedia Commons"
+ },
+ "dish-v2-tagine-chicken.jpg": {
+  "author": "BBouchra00",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tajine-marocain-un-plat-varie-et-sain.jpg",
+  "source": "Wikimedia Commons"
  }
 }
