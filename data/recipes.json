@@ -1165,52 +1165,6 @@
   "img": "assets/img/dish-quinoa-salad.jpg"
  },
  {
-  "id": "tuna-pasta",
-  "name": "معكرونة بالتونة",
-  "slots": [
-   "lunch"
-  ],
-  "tags": [
-   "بحري",
-   "سريع"
-  ],
-  "servings": 2,
-  "time": 15,
-  "blurb": "معكرونة كاملة السمرة مع تونة وطماطم وزيت زيتون.",
-  "method": "طيّب المعكرونة. شوّح البصل والثوم والطماطم، زيد التونة والزيت، وخلّط.",
-  "ing": [
-   [
-    "pasta_dry",
-    180
-   ],
-   [
-    "tuna_water",
-    240
-   ],
-   [
-    "tomato",
-    200
-   ],
-   [
-    "onion",
-    80
-   ],
-   [
-    "garlic",
-    8
-   ],
-   [
-    "olive_oil",
-    15
-   ],
-   [
-    "salt",
-    3
-   ]
-  ],
-  "img": "assets/img/soon-tuna-pasta.jpg"
- },
- {
   "id": "chicken-rice",
   "name": "دجاج مشوي مع أرز بني وكوسة",
   "slots": [
@@ -1577,53 +1531,6 @@
   "estimate": true
  },
  {
-  "id": "tr-yogurt-bowl-pb",
-  "name": "بول زبادي بالشوفان والموز وزبدة الفول السوداني",
-  "name_en": "Greek yogurt bowl with oats, banana, berries, peanut butter & pumpkin seeds",
-  "name_tr": "Süzme yoğurt • Yulaf • Muz • Orman meyveleri • Fıstık ezmesi & kabak çekirdeği",
-  "slots": [
-   "breakfast"
-  ],
-  "tags": [
-   "فطور",
-   "عالي البروتين",
-   "سريع",
-   "حصص تقديرية"
-  ],
-  "servings": 1,
-  "time": 6,
-  "blurb": "زبادي يوناني بالشوفان والموز والتوت وزبدة الفول السوداني وبزر القرع.",
-  "method": "حط الزبادي، زيد الشوفان والموز والتوت، وملعقة زبدة فول سوداني وبزر القرع.",
-  "ing": [
-   [
-    "greek_yogurt",
-    200
-   ],
-   [
-    "oats",
-    40
-   ],
-   [
-    "banana",
-    80
-   ],
-   [
-    "blueberries",
-    60
-   ],
-   [
-    "peanut_butter",
-    15
-   ],
-   [
-    "pumpkin_seeds",
-    10
-   ]
-  ],
-  "img": "assets/img/soon-tr-yogurt-bowl-pb.jpg",
-  "estimate": true
- },
- {
   "id": "tr-turkish-breakfast",
   "name": "فطور تركي: بيض مسلوق وجبن أبيض وزيتون",
   "name_en": "Turkish breakfast plate: boiled eggs, white cheese, olives, tomato & cucumber, wholewheat bread",
@@ -1759,98 +1666,6 @@
    ]
   ],
   "img": "assets/img/dish-salmon-bowl.jpg",
-  "estimate": true
- },
- {
-  "id": "tr-chicken-quinoa-hummus",
-  "name": "دجاج مشوي مع كينوا وحمص وخضر",
-  "name_en": "Grilled chicken with quinoa, hummus & seasonal greens",
-  "name_tr": "Izgara tavuk • Kinoa • Humus • Mevsim yeşillikleri",
-  "slots": [
-   "lunch"
-  ],
-  "tags": [
-   "عالي البروتين",
-   "متوسطي",
-   "حصص تقديرية"
-  ],
-  "servings": 1,
-  "time": 25,
-  "blurb": "صدر دجاج مشوي مع كينوا وحمص وخضر موسمية.",
-  "method": "اشوي الدجاج، طيّب الكينوا، وحط معاهم الحمص والخضر.",
-  "ing": [
-   [
-    "chicken_breast",
-    180
-   ],
-   [
-    "quinoa",
-    150
-   ],
-   [
-    "hummus_ready",
-    60
-   ],
-   [
-    "arugula",
-    40
-   ],
-   [
-    "tomato",
-    80
-   ],
-   [
-    "olive_oil",
-    8
-   ]
-  ],
-  "img": "assets/img/soon-tr-chicken-quinoa-hummus.jpg",
-  "estimate": true
- },
- {
-  "id": "tr-sandwich-labneh-turkey",
-  "name": "ساندويتش عجين مخمّر باللبنة والديك الرومي",
-  "name_en": "Sourdough sandwich with labneh, turkey, avocado, rocket & cherry tomatoes",
-  "name_tr": "Ekşi maya ekmek • Labne • Hindi • Avokado • Roka & çeri domates",
-  "slots": [
-   "lunch"
-  ],
-  "tags": [
-   "سريع",
-   "عالي البروتين",
-   "حصص تقديرية"
-  ],
-  "servings": 1,
-  "time": 10,
-  "blurb": "ساندويتش خبز مخمّر باللبنة والديك الرومي والأفوكادو والجرجير.",
-  "method": "دهن الخبز باللبنة، حط الديك الرومي والأفوكادو والجرجير والطماطم، وسدّو.",
-  "ing": [
-   [
-    "sourdough_bread",
-    90
-   ],
-   [
-    "labneh",
-    40
-   ],
-   [
-    "turkey_breast",
-    100
-   ],
-   [
-    "avocado",
-    50
-   ],
-   [
-    "arugula",
-    25
-   ],
-   [
-    "tomato",
-    60
-   ]
-  ],
-  "img": "assets/img/soon-tr-sandwich-labneh-turkey.jpg",
   "estimate": true
  },
  {
@@ -2111,51 +1926,6 @@
    ]
   ],
   "img": "assets/img/dish-chicken-pasta.jpg",
-  "estimate": true
- },
- {
-  "id": "tr-beef-sweet-potato",
-  "name": "لحم مفروم مع بطاطا حلوة مشوية وأفوكادو",
-  "name_en": "Ground beef with oven-baked sweet potato, avocado, rocket & cherry tomatoes",
-  "name_tr": "Dana kıyma • Fırın tatlı patates • Avokado • Roka & çeri domates",
-  "slots": [
-   "dinner"
-  ],
-  "tags": [
-   "عالي البروتين",
-   "حصص تقديرية"
-  ],
-  "servings": 1,
-  "time": 35,
-  "blurb": "لحم مفروم مع بطاطا حلوة مشوية وأفوكادو وجرجير وطماطم.",
-  "method": "اشوي البطاطا الحلوة، شوّح اللحم المفروم، ورتّب مع الأفوكادو والجرجير والطماطم.",
-  "ing": [
-   [
-    "ground_beef",
-    150
-   ],
-   [
-    "sweet_potato",
-    250
-   ],
-   [
-    "avocado",
-    60
-   ],
-   [
-    "arugula",
-    30
-   ],
-   [
-    "tomato",
-    80
-   ],
-   [
-    "olive_oil",
-    8
-   ]
-  ],
-  "img": "assets/img/soon-tr-beef-sweet-potato.jpg",
   "estimate": true
  },
  {
@@ -2761,5 +2531,209 @@
   ],
   "img": "assets/img/dish-chicken-couscous.jpg",
   "estimate": true
+ },
+ {
+  "id": "pasta-pomodoro",
+  "name": "معكرونة بصلصة الطماطم",
+  "name_en": "Spaghetti with tomato sauce (al pomodoro)",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "نباتي",
+   "سريع",
+   "إيطالي"
+  ],
+  "servings": 1,
+  "time": 20,
+  "blurb": "سباغيتي بصلصة طماطم مطبوخة بالثوم وزيت الزيتون، مع بارميزان.",
+  "method": "سخّن الزيت مع الثوم، زيد الطماطم المقطعة وطيّبها 10 دقائق حتى تعقّد. طيّب السباغيتي وقدّمها بالصوص ورشة بارميزان.",
+  "ing": [
+   [
+    "pasta_dry",
+    80
+   ],
+   [
+    "tomato",
+    200
+   ],
+   [
+    "garlic",
+    8
+   ],
+   [
+    "olive_oil",
+    10
+   ],
+   [
+    "parmesan",
+    10
+   ]
+  ],
+  "img": "assets/img/dish-pomodoro.jpg"
+ },
+ {
+  "id": "egg-toast",
+  "name": "بيض مقلي على الخبز",
+  "name_en": "Fried egg on toast",
+  "slots": [
+   "breakfast"
+  ],
+  "tags": [
+   "فطور",
+   "سريع",
+   "نباتي"
+  ],
+  "servings": 1,
+  "time": 10,
+  "blurb": "بيض مقلي على خبز محمّص مع طماطم.",
+  "method": "حمّص الخبز. اقلي البيض فالزيت على نار متوسطة. قدّمو فوق الخبز مع شرائح طماطم وملح وفلفل.",
+  "ing": [
+   [
+    "bread_whole",
+    60
+   ],
+   [
+    "egg",
+    100
+   ],
+   [
+    "olive_oil",
+    5
+   ],
+   [
+    "tomato",
+    50
+   ]
+  ],
+  "img": "assets/img/dish-egg-toast.jpg"
+ },
+ {
+  "id": "grilled-cheese-sandwich",
+  "name": "ساندويتش جبن مشوي",
+  "name_en": "Grilled cheese sandwich",
+  "slots": [
+   "breakfast",
+   "lunch"
+  ],
+  "tags": [
+   "فطور",
+   "سريع",
+   "نباتي"
+  ],
+  "servings": 1,
+  "time": 10,
+  "blurb": "خبز محمّص بالجبن الذايب مع شوية زبدة.",
+  "method": "حط الجبن بين شريحتي الخبز، دهن السطح بالزبدة، واطيّب الساندويتش فمقلاة على نار متوسطة حتى يولّي ذهبي من الجهتين.",
+  "ing": [
+   [
+    "bread_whole",
+    70
+   ],
+   [
+    "cheese",
+    40
+   ],
+   [
+    "butter",
+    5
+   ],
+   [
+    "tomato",
+    30
+   ]
+  ],
+  "img": "assets/img/dish-grilled-cheese.jpg"
+ },
+ {
+  "id": "beef-stew",
+  "name": "راغو لحم بالبطاطا والجزر",
+  "name_en": "Beef stew with potatoes and carrots",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "لحم",
+   "شمال أفريقي",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 90,
+  "blurb": "لحم بقر مطبوخ بالبطاطا والجزر فصوص غني بالطماطم.",
+  "method": "قلي اللحم فالزيت مع البصل، زيد الطماطم المصبرة والماء، وطيّب ساعة. زيد البطاطا والجزر وطيّب 25 دقيقة أخرى حتى يعقّد الصوص.",
+  "ing": [
+   [
+    "beef_chuck",
+    150
+   ],
+   [
+    "potato",
+    200
+   ],
+   [
+    "carrot",
+    100
+   ],
+   [
+    "onion",
+    50
+   ],
+   [
+    "tomato_paste",
+    20
+   ],
+   [
+    "olive_oil",
+    10
+   ]
+  ],
+  "img": "assets/img/dish-beef-stew.jpg"
+ },
+ {
+  "id": "pumpkin-soup",
+  "name": "شوربة اليقطين مع الخبز",
+  "name_en": "Pumpkin soup with bread",
+  "slots": [
+   "lunch",
+   "dinner"
+  ],
+  "tags": [
+   "نباتي",
+   "شوربة",
+   "حصص تقديرية"
+  ],
+  "servings": 1,
+  "time": 35,
+  "blurb": "شوربة يقطين كريمية بالبصل والثوم، مع خبز كامل.",
+  "method": "طيّب البصل والثوم فالزيت، زيد اليقطين والماء وطيّب 20 دقيقة. خلّط الكل، زيد الحليب والملح، وقدّم مع الخبز.",
+  "ing": [
+   [
+    "pumpkin",
+    300
+   ],
+   [
+    "onion",
+    60
+   ],
+   [
+    "garlic",
+    8
+   ],
+   [
+    "olive_oil",
+    10
+   ],
+   [
+    "milk",
+    100
+   ],
+   [
+    "bread_whole",
+    40
+   ]
+  ],
+  "img": "assets/img/dish-pumpkin-soup.jpg"
  }
 ]
