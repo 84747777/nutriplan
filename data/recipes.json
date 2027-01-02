@@ -1578,7 +1578,7 @@
     1
    ]
   ],
-  "img": "assets/img/dish-avocado-toast.jpg",
+  "img": "assets/img/dish-avocado-egg-toast.jpg",
   "estimate": true
  },
  {
@@ -2028,7 +2028,7 @@
     1
    ]
   ],
-  "img": "assets/img/meal-10.jpg",
+  "img": "assets/img/dish-yogurt-berries.jpg",
   "estimate": true
  },
  {
@@ -2306,7 +2306,7 @@
     100
    ]
   ],
-  "img": "assets/img/plate-protein-pancakes.jpg"
+  "img": "assets/img/dish-pancakes.jpg"
  },
  {
   "id": "chicken-drumstick-spaghetti-salad",
@@ -2494,7 +2494,7 @@
     10
    ]
   ],
-  "img": "assets/img/plate-white-fish-couscous.jpg",
+  "img": "assets/img/dish-fish-couscous.jpg",
   "estimate": true
  },
  {
@@ -2545,7 +2545,7 @@
     10
    ]
   ],
-  "img": "assets/img/plate-tuna-salad-toast.jpg",
+  "img": "assets/img/dish-tuna-salad-open.jpg",
   "estimate": true
  },
  {
