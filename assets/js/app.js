@@ -3,6 +3,7 @@
   'use strict';
 
   var MEALS = [];
+  var CREDITS = {};
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var fmt = function (n) { return new Intl.NumberFormat('en-US').format(Math.round(n)); };
@@ -355,6 +356,7 @@
             '<img src="' + m.img + '" alt="' + m.alt + '" loading="lazy">' +
             '<span class="kcal-badge">' + m.kcal + ' سعرة</span>' +
             '<span class="time-badge">' + m.time + ' د</span>' +
+            creditLine(m.img) +
           '</div>' +
           '<div class="card-body">' +
             '<h3>' + m.name + '</h3>' +
@@ -386,7 +388,7 @@
       }
     }
     $('#modalBody').innerHTML =
-      '<div class="modal-media"><img src="' + m.img + '" alt="' + m.alt + '"></div>' +
+      '<div class="modal-media"><img src="' + m.img + '" alt="' + m.alt + '">' + creditLine(m.img) + '</div>' +
       '<div class="modal-content">' +
         '<div class="modal-tags">' + m.tags.map(function (t) { return '<span class="tag">' + t + '</span>'; }).join('') + '</div>' +
         '<h3>' + m.name + '</h3>' +
@@ -564,14 +566,26 @@
     }
   }
 
+  function creditLine(img) {
+    var f = (img || '').split('/').pop();
+    var c = CREDITS[f];
+    if (!c) return '';
+    var label = c.author + ' · ' + c.license;
+    return '<a class="img-credit" href="' + (c.page_url || 'credits.html') + '" target="_blank" rel="noopener">' + label + '</a>';
+  }
+
   function boot() {
     if (!window.fetch) { bootError(); return; }
-    fetch('data/meals.json', { cache: 'no-cache' })
-      .then(function (r) {
+    var credits = fetch('data/image_credits.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : {}; })
+      .catch(function () { return {}; });
+    Promise.all([
+      fetch('data/meals.json', { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('HTTP ' + r.status);
         return r.json();
-      })
-      .then(function (data) { MEALS = data; init(); })
+      }),
+      credits
+    ]).then(function (res) { MEALS = res[0]; CREDITS = res[1] || {}; init(); })
       .catch(function () { bootError(); });
   }
 
