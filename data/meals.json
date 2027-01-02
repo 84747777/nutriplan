@@ -13,7 +13,7 @@
   ],
   "servings": 1,
   "time": 10,
-  "img": "assets/img/dish-oatmeal.jpg",
+  "img": "assets/img/dish-v2-oatmeal-berries.jpg",
   "alt": "شوفان بالحليب والتوت",
   "method": "طيّب الشوفان فالحليب 5 دقائق، زيد القرفة والعسل، وزيّن بالتوت والموز واللوز.",
   "ingredients": [
@@ -101,7 +101,7 @@
   ],
   "servings": 2,
   "time": 15,
-  "img": "assets/img/dish-omelette.jpg",
+  "img": "assets/img/dish-v2-veggie-omelette.jpg",
   "alt": "أومليت بالخضر والجبن",
   "method": "شوّح البصل والطماطم، زيد البيض المخفوق بالحليب، رشّ الجبن والبقدونس واطوِ الأومليت.",
   "ingredients": [
@@ -197,7 +197,7 @@
   ],
   "servings": 1,
   "time": 10,
-  "img": "assets/img/dish-avocado-toast.jpg",
+  "img": "assets/img/dish-v2-avocado-toast-egg.jpg",
   "alt": "توست أفوكادو بالبيض",
   "method": "حمّص الخبز، هرس الأفوكادو مع الليمون والملح، وحطّ فوقه البيض والفلفل الحار.",
   "ingredients": [
@@ -277,7 +277,7 @@
   ],
   "servings": 2,
   "time": 10,
-  "img": "assets/img/dish-greek-salad.jpg",
+  "img": "assets/img/dish-v2-greek-salad.jpg",
   "alt": "سلطة يونانية",
   "method": "قطّع الخضر خشين، زيد الزيتون والفيتا، ورشّ الزيت والأوريغانو والملح.",
   "ingredients": [
@@ -471,7 +471,7 @@
   ],
   "servings": 4,
   "time": 20,
-  "img": "assets/img/dish-tabbouleh.jpg",
+  "img": "assets/img/dish-v2-tabbouleh.jpg",
   "alt": "تبولة",
   "method": "قطّع البقدونس والطماطم والخيار والنعنع، زيد الكسكس والليمون والزيت، وخلّط.",
   "ingredients": [
@@ -568,7 +568,7 @@
   ],
   "servings": 3,
   "time": 40,
-  "img": "assets/img/dish-spaghetti-bolognese.jpg",
+  "img": "assets/img/dish-v2-spaghetti-bolognese.jpg",
   "alt": "سباغيتي بولونيز",
   "method": "شوّح البصل والثوم، زيد اللحم المفروم حتى يحمارّ، زيد الطماطم والمركز والأوريغانو، وطيّب 25 دقيقة. قدّم مع المعكرونة.",
   "ingredients": [
@@ -674,7 +674,7 @@
   ],
   "servings": 3,
   "time": 20,
-  "img": "assets/img/dish-fried-rice.jpg",
+  "img": "assets/img/dish-v2-fried-rice.jpg",
   "alt": "أرز مقلي بالخضر والبيض",
   "method": "سخّن الزيت، اقلِ البيض، زيد الخضر، من بعد الأرز البارد وصوص الصويا وزيت السمسم، وقلّب على نار قوية.",
   "ingredients": [
@@ -771,7 +771,7 @@
   ],
   "servings": 4,
   "time": 60,
-  "img": "assets/img/dish-biryani.jpg",
+  "img": "assets/img/dish-v2-chicken-biryani.jpg",
   "alt": "برياني بالدجاج",
   "method": "تبّل الدجاج بالزبادي والبهارات، شوّح البصل، رتّب الأرز فوق الدجاج مع الماء وطيّب 25 دقيقة مغطى، وزيّن بالكزبر.",
   "ingredients": [
@@ -904,7 +904,7 @@
   ],
   "servings": 4,
   "time": 35,
-  "img": "assets/img/dish-lentil-soup.jpg",
+  "img": "assets/img/dish-v2-lentil-soup.jpg",
   "alt": "شوربة العدس",
   "method": "شوّح البصل والجزر والكرفس والثوم، زيد العدس والطماطم والكمون والماء، وطيّب 25 دقيقة، وخلّط إلا بغيت.",
   "ingredients": [
@@ -1019,7 +1019,7 @@
   ],
   "servings": 4,
   "time": 40,
-  "img": "assets/img/dish-minestrone.jpg",
+  "img": "assets/img/dish-v2-minestrone.jpg",
   "alt": "شوربة مينستروني",
   "method": "شوّح البصل والجزر والكرفس، زيد الطماطم والفاصوليا والكوسة والماء، وطيّب 20 دقيقة، وزيد المعكرونة آخر 10 دقائق.",
   "ingredients": [
@@ -1142,7 +1142,7 @@
   ],
   "servings": 4,
   "time": 40,
-  "img": "assets/img/dish-chicken-soup.jpg",
+  "img": "assets/img/dish-v2-chicken-noodle-soup.jpg",
   "alt": "شوربة الدجاج بالشعرية",
   "method": "طيّب الدجاج مع البصل والجزر والكرفس 25 دقيقة، فتّت الدجاج، زيد الشعرية وطيّب 8 دقائق، ورشّ البقدونس.",
   "ingredients": [
@@ -1248,7 +1248,7 @@
   ],
   "servings": 4,
   "time": 35,
-  "img": "assets/img/dish-chana-masala.jpg",
+  "img": "assets/img/dish-v2-chana-masala.jpg",
   "alt": "حمص بالكاري (شانا ماسالا)",
   "method": "شوّح البصل والثوم والزنجبيل، زيد الطماطم والبهارات، من بعد الحمص وقليل من الماء وطيّب 20 دقيقة، ورشّ الكزبر.",
   "ingredients": [
@@ -1373,7 +1373,7 @@
   ],
   "servings": 2,
   "time": 20,
-  "img": "assets/img/dish-stir-fry-tofu.jpg",
+  "img": "assets/img/dish-v2-stir-fry-tofu.jpg",
   "alt": "ستير فراي توفو بالخضر",
   "method": "قلّي التوفو حتى يحمارّ، زيد الخضر والثوم والزنجبيل، زيد صوص الصويا وزيت السمسم، وقدّمو فوق الأرز.",
   "ingredients": [
@@ -1479,7 +1479,7 @@
   ],
   "servings": 4,
   "time": 45,
-  "img": "assets/img/dish-chili-con-carne.jpg",
+  "img": "assets/img/dish-v2-chili-con-carne.jpg",
   "alt": "تشيلي كون كارني",
   "method": "شوّح البصل والثوم، زيد اللحم، من بعد الطماطم والمركز والبهارات والفاصوليا، وطيّب 30 دقيقة.",
   "ingredients": [
@@ -1594,7 +1594,7 @@
   ],
   "servings": 3,
   "time": 35,
-  "img": "assets/img/dish-risotto.jpg",
+  "img": "assets/img/dish-v2-risotto.jpg",
   "alt": "ريزوتو بالمشروم",
   "method": "شوّح البصل والمشروم، زيد الأرز وقلّب، زيد الماء سخون شوية بشوية 20 دقيقة، وآخر شي الزبدة والبارميزان.",
   "ingredients": [
@@ -1683,7 +1683,7 @@
   ],
   "servings": 4,
   "time": 15,
-  "img": "assets/img/dish-hummus.jpg",
+  "img": "assets/img/dish-v2-hummus.jpg",
   "alt": "حمص بطحينة",
   "method": "خلّط الحمص مع الطحينة والليمون والثوم والكمون وقليل من الماء حتى يولي كريمي، وزيّد الزيت.",
   "ingredients": [
@@ -1771,7 +1771,7 @@
   ],
   "servings": 4,
   "time": 40,
-  "img": "assets/img/dish-falafel.jpg",
+  "img": "assets/img/dish-v2-falafel.jpg",
   "alt": "فلافل",
   "method": "اخلط الحمص مع البصل والثوم والكزبر والتوابل، زيد الدقيق، شكّل أقراص واقليها.",
   "ingredients": [
@@ -2678,7 +2678,7 @@
   ],
   "servings": 4,
   "time": 60,
-  "img": "assets/img/dish-tagine-chicken.jpg",
+  "img": "assets/img/dish-v2-tagine-chicken.jpg",
   "alt": "طاجين الدجاج بالليمون والزيتون",
   "method": "شوّح البصل والثوم، زيد الدجاج والتوابل، مرّق بقليل من الماء وطيّب 40 دقيقة، وزيد الزيتون والليمون آخر 10 دقائق.",
   "ingredients": [
@@ -2811,7 +2811,7 @@
   ],
   "servings": 6,
   "time": 75,
-  "img": "assets/img/dish-couscous-veg.jpg",
+  "img": "assets/img/dish-v2-couscous-veg.jpg",
   "alt": "كسكس بالخضر",
   "method": "طيّب الخضر والحمص فمرقة بالطماطم والتوابل 40 دقيقة. فتّت الكسكس وطيّبو بالبخار، وقدّمو بالمرقة.",
   "ingredients": [
